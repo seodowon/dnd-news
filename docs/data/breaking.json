@@ -1,5 +1,585 @@
 [
  {
+  "id": "e15b29d0e8",
+  "time": "2026-11-28T22:51:47+00:00",
+  "title": "Iran used Elon Musk’s Starlink to help wage attacks against U.S.",
+  "ko": "Iran used Elon Musk’s Starlink to help wage attacks against U.S.",
+  "lang": "en",
+  "outlet": "Washington Post",
+  "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQblNBNlEwTWxfTEQyZEpCUDB0cjExSG1xMnRYTDhSdUVfWE1BX0hlRFFlUGswV0d4MnZWSmdwQW9ZOVAyd2dFLVN6bHRXcDJqcUd4YzJKSDg4R3R2NVdwbjJEYzdXOUtIM0VpTjYxcVJxMVJVT0l2N1NyZGJrUzlNUnBRUlFCYkdwS19yTUpDdXg5MWhXZXlsbVMtLURwc3VWcVotQmdLY2JUbldFSU9iZlNjUGpNZmxQNUlIcE1wNmNRTlRM?oc=5",
+  "section": "people",
+  "people": [
+   "머스크"
+  ],
+  "flash": false,
+  "official": false,
+  "also": []
+ },
+ {
+  "id": "66cefaedbe",
+  "time": "2026-11-28T22:40:57+00:00",
+  "title": "Zelenskyy urges U.S. to pressure Putin, questions Trump calling Russian the president a 'friend'",
+  "ko": "Zelenskyy urges U.S. to pressure Putin, questions Trump calling Russian the president a 'friend'",
+  "lang": "en",
+  "outlet": "CNBC",
+  "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9PTWpWa0hZVDBXRnRxMC0tLURrMEo1M2p2dkNHcjQwN3VZZVdFX2tMa2UtdmUwellpZnVrd3JKX254d05YcmJLWG5sVWRIcmlaNEQ1clpMMGR0aVZReUN6ak02NUNlMEkzQ09uY1l5RdIBdEFVX3lxTFBSWUhnVXZpbDhuZFdmbndJY2JucGszdUJNOEFRRV9kdlZDVExPM1Qxd0VVYTJZQ1MySWR4NnFkQ0xSMGxoalVITEloNUw3SEkwRDNYa3dJU2JpZm9LNEdUTkRJenRzRHo0dXVpWjBYQmN1cDFS?oc=5",
+  "section": "people",
+  "people": [
+   "트럼프"
+  ],
+  "flash": false,
+  "official": false,
+  "also": []
+ },
+ {
+  "id": "744f7c996d",
+  "time": "2026-11-28T22:31:19+00:00",
+  "title": "Trump-backed crypto token plunges by more than 50 percent overnight",
+  "ko": "Trump-backed crypto token plunges by more than 50 percent overnight",
+  "lang": "en",
+  "outlet": "Washington Post",
+  "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNdU96THdybEJpRXJYeDZrZHpsOUMzSW1EQ19FdEFXdlIwZ0hkRFY5RHllM0ZHOEh1Zk1OQXdfNDNEZWZoSVJERUdvWGdqdFNuX2Z4Uzc3dUFJSVlZRm5kamYwUFEyWUo5VEhhWXk3Q1dCdl9qd2JLeDFZRG5xdzFPUkxFWjM5bS1SVTY4dU5JX2M0b2xkdkFVZTdPSHd1OE1ZYXZHTGFjNlp6Ni1GNEM5MTFMT3hpdk9LTkVJ?oc=5",
+  "section": "crypto",
+  "people": [
+   "트럼프"
+  ],
+  "flash": false,
+  "official": false,
+  "also": [
+   "Reuters"
+  ]
+ },
+ {
+  "id": "68662d4ad4",
+  "time": "2026-11-28T22:15:00+00:00",
+  "title": "'제로 AI' 인증 시대…결백 입증하려 기록·알리바이 남긴다",
+  "ko": "'제로 AI' 인증 시대…결백 입증하려 기록·알리바이 남긴다",
+  "lang": "ko",
+  "outlet": "연합뉴스",
+  "url": "https://www.yna.co.kr/view/AKR20261128048500004",
+  "section": "ai",
+  "people": [],
+  "flash": false,
+  "official": false,
+  "also": []
+ },
+ {
+  "id": "884e3ef403",
+  "time": "2026-11-28T22:07:01+00:00",
+  "title": "1년새 4배로 불어난 메모리 시장…올해 1조 달러 육박할 듯",
+  "ko": "1년새 4배로 불어난 메모리 시장…올해 1조 달러 육박할 듯",
+  "lang": "ko",
+  "outlet": "연합뉴스",
+  "url": "https://www.yna.co.kr/view/AKR20261127140200003",
+  "section": "money",
+  "people": [],
+  "flash": false,
+  "official": false,
+  "also": []
+ },
+ {
+  "id": "f5044291a4",
+  "time": "2026-11-28T22:01:00+00:00",
+  "title": "\"금리 뛰는데\"…중기 대출잔액 한달새 6조원 증가",
+  "ko": "\"금리 뛰는데\"…중기 대출잔액 한달새 6조원 증가",
+  "lang": "ko",
+  "outlet": "뉴시스",
+  "url": "https://www.newsis.com/view/NISX20261127_0003886596",
+  "section": "money",
+  "people": [],
+  "flash": false,
+  "official": false,
+  "also": []
+ },
+ {
+  "id": "4d5d0dc00c",
+  "time": "2026-11-28T22:00:05+00:00",
+  "title": "금속탐지기·교실변경…일선 고교 기말고사 'AI커닝 차단' 비상",
+  "ko": "금속탐지기·교실변경…일선 고교 기말고사 'AI커닝 차단' 비상",
+  "lang": "ko",
+  "outlet": "연합뉴스",
+  "url": "https://www.yna.co.kr/view/AKR20261127163800064",
+  "section": "ai",
+  "people": [],
+  "flash": false,
+  "official": false,
+  "also": []
+ },
+ {
+  "id": "e45bed20ae",
+  "time": "2026-11-28T22:00:01+00:00",
+  "title": "[뉴욕증시-주간전망] 고용보고서와 젠슨 황의 입…반등 시험대",
+  "ko": "[뉴욕증시-주간전망] 고용보고서와 젠슨 황의 입…반등 시험대",
+  "lang": "ko",
+  "outlet": "연합뉴스",
+  "url": "https://www.yna.co.kr/view/AKR20261129007400009",
+  "section": "people",
+  "people": [
+   "젠슨 황"
+  ],
+  "flash": false,
+  "official": false,
+  "also": []
+ },
+ {
+  "id": "6be79ed9c5",
+  "time": "2026-11-28T22:00:00+00:00",
+  "title": "손목걷고 안경검사까지…'AI 부정행위' 달라진 임용고시[시험장 르포①]",
+  "ko": "손목걷고 안경검사까지…'AI 부정행위' 달라진 임용고시[시험장 르포①]",
+  "lang": "ko",
+  "outlet": "뉴시스",
+  "url": "https://www.newsis.com/view/NISX20261128_0003887283",
+  "section": "ai",
+  "people": [],
+  "flash": false,
+  "official": false,
+  "also": []
+ },
+ {
+  "id": "c6dff3bf2c",
+  "time": "2026-11-28T22:00:00+00:00",
+  "title": "코스피, 5000선 재탈환 나설까…젠슨 황 청문회 '분수령'[주간증시전망]",
+  "ko": "코스피, 5000선 재탈환 나설까…젠슨 황 청문회 '분수령'[주간증시전망]",
+  "lang": "ko",
+  "outlet": "뉴시스",
+  "url": "https://www.newsis.com/view/NISX20261127_0003886025",
+  "section": "kr",
+  "people": [
+   "젠슨 황"
+  ],
+  "flash": false,
+  "official": false,
+  "also": []
+ },
+ {
+  "id": "186454a903",
+  "time": "2026-11-28T22:00:00+00:00",
+  "title": "\"부르기도 전에 알아서 척척\"…삼성·애플 'AI 비서' 경쟁 다음 단계는",
+  "ko": "\"부르기도 전에 알아서 척척\"…삼성·애플 'AI 비서' 경쟁 다음 단계는",
+  "lang": "ko",
+  "outlet": "뉴시스",
+  "url": "https://www.newsis.com/view/NISX20261127_0003886177",
+  "section": "ai",
+  "people": [],
+  "flash": false,
+  "official": false,
+  "also": []
+ },
+ {
+  "id": "deeea7ca77",
+  "time": "2026-11-28T21:59:55+00:00",
+  "title": "장동민 AI가 뽑은 추남 1위…\"핸드폰 망치로 부숴버려\"",
+  "ko": "장동민 AI가 뽑은 추남 1위…\"핸드폰 망치로 부숴버려\"",
+  "lang": "ko",
+  "outlet": "뉴시스",
+  "url": "https://www.newsis.com/view/NISX20261129_0003887344",
+  "section": "ai",
+  "people": [],
+  "flash": false,
+  "official": false,
+  "also": []
+ },
+ {
+  "id": "9af9fa767f",
+  "time": "2026-11-28T21:45:00+00:00",
+  "title": "디지털자산기본법 첫발부터 난항…거래소 지분 제한 쟁점",
+  "ko": "디지털자산기본법 첫발부터 난항…거래소 지분 제한 쟁점",
+  "lang": "ko",
+  "outlet": "연합뉴스",
+  "url": "https://www.yna.co.kr/view/AKR20261128050500002",
+  "section": "kr",
+  "people": [],
+  "flash": false,
+  "official": false,
+  "also": []
+ },
+ {
+  "id": "fc0d180d13",
+  "time": "2026-11-28T21:38:00+00:00",
+  "title": "Trump says SEC’s Atkins will make the use of the term ‘SI’ mandatory",
+  "ko": "Trump says SEC’s Atkins will make the use of the term ‘SI’ mandatory",
+  "lang": "en",
+  "outlet": "The Hill",
+  "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPVjRlV2s1a1ZodFl4M0o5blVaTVJGYmVvLUdwWTlhUFBQWVlTamtCT3VUeTlqMDEzRjhSekpSTnJDOUN0R19mS2xDMDRtMHl6UXdnVzFva2FJaUJhS1dIdEJ4R05rRHJLUVZfMVVhbkszc1pvd0M0emZFYldpdWk0Z3hxR1hNZ9IBiwFBVV95cUxQQ2xNSFk2U1lkUzJnNS1UV3lCdEVpY1hxVTRER0VfT2puS1B0SE9IblBvNFpUUGtMS0ZYRjFhaC1uZVgtb2g5WGVCZW0zcDhHZFFRT2NkR25TRXN0QkdFZzlaMFZLb0Q4cHdIdWt0YlQ1ZDNvSWFFTV9SeGZMTktwOFo5VzAwRmpTV2Nz?oc=5",
+  "section": "people",
+  "people": [
+   "트럼프"
+  ],
+  "flash": false,
+  "official": false,
+  "also": []
+ },
+ {
+  "id": "2e811c90bc",
+  "time": "2026-11-28T21:37:00+00:00",
+  "title": "삼성 반도체 전열 정비에 SK하이닉스도 AI 메모리 조직 강화하나",
+  "ko": "삼성 반도체 전열 정비에 SK하이닉스도 AI 메모리 조직 강화하나",
+  "lang": "ko",
+  "outlet": "연합뉴스",
+  "url": "https://www.yna.co.kr/view/AKR20261127101700003",
+  "section": "ai",
+  "people": [],
+  "flash": false,
+  "official": false,
+  "also": []
+ },
+ {
+  "id": "2d5c425364",
+  "time": "2026-11-28T21:35:27+00:00",
+  "title": "이번주 의회 불려가는 젠슨황…'적극 두둔' 트럼프 불똥 맞나",
+  "ko": "이번주 의회 불려가는 젠슨황…'적극 두둔' 트럼프 불똥 맞나",
+  "lang": "ko",
+  "outlet": "연합뉴스",
+  "url": "https://www.yna.co.kr/view/AKR20261129006600071",
+  "section": "people",
+  "people": [
+   "트럼프",
+   "젠슨 황"
+  ],
+  "flash": false,
+  "official": false,
+  "also": []
+ },
+ {
+  "id": "5382f4af4c",
+  "time": "2026-11-28T21:35:01+00:00",
+  "title": "급락장에서도 '방어' 성공한 ETF는…K엔터·화장품",
+  "ko": "급락장에서도 '방어' 성공한 ETF는…K엔터·화장품",
+  "lang": "ko",
+  "outlet": "연합뉴스",
+  "url": "https://www.yna.co.kr/view/AKR20261128024800008",
+  "section": "money",
+  "people": [],
+  "flash": false,
+  "official": false,
+  "also": []
+ },
+ {
+  "id": "6a491efef9",
+  "time": "2026-11-28T21:30:03+00:00",
+  "title": "국산 AI 기반으로 '나만의 AI' 개발↑…생태계 넓어진다",
+  "ko": "국산 AI 기반으로 '나만의 AI' 개발↑…생태계 넓어진다",
+  "lang": "ko",
+  "outlet": "연합뉴스",
+  "url": "https://www.yna.co.kr/view/AKR20261127154600017",
+  "section": "ai",
+  "people": [],
+  "flash": false,
+  "official": false,
+  "also": []
+ },
+ {
+  "id": "e92e6e35b3",
+  "time": "2026-11-28T21:30:02+00:00",
+  "title": "김범수 무죄 확정에 새출발 다짐한 카카오…AI 사업 가속화할까",
+  "ko": "김범수 무죄 확정에 새출발 다짐한 카카오…AI 사업 가속화할까",
+  "lang": "ko",
+  "outlet": "연합뉴스",
+  "url": "https://www.yna.co.kr/view/AKR20261128003000017",
+  "section": "ai",
+  "people": [],
+  "flash": false,
+  "official": false,
+  "also": []
+ },
+ {
+  "id": "0239725972",
+  "time": "2026-11-28T21:30:01+00:00",
+  "title": "\"이제 사치스러운 음식이 됐네\"…금값 된 겨울 별미 도루묵",
+  "ko": "\"이제 사치스러운 음식이 됐네\"…금값 된 겨울 별미 도루묵",
+  "lang": "ko",
+  "outlet": "연합뉴스",
+  "url": "https://www.yna.co.kr/view/AKR20261128050200062",
+  "section": "money",
+  "people": [],
+  "flash": false,
+  "official": false,
+  "also": []
+ },
+ {
+  "id": "e281cf9f2c",
+  "time": "2026-11-28T21:25:53+00:00",
+  "title": "Trump-backed World Liberty Financial blames Binance after crypto token falls more than 50%",
+  "ko": "Trump-backed World Liberty Financial blames Binance after crypto token falls more than 50%",
+  "lang": "en",
+  "outlet": "CNBC",
+  "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNbmJxbHd5UnRjMURSQ2hqd3dKLTBneEc5eXJXaVA4Q3E5dWE3OFhsNGVCZ3pDdWVWcmpxLUtzSVg0ZnVZQ2VhLV9jUWw4UFNOZHAzcVJhcWgyY1c5V1U0cEFfTjYxWkNORkJvVEowc2VRR2sxa28xcjhHZUlhTFRldNIBhgFBVV95cUxPbktWU0M1eDdxVzFQTi13WWhVOTQyRzZwUGxLblRGRWo3OGYzVWo0ZEpjeHJ1MmFQQUk2U0thODZSM2FqRGxoLUpmd19xUndhYXpabHozbkRDYTRvYjZVX1RqMVFCWUxTZzdCMVhhYnRmZVJvbU9VVWJuUWR5WVFXbkJ4NzJUUQ?oc=5",
+  "section": "crypto",
+  "people": [
+   "트럼프"
+  ],
+  "flash": false,
+  "official": false,
+  "also": [
+   "Reuters"
+  ]
+ },
+ {
+  "id": "60133c975b",
+  "time": "2026-11-28T21:25:00+00:00",
+  "title": "금리부담에도 다시 후순위채 찍는 보험사…연말 자본확충 잰걸음",
+  "ko": "금리부담에도 다시 후순위채 찍는 보험사…연말 자본확충 잰걸음",
+  "lang": "ko",
+  "outlet": "연합뉴스",
+  "url": "https://www.yna.co.kr/view/AKR20261128031000008",
+  "section": "money",
+  "people": [],
+  "flash": false,
+  "official": false,
+  "also": []
+ },
+ {
+  "id": "7b71fa7c54",
+  "time": "2026-11-28T21:23:02+00:00",
+  "title": "10년 고정금리 주담대 확대 추진…은행권 규제 완화 검토",
+  "ko": "10년 고정금리 주담대 확대 추진…은행권 규제 완화 검토",
+  "lang": "ko",
+  "outlet": "연합뉴스",
+  "url": "https://www.yna.co.kr/view/AKR20261128052500002",
+  "section": "money",
+  "people": [],
+  "flash": false,
+  "official": false,
+  "also": []
+ },
+ {
+  "id": "0332de0fe2",
+  "time": "2026-11-28T21:18:00+00:00",
+  "title": "AI 붐에 日 신사들도 수난...도둑들 극성에 구리 기와 스테인리스로 교체",
+  "ko": "AI 붐에 日 신사들도 수난...도둑들 극성에 구리 기와 스테인리스로 교체",
+  "lang": "ko",
+  "outlet": "파이낸셜뉴스",
+  "url": "https://www.fnnews.com/news/202611290546330636",
+  "section": "ai",
+  "people": [],
+  "flash": false,
+  "official": false,
+  "also": []
+ },
+ {
+  "id": "c9a7146a55",
+  "time": "2026-11-28T21:15:01+00:00",
+  "title": "안티드론·도청탐지까지 시험장으로…AI 커닝에 보안업계 특수",
+  "ko": "안티드론·도청탐지까지 시험장으로…AI 커닝에 보안업계 특수",
+  "lang": "ko",
+  "outlet": "연합뉴스",
+  "url": "https://www.yna.co.kr/view/AKR20261127145800017",
+  "section": "ai",
+  "people": [],
+  "flash": false,
+  "official": false,
+  "also": []
+ },
+ {
+  "id": "a8ead8ef1b",
+  "time": "2026-11-28T21:15:00+00:00",
+  "title": "증시 변동성 확대에…개인 순매수, 대형사 ETF로 '쏠림' 심화",
+  "ko": "증시 변동성 확대에…개인 순매수, 대형사 ETF로 '쏠림' 심화",
+  "lang": "ko",
+  "outlet": "연합뉴스",
+  "url": "https://www.yna.co.kr/view/AKR20261128019700008",
+  "section": "money",
+  "people": [],
+  "flash": false,
+  "official": false,
+  "also": []
+ },
+ {
+  "id": "2c35cabc25",
+  "time": "2026-11-28T21:13:02+00:00",
+  "title": "공시가 올해만큼 오르면 원베일리 84㎡ 내년 보유세 4천544만원",
+  "ko": "공시가 올해만큼 오르면 원베일리 84㎡ 내년 보유세 4천544만원",
+  "lang": "ko",
+  "outlet": "연합뉴스",
+  "url": "https://www.yna.co.kr/view/AKR20261128034000002",
+  "section": "kr",
+  "people": [],
+  "flash": false,
+  "official": false,
+  "also": []
+ },
+ {
+  "id": "68753ea322",
+  "time": "2026-11-28T21:05:01+00:00",
+  "title": "코스피 이달 이틀에 한번꼴로 '전강후약'…얕은 수급환경이 원인",
+  "ko": "코스피 이달 이틀에 한번꼴로 '전강후약'…얕은 수급환경이 원인",
+  "lang": "ko",
+  "outlet": "연합뉴스",
+  "url": "https://www.yna.co.kr/view/AKR20261128037200008",
+  "section": "kr",
+  "people": [],
+  "flash": false,
+  "official": false,
+  "also": []
+ },
+ {
+  "id": "8604a94883",
+  "time": "2026-11-28T21:00:03+00:00",
+  "title": "증안펀드 실탄 투입되나…급등락 끝 반등한 코스피 향배 주목",
+  "ko": "증안펀드 실탄 투입되나…급등락 끝 반등한 코스피 향배 주목",
+  "lang": "ko",
+  "outlet": "연합뉴스",
+  "url": "https://www.yna.co.kr/view/AKR20261128025800008",
+  "section": "kr",
+  "people": [],
+  "flash": false,
+  "official": false,
+  "also": []
+ },
+ {
+  "id": "8f78fb3b6a",
+  "time": "2026-11-28T21:00:00+00:00",
+  "title": "일손 모자라 AI 꺼낸 푸틴…전쟁에 인재 떠나고 돈은 군대로 갔다",
+  "ko": "일손 모자라 AI 꺼낸 푸틴…전쟁에 인재 떠나고 돈은 군대로 갔다",
+  "lang": "ko",
+  "outlet": "뉴시스",
+  "url": "https://www.newsis.com/view/NISX20261128_0003887315",
+  "section": "ai",
+  "people": [],
+  "flash": false,
+  "official": false,
+  "also": []
+ },
+ {
+  "id": "fb367abe19",
+  "time": "2026-11-28T21:00:00+00:00",
+  "title": "[단독]공무원시험도 'AI 커닝' 의혹 잇따르는데…5년간 적발 '0건'",
+  "ko": "[단독]공무원시험도 'AI 커닝' 의혹 잇따르는데…5년간 적발 '0건'",
+  "lang": "ko",
+  "outlet": "뉴시스",
+  "url": "https://www.newsis.com/view/NISX20261127_0003886167",
+  "section": "ai",
+  "people": [],
+  "flash": false,
+  "official": false,
+  "also": []
+ },
+ {
+  "id": "f70f19fed9",
+  "time": "2026-11-28T21:00:00+00:00",
+  "title": "MS NOW journalist STUNS Bill Maher; Jensen Huang RETURNS to NVIDIA: Robby Soave | RISING",
+  "ko": "MS NOW journalist STUNS Bill Maher; Jensen Huang RETURNS to NVIDIA: Robby Soave | RISING",
+  "lang": "en",
+  "outlet": "The Hill",
+  "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQdVNoYWZBeDZ6RW5mLXl2b1AyWGRXUHpoZ2JRWS1ZUEU1QURZZTU2MVo5eFQ1UWZmMU9FeHNYMDBNOUNDeDQzVUhzeDFnUGxkS2ZuX2F1TEhlNW1JYTBMcEVVTkZpcUUtUzhaV0ZOb0RTTjBTeVozVnNrc24wbUhja042MEtCZHNoUW9kM1RTVTJIczJxYkZwV3ZJV285VmRpckJUV2VZTGRmUWtmTEZvOGhQSnpkMERwOTc4UER2WFpCeE8xUGVBMNIBzgFBVV95cUxPVVF2aEI2eUhtbnZaOGM2eWp4RVpFMjhQUzF4Tkcya09uRVpXWUxya25zVEd0M2VjQ0w2aF9zUjNoSzRQWC1BZlZrTlVMUm9FRDNYUXppQXQyVElDNXdnbG43LW9EaEFVbFozcGt1aGFia2ZubXZwLVBrelZpNmowU1YyQjJTRWY5VUxrRjk1NmZQbGV1Z2pLdHZlZVAyYWV4bEs5UjZCQUFRTEVBdi1QbmFhTHpOeFhkcmZrRm5idzdZaFhBZFhCc1NiajA0UQ?oc=5",
+  "section": "ai",
+  "people": [
+   "젠슨 황"
+  ],
+  "flash": false,
+  "official": false,
+  "also": []
+ },
+ {
+  "id": "f03dff6c5d",
+  "time": "2026-11-28T20:38:25+00:00",
+  "title": "Trump Says SEC Plans to Mandate Use of ‘Super Intelligence’ Term",
+  "ko": "Trump Says SEC Plans to Mandate Use of ‘Super Intelligence’ Term",
+  "lang": "en",
+  "outlet": "Bloomberg",
+  "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOMTJ4bkdSRVFtRVdlWTA2WU5zYWJNeFZXZERTeFdNNGtPWW84RFRoQll4T3lCa2JOUEVfbWRueXp6QUQ5VV9qS2I1anlhRk83UXZYZkNiamEtRU55LUdoUlVFemtfYWI1a2xlekxLT0Nkdl9uc25sRXNlNzl0dmxVdG9jLWlIc3kyNllEUkVIeFhnNS12NXl0enlmaUdTN3ZGZEF0ZVpsQWctbVFjZTMxR1dycw?oc=5",
+  "section": "people",
+  "people": [
+   "트럼프"
+  ],
+  "flash": false,
+  "official": false,
+  "also": []
+ },
+ {
+  "id": "db898b70b8",
+  "time": "2026-11-28T20:33:00+00:00",
+  "title": "WLFI plunges to record low as Trump-backed project props up loan on protocol co-founded by its CTO",
+  "ko": "WLFI plunges to record low as Trump-backed project props up loan on protocol co-founded by its CTO",
+  "lang": "en",
+  "outlet": "The Block",
+  "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPUzNGbnhHaHJTcE5FYnBZeTJ6aTVsRVVtanEwRDhnb1I0dURYd3VxcXpFUHFLbzBSMDR2VE9VYmR0Mjdkc0VmX3B4cXJyaDc5U1l4M01OcGdNYmtLSEdRWjFOS0ozaWJTc0ZnWUlDbFBsN1Vuc01UZC1hYURobnVUdk5hMnhiSHhiSG1EM1BMTzhldWx4dXJNNE0tRlFmU0thYzRvZFZOcFlMRnp2bmtpOE1HYzhSbzVuVFFrZTZkWklsNmN5Z2FENmdGWEl5aXNUVndZa0cxN05KREpfSUw5V0NLa28?oc=5",
+  "section": "people",
+  "people": [
+   "트럼프"
+  ],
+  "flash": false,
+  "official": false,
+  "also": []
+ },
+ {
+  "id": "953f744889",
+  "time": "2026-11-28T20:31:20+00:00",
+  "title": "반도체 관세 리스크 재부상…삼성·SK 내년 셈법 '안갯속'",
+  "ko": "반도체 관세 리스크 재부상…삼성·SK 내년 셈법 '안갯속'",
+  "lang": "ko",
+  "outlet": "연합뉴스",
+  "url": "https://www.yna.co.kr/view/AKR20261128000200003",
+  "section": "ai",
+  "people": [],
+  "flash": false,
+  "official": false,
+  "also": []
+ },
+ {
+  "id": "68d11feaad",
+  "time": "2026-11-28T20:31:10+00:00",
+  "title": "관세 15∼25% 줄타기…내달 미국 G20 정상회의 분수령",
+  "ko": "관세 15∼25% 줄타기…내달 미국 G20 정상회의 분수령",
+  "lang": "ko",
+  "outlet": "연합뉴스",
+  "url": "https://www.yna.co.kr/view/AKR20261127170900003",
+  "section": "money",
+  "people": [],
+  "flash": false,
+  "official": false,
+  "also": []
+ },
+ {
+  "id": "6c09d9e5ec",
+  "time": "2026-11-28T20:27:25+00:00",
+  "title": "Trump Crypto Venture’s Token Sinks 50% as Billionaire Ups Attack",
+  "ko": "Trump Crypto Venture’s Token Sinks 50% as Billionaire Ups Attack",
+  "lang": "en",
+  "outlet": "Bloomberg",
+  "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPd0hoekpQejZBQm1kR3pDUGRUYVBMZlhjb1EyTnpNWkxNVWpPeVlDQ2Q5VHphSTVrX0IzMzhqMThBTFR0aGd5SjB3X3Z1d1ZJbFpYeGIwRGRzUTdjc1BmU3FBUW9UaEZ0WkYtc09RVENzelJhZTVzTU1aNG15UXh0eEtqX0lNQWVlaHBfRk1QR3ZGVllXZms2R25EV01Mc0J6RDhMYVRaMjJWMlZTdlJGdzluTkw?oc=5",
+  "section": "crypto",
+  "people": [
+   "트럼프"
+  ],
+  "flash": false,
+  "official": false,
+  "also": []
+ },
+ {
+  "id": "3e30664fb2",
+  "time": "2026-11-28T20:16:00+00:00",
+  "title": "Jensen Huang faces Congress after Trump 'made the deal' to restore him. Nvidia gave $25 million to his ballroom",
+  "ko": "Jensen Huang faces Congress after Trump 'made the deal' to restore him. Nvidia gave $25 million to his ballroom",
+  "lang": "en",
+  "outlet": "Fortune",
+  "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNTkR1dnRpNGRiclh6WTBwclVsa1BvX1VyTk42UW5odE54dEk3RzVoeDZrT2dRZXBEZUFEOGNrMG9MU2dlRy1TN2lTekdhVTBjT0JKOE1IcWE3OHJQRjlzMUlZNXg1Z2plWHpIUEcxTXVFZmU5WHNsaHFfWjZRbDZXdjJsT2pUUQ?oc=5",
+  "section": "ai",
+  "people": [
+   "트럼프",
+   "젠슨 황"
+  ],
+  "flash": false,
+  "official": false,
+  "also": []
+ },
+ {
+  "id": "5e93068fa2",
+  "time": "2026-11-28T20:07:59+00:00",
+  "title": "트럼프家 '월드 리버티' 코인, 하루새 50% 이상 폭락",
+  "ko": "트럼프家 '월드 리버티' 코인, 하루새 50% 이상 폭락",
+  "lang": "ko",
+  "outlet": "연합뉴스",
+  "url": "https://www.yna.co.kr/view/AKR20261129003800091",
+  "section": "crypto",
+  "people": [
+   "트럼프"
+  ],
+  "flash": false,
+  "official": false,
+  "also": []
+ },
+ {
   "id": "bdf4f95fcf",
   "time": "2026-11-28T17:31:47+00:00",
   "title": "‘Triggered’ tech leaders wanted Jensen Huang back. They called JD Vance.",
@@ -61,7 +641,10 @@
   ],
   "flash": false,
   "official": false,
-  "also": []
+  "also": [
+   "CNBC",
+   "Washington Post"
+  ]
  },
  {
   "id": "7327476492",
@@ -4106,442 +4689,6 @@
   "url": "https://www.hankyung.com/article/202611262998i",
   "section": "money",
   "people": [],
-  "flash": false,
-  "official": false,
-  "also": []
- },
- {
-  "id": "5a0aeb7649",
-  "time": "2026-11-26T22:50:00+00:00",
-  "title": "안철수, '중국발 AI 봇 폭주 방지법' 발의…안랩 주가 랠리 속 보안 입법 행보 주목",
-  "ko": "안철수, '중국발 AI 봇 폭주 방지법' 발의…안랩 주가 랠리 속 보안 입법 행보 주목",
-  "lang": "ko",
-  "outlet": "뉴시스",
-  "url": "https://www.newsis.com/view/NISX20261127_0003885437",
-  "section": "ai",
-  "people": [],
-  "flash": false,
-  "official": false,
-  "also": []
- },
- {
-  "id": "2adc12c15b",
-  "time": "2026-11-26T22:49:28+00:00",
-  "title": "[오늘의 증시]뉴욕 휴장 속 유럽증시 일제 상승…코스피 반등 기대감",
-  "ko": "[오늘의 증시]뉴욕 휴장 속 유럽증시 일제 상승…코스피 반등 기대감",
-  "lang": "ko",
-  "outlet": "뉴시스",
-  "url": "https://www.newsis.com/view/NISX20261127_0003885465",
-  "section": "kr",
-  "people": [],
-  "flash": false,
-  "official": false,
-  "also": []
- },
- {
-  "id": "c410751809",
-  "time": "2026-11-26T22:40:58+00:00",
-  "title": "푸틴 \"AI, 강력한 무기 될 수도…독자 모델 개발 우선\"",
-  "ko": "푸틴 \"AI, 강력한 무기 될 수도…독자 모델 개발 우선\"",
-  "lang": "ko",
-  "outlet": "파이낸셜뉴스",
-  "url": "https://www.fnnews.com/news/202611270736496609",
-  "section": "ai",
-  "people": [],
-  "flash": false,
-  "official": false,
-  "also": []
- },
- {
-  "id": "3be812a9be",
-  "time": "2026-11-26T22:40:31+00:00",
-  "title": "'중복상장 해소'로 에코플랜트 품는 SK, 반도체 호황에 지주사 가치 부각",
-  "ko": "'중복상장 해소'로 에코플랜트 품는 SK, 반도체 호황에 지주사 가치 부각",
-  "lang": "ko",
-  "outlet": "파이낸셜뉴스",
-  "url": "https://www.fnnews.com/news/202611270733148451",
-  "section": "ai",
-  "people": [],
-  "flash": false,
-  "official": false,
-  "also": []
- },
- {
-  "id": "a241b49050",
-  "time": "2026-11-26T22:35:02+00:00",
-  "title": "트럼프 \"푸틴에 유럽 침략 중단 요구…우크라 종전 충분히 가능\"",
-  "ko": "트럼프 \"푸틴에 유럽 침략 중단 요구…우크라 종전 충분히 가능\"",
-  "lang": "ko",
-  "outlet": "파이낸셜뉴스",
-  "url": "https://www.fnnews.com/news/202611270732246399",
-  "section": "people",
-  "people": [
-   "트럼프"
-  ],
-  "flash": false,
-  "official": false,
-  "also": []
- },
- {
-  "id": "e7dfe0da67",
-  "time": "2026-11-26T22:32:57+00:00",
-  "title": "Trump says he asked Putin to 'pull back' military aggression throughout Europe",
-  "ko": "Trump says he asked Putin to 'pull back' military aggression throughout Europe",
-  "lang": "en",
-  "outlet": "Reuters",
-  "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOLTBqZDFmdVZMYUhDSHRObmlwNXBGNXRpXzdBVnBTc2hZTk54NU9BYThqQUswalJPMklvaGhHNmJiNW5venFCYk1FbjdNQUdJU1RISjlXbGtpc0lWektRUThRNEhOdFdSZ3B3cGZTSlk5blFMWnhGOGNfaEFjbzBha29XdlNxTXUzemUzR1FIc0FPc0kybGZLSmp5OVNNSGRLOXNZM21pd0Fac2prOVoxcC1rMnFIUQ?oc=5",
-  "section": "people",
-  "people": [
-   "트럼프"
-  ],
-  "flash": false,
-  "official": false,
-  "also": []
- },
- {
-  "id": "f1bf52f2e6",
-  "time": "2026-11-26T22:30:00+00:00",
-  "title": "\"머스크도 줄 섰다\"는데…삼성전자 주가는 왜 '지지부진'할까",
-  "ko": "\"머스크도 줄 섰다\"는데…삼성전자 주가는 왜 '지지부진'할까",
-  "lang": "ko",
-  "outlet": "뉴시스",
-  "url": "https://www.newsis.com/view/NISX20261127_0003885425",
-  "section": "ai",
-  "people": [
-   "머스크"
-  ],
-  "flash": false,
-  "official": false,
-  "also": []
- },
- {
-  "id": "15aebde155",
-  "time": "2026-11-26T22:30:00+00:00",
-  "title": "손으로 그린 글자부터 AI가 건넨 인사까지…'읽기의 기술' [fn 아트스냅]",
-  "ko": "손으로 그린 글자부터 AI가 건넨 인사까지…'읽기의 기술' [fn 아트스냅]",
-  "lang": "ko",
-  "outlet": "파이낸셜뉴스",
-  "url": "https://www.fnnews.com/news/202611270535242266",
-  "section": "ai",
-  "people": [],
-  "flash": false,
-  "official": false,
-  "also": []
- },
- {
-  "id": "c223dd2f7d",
-  "time": "2026-11-26T22:28:42+00:00",
-  "title": "美 우회차단에 직격탄…\"中 AI 능력 45%가 원격접속·밀수\"",
-  "ko": "美 우회차단에 직격탄…\"中 AI 능력 45%가 원격접속·밀수\"",
-  "lang": "ko",
-  "outlet": "연합뉴스",
-  "url": "https://www.yna.co.kr/view/AKR20261127010800009",
-  "section": "ai",
-  "people": [],
-  "flash": false,
-  "official": false,
-  "also": []
- },
- {
-  "id": "c793f38e65",
-  "time": "2026-11-26T22:24:00+00:00",
-  "title": "Campaign to oust Trump’s ambassador reaches Canada’s Parliament",
-  "ko": "Campaign to oust Trump’s ambassador reaches Canada’s Parliament",
-  "lang": "en",
-  "outlet": "Politico",
-  "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNRkFoazJiejUzd1dXNWRpRFdYM0otT09zR3Z2S2kwU1BrR281RjBIVWN0MzNLRUduaFM1d192MWQwOVF5bGhsX3Nyck5INkVnUlZITHhVbE9jekQtcjBBSm5yeDM1YXJRVkF0Q1hDaXI2ZzhXaHN1YWNmcWVlX05PZ0VMTnZHY1ozclBvWVFvMVRhTzNNT0lkYw?oc=5",
-  "section": "people",
-  "people": [
-   "트럼프"
-  ],
-  "flash": false,
-  "official": false,
-  "also": []
- },
- {
-  "id": "71262cc3a5",
-  "time": "2026-11-26T22:22:43+00:00",
-  "title": "Why Trump’s Trade War May Benefit Canada in the Long Run",
-  "ko": "Why Trump’s Trade War May Benefit Canada in the Long Run",
-  "lang": "en",
-  "outlet": "Bloomberg",
-  "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPUUpCVmZTdFlpRHVKQUMtR3VjUXRxUXprOFlFanpJa0xrY1FqRGVnMjlnOG00TkhVdmt1elBLUmJ5dUZGMVNnV0FsUlJnS3lHdlFkYWROWGktUjVTT19fZVV1NFp5eEhXdlU0NWtOLXpQakdnYXlyRXlMUWVwMTFFX0laeVl1MXNyaUJSU0VKaFdVcVpNTHVUWHB1T3RrTURDN3JmelRYTHR6cXc?oc=5",
-  "section": "people",
-  "people": [
-   "트럼프"
-  ],
-  "flash": false,
-  "official": false,
-  "also": []
- },
- {
-  "id": "8348200567",
-  "time": "2026-11-26T22:21:40+00:00",
-  "title": "Two Years After Trump’s Tariff Declaration, Canada Tries to Move On",
-  "ko": "Two Years After Trump’s Tariff Declaration, Canada Tries to Move On",
-  "lang": "en",
-  "outlet": "Bloomberg",
-  "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOaWdwNl9jTnFFSS10Z3BXNVZOWjR6N3ItM3d4MHhIcXZ1TGtyQS03UUV4a0FuYVdMd3FaZ0VVQ09QUTl6d3RDU1RJQW1fcVM3aGZMWURHanZmN3BQanNhT1FVa3Fwb0pUYmtmb3poMm5ZZ0gwelVieGVOQUozVHlXYlkxV1Q4azV5MlNfbEw1T1lSbnFyNndwNjlWUDVBWGFjZkZiUVJLY1dRcU9PU1QwQUZ4V2lnZ3IwNTNGcXMwQldueE5fVWc?oc=5",
-  "section": "money",
-  "people": [
-   "트럼프"
-  ],
-  "flash": false,
-  "official": false,
-  "also": []
- },
- {
-  "id": "1a82af639a",
-  "time": "2026-11-26T22:08:15+00:00",
-  "title": "물가 뛰는데 트럼프 관세 '부채질'…\"최악 시기 경제적 자해\"",
-  "ko": "물가 뛰는데 트럼프 관세 '부채질'…\"최악 시기 경제적 자해\"",
-  "lang": "ko",
-  "outlet": "파이낸셜뉴스",
-  "url": "https://www.fnnews.com/news/202611270647438079",
-  "section": "money",
-  "people": [
-   "트럼프"
-  ],
-  "flash": false,
-  "official": false,
-  "also": []
- },
- {
-  "id": "930d97cd04",
-  "time": "2026-11-26T22:04:24+00:00",
-  "title": "북한 트럼프에 맞춰 탄도미사일 엔진 시험 정황-NK 뉴스",
-  "ko": "북한 트럼프에 맞춰 탄도미사일 엔진 시험 정황-NK 뉴스",
-  "lang": "ko",
-  "outlet": "뉴시스",
-  "url": "https://www.newsis.com/view/NISX20261127_0003885434",
-  "section": "people",
-  "people": [
-   "트럼프"
-  ],
-  "flash": false,
-  "official": false,
-  "also": []
- },
- {
-  "id": "67a257a819",
-  "time": "2026-11-26T22:04:18+00:00",
-  "title": "Watch How Canada May Be Winning Trump’s Trade War",
-  "ko": "Watch How Canada May Be Winning Trump’s Trade War",
-  "lang": "en",
-  "outlet": "Bloomberg",
-  "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQNzJ3STJlSnpxSTZLaWJfNFoxazBkSGpTUFhJMmd3d1JjUDNMZVNMUmRWRUxQYXZ4OU9uemhoSmNwQ1ZqYTZ0d2pnTUltY3g5aUZUSXBMZzZYYTdsbHAteDEyYnlMYTNMY1NfYW0xZGlUVkV3cURQd3dsZ3ppbDNfX3lqRjNuemVPTTZyTEsxVEotRk5sMzFtQ3V5UnkzY28?oc=5",
-  "section": "people",
-  "people": [
-   "트럼프"
-  ],
-  "flash": false,
-  "official": false,
-  "also": []
- },
- {
-  "id": "f1ab0a681e",
-  "time": "2026-11-26T22:01:00+00:00",
-  "title": "원청신용이 협력사까지…\"상생결제 덕 자금 숨통\"",
-  "ko": "원청신용이 협력사까지…\"상생결제 덕 자금 숨통\"",
-  "lang": "ko",
-  "outlet": "뉴시스",
-  "url": "https://www.newsis.com/view/NISX20261126_0003884991",
-  "section": "money",
-  "people": [],
-  "flash": false,
-  "official": false,
-  "also": []
- },
- {
-  "id": "8e247f63dc",
-  "time": "2026-11-26T22:00:16+00:00",
-  "title": "Exclusive | Laila Khawaja on how the Jensen Huang saga resets the US-China tech rivalry",
-  "ko": "Exclusive | Laila Khawaja on how the Jensen Huang saga resets the US-China tech rivalry",
-  "lang": "en",
-  "outlet": "South China Morning Post",
-  "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQcmlzdEh2TGJpdTJfOWxTTHZDUnFaMkJXTUdTS2RBMWZiRGJSdmJRV1F6NngxNExGLWt2OFBzUFdFUGU3NTZtcGZSVHdRckE5WlFfcW5RczZoY1FLU3k1X1U4bnNpcDdSVzNEbDZseU9PYWhIZjJlc3hUeENISGwzdTNtQmlQenZlcVVSbFZvN0M1YTJXTWRhdWdZeURkV0RKZWdSbTYzc3FTTVlOU2xqVHdhRjNfUdIBtgFBVV95cUxORjNaalZqSUhPSVRCRm9PWFc4QW8zWGtiak9ZMlNtZG93aVlESlZRd2dRRzBnUzgxRU1jeFNjS2pMMENXa1FJSnM0NkMzdmQ2Tk1fNklFaVRFLVE0bTFZMWlnZDVIcFk2OFdaejM4NnRDN0VQcklvbEtRTEs5WTJyZVFBN28yRzdZTnhWSTdrLWJkVlMydkI4MmFtRDZNZXF1c0hlYkFQeXBTYTNUVzdLbTlMamoxdw?oc=5",
-  "section": "people",
-  "people": [
-   "젠슨 황"
-  ],
-  "flash": false,
-  "official": false,
-  "also": []
- },
- {
-  "id": "31fa897ba6",
-  "time": "2026-11-26T22:00:09+00:00",
-  "title": "AI 부정행위 난리 나더니 금속탐지기 대란…문의량 100배 늘어",
-  "ko": "AI 부정행위 난리 나더니 금속탐지기 대란…문의량 100배 늘어",
-  "lang": "ko",
-  "outlet": "연합뉴스",
-  "url": "https://www.yna.co.kr/view/AKR20261126195300004",
-  "section": "ai",
-  "people": [],
-  "flash": false,
-  "official": false,
-  "also": []
- },
- {
-  "id": "f0f2ced908",
-  "time": "2026-11-26T22:00:00+00:00",
-  "title": "500조원대 스테이블코인 결제시장 열린다…카드사, 선점 경쟁",
-  "ko": "500조원대 스테이블코인 결제시장 열린다…카드사, 선점 경쟁",
-  "lang": "ko",
-  "outlet": "뉴시스",
-  "url": "https://www.newsis.com/view/NISX20261126_0003885279",
-  "section": "crypto",
-  "people": [],
-  "flash": false,
-  "official": false,
-  "also": []
- },
- {
-  "id": "f853d78430",
-  "time": "2026-11-26T22:00:00+00:00",
-  "title": "\"반도체는 美 수요 대응, 석화는 공급과잉 해소\"…정부, 美관세 대응 논리 짠다",
-  "ko": "\"반도체는 美 수요 대응, 석화는 공급과잉 해소\"…정부, 美관세 대응 논리 짠다",
-  "lang": "ko",
-  "outlet": "뉴시스",
-  "url": "https://www.newsis.com/view/NISX20261126_0003884269",
-  "section": "ai",
-  "people": [],
-  "flash": false,
-  "official": false,
-  "also": []
- },
- {
-  "id": "bffd3de420",
-  "time": "2026-11-26T21:57:37+00:00",
-  "title": "트럼프·나토 수장 러시아에 \"우크라이나전 확전 자제\" 촉구",
-  "ko": "트럼프·나토 수장 러시아에 \"우크라이나전 확전 자제\" 촉구",
-  "lang": "ko",
-  "outlet": "뉴시스",
-  "url": "https://www.newsis.com/view/NISX20261127_0003885408",
-  "section": "people",
-  "people": [
-   "트럼프"
-  ],
-  "flash": false,
-  "official": false,
-  "also": []
- },
- {
-  "id": "fcaa717da6",
-  "time": "2026-11-26T21:57:16+00:00",
-  "title": "Musk Says Every US Kid to Get Two SpaceX Shares, Doubling Pledge",
-  "ko": "Musk Says Every US Kid to Get Two SpaceX Shares, Doubling Pledge",
-  "lang": "en",
-  "outlet": "Bloomberg",
-  "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPSjg1OVFibDU2bFpQd0pYX1NWM3c2N25fN3l6TXVBYWk0SUw5RUdQV1NjUWx1Tm1remRsdWhzYjQzd0ZOei1FTlh4VFl3RzBfeXg2UDFLVmN0UFltWkJpdjJNUXBHRXlST0ttV1YwMFhmU0NSOVZ6aldXVTJXUGVfNzhtSWw0VnZBMmI1NHRMZU5QTUZMRHotMXRHTkRWNGNfWXdMbksxWjNPU2RVMDN1Q0FjSXg?oc=5",
-  "section": "people",
-  "people": [
-   "머스크"
-  ],
-  "flash": false,
-  "official": false,
-  "also": []
- },
- {
-  "id": "f02482225e",
-  "time": "2026-11-26T21:56:06+00:00",
-  "title": "레바논- UAE, AI 확대 · 레바논 행정근대화 위한 약정 체결",
-  "ko": "레바논- UAE, AI 확대 · 레바논 행정근대화 위한 약정 체결",
-  "lang": "ko",
-  "outlet": "뉴시스",
-  "url": "https://www.newsis.com/view/NISX20261127_0003885413",
-  "section": "ai",
-  "people": [],
-  "flash": false,
-  "official": false,
-  "also": []
- },
- {
-  "id": "c5d3107d45",
-  "time": "2026-11-26T21:52:44+00:00",
-  "title": "\"李대통령 분당 집 판 돈, 코스피 넣었다면 7억 손실…국민에 사과해야\"",
-  "ko": "\"李대통령 분당 집 판 돈, 코스피 넣었다면 7억 손실…국민에 사과해야\"",
-  "lang": "ko",
-  "outlet": "파이낸셜뉴스",
-  "url": "https://www.fnnews.com/news/202611270627097907",
-  "section": "kr",
-  "people": [],
-  "flash": false,
-  "official": false,
-  "also": []
- },
- {
-  "id": "6b6d1efde9",
-  "time": "2026-11-26T21:46:05+00:00",
-  "title": "Trump to visit Arizona manufacturer of semiconductor chips, including Nvidia's",
-  "ko": "Trump to visit Arizona manufacturer of semiconductor chips, including Nvidia's",
-  "lang": "en",
-  "outlet": "CBS News",
-  "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNb2dNdkwwaDE2YkhqYkRWTjJqNWozQzM1dmc2Ymg5TUR6eEVIYVZiaE5YXzNMVGg3Zm1yZW1YRzd4eTBsaGJaeWdnV1JYb2R1U05Hak9TbGdhY0xjaWJpTktHbnlPbXdwRjFZWktOdXU0ZlRXNkNsd0ZXQUczQkY3Rll1Zi1GdEtfOFJOTw?oc=5",
-  "section": "ai",
-  "people": [
-   "트럼프"
-  ],
-  "flash": false,
-  "official": false,
-  "also": []
- },
- {
-  "id": "fd9c7c7b14",
-  "time": "2026-11-26T21:36:48+00:00",
-  "title": "美 새 관세 시행땐 평균관세율 13.9%…상호관세 무효화 전으로",
-  "ko": "美 새 관세 시행땐 평균관세율 13.9%…상호관세 무효화 전으로",
-  "lang": "ko",
-  "outlet": "파이낸셜뉴스",
-  "url": "https://www.fnnews.com/news/202611270631493732",
-  "section": "money",
-  "people": [],
-  "flash": false,
-  "official": false,
-  "also": []
- },
- {
-  "id": "b96e9c7d75",
-  "time": "2026-11-26T21:30:06+00:00",
-  "title": "머스크 '100만' 외치자 주가 들썩…한국 개미들 난리 난 이유 [종목+]",
-  "ko": "머스크 '100만' 외치자 주가 들썩…한국 개미들 난리 난 이유 [종목+]",
-  "lang": "ko",
-  "outlet": "한국경제",
-  "url": "https://www.hankyung.com/article/2026112629226",
-  "section": "kr",
-  "people": [
-   "머스크"
-  ],
-  "flash": false,
-  "official": false,
-  "also": []
- },
- {
-  "id": "7f5b855d83",
-  "time": "2026-11-26T21:30:04+00:00",
-  "title": "\"잘나가는 종목만 모았다더니\"…개미들 울린 ETF의 함정 [분석+]",
-  "ko": "\"잘나가는 종목만 모았다더니\"…개미들 울린 ETF의 함정 [분석+]",
-  "lang": "ko",
-  "outlet": "한국경제",
-  "url": "https://www.hankyung.com/article/2026112627236",
-  "section": "money",
-  "people": [],
-  "flash": false,
-  "official": false,
-  "also": []
- },
- {
-  "id": "e5d491f316",
-  "time": "2026-11-26T21:25:16+00:00",
-  "title": "Jensen Huang Is Back, and So Is His Plaque at Denny’s",
-  "ko": "Jensen Huang Is Back, and So Is His Plaque at Denny’s",
-  "lang": "en",
-  "outlet": "New York Times",
-  "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQZ3ZUWDVxWHlrTGZoNUE2SFVyOWlkSFBsbkVuamNtMzdjVW9KYnhqRi1EMnFONDYtM2JCaXJLWGsyNHRZNy04WXJCUUZmNi0tZHBOYWI2LXR5U2NUd0ZxZmhUdTRubUcyOEQ5WFpwWUM4QW5sV0hxVlJrTGdmOWdQLXlZb2wtck1FTFE?oc=5",
-  "section": "people",
-  "people": [
-   "젠슨 황"
-  ],
   "flash": false,
   "official": false,
   "also": []
