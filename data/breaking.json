@@ -1,5 +1,1347 @@
 [
  {
+  "id": "4aaf288aee",
+  "time": "2026-12-05T00:32:39+00:00",
+  "title": "엔비디아 덮친 젠슨 황 리스크…내부통제 '중대 결함'에 분기보고서 제출 연기",
+  "ko": "엔비디아 덮친 젠슨 황 리스크…내부통제 '중대 결함'에 분기보고서 제출 연기",
+  "lang": "ko",
+  "outlet": "파이낸셜뉴스",
+  "url": "https://www.fnnews.com/news/202612050909416839",
+  "section": "ai",
+  "people": [
+   "젠슨 황"
+  ],
+  "flash": false,
+  "official": false,
+  "also": []
+ },
+ {
+  "id": "d4f18ace63",
+  "time": "2026-12-05T00:30:01+00:00",
+  "title": "경남 영재교육 대상자 선발 전형…AI부정 차단 속 3천859명 지원",
+  "ko": "경남 영재교육 대상자 선발 전형…AI부정 차단 속 3천859명 지원",
+  "lang": "ko",
+  "outlet": "연합뉴스",
+  "url": "https://www.yna.co.kr/view/AKR20261204128800052",
+  "section": "ai",
+  "people": [],
+  "flash": false,
+  "official": false,
+  "also": []
+ },
+ {
+  "id": "ff4715611c",
+  "time": "2026-12-05T00:30:00+00:00",
+  "title": "[테크톡노트] AI가 세상을 이해하고 미래를 예측한다…'월드 모델'",
+  "ko": "[테크톡노트] AI가 세상을 이해하고 미래를 예측한다…'월드 모델'",
+  "lang": "ko",
+  "outlet": "연합뉴스",
+  "url": "https://www.yna.co.kr/view/AKR20261204113700017",
+  "section": "ai",
+  "people": [],
+  "flash": false,
+  "official": false,
+  "also": []
+ },
+ {
+  "id": "a304442658",
+  "time": "2026-12-05T00:26:14+00:00",
+  "title": "젠슨 황 청문회 \"모른다, 기억 못한다\" 200번 이상",
+  "ko": "젠슨 황 청문회 \"모른다, 기억 못한다\" 200번 이상",
+  "lang": "ko",
+  "outlet": "뉴시스",
+  "url": "https://www.newsis.com/view/NISX20261205_0003896921",
+  "section": "people",
+  "people": [
+   "젠슨 황"
+  ],
+  "flash": false,
+  "official": false,
+  "also": []
+ },
+ {
+  "id": "427df6b97b",
+  "time": "2026-12-05T00:15:00+00:00",
+  "title": "[속보] 비트코인 급락에 투자자 '비명'…28개월 만에 5만달러선 깨져",
+  "ko": "[속보] 비트코인 급락에 투자자 '비명'…28개월 만에 5만달러선 깨져",
+  "lang": "ko",
+  "outlet": "중앙일보",
+  "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE0tcWI2MHZ1elJ0TGU3N0Q5emxCSk9IWTJRTVZUT0pDaU93ZnJoY21TV19lMU9QWVF5b3JqTnpVWmY5UVl3NkZmNjVabnh2R2NyWjNRa3ZvWFJXR01yT2dKTEJn?oc=5",
+  "section": "money",
+  "people": [],
+  "flash": true,
+  "official": false,
+  "also": []
+ },
+ {
+  "id": "5928fa20cf",
+  "time": "2026-12-05T00:12:13+00:00",
+  "title": "[속보]美 F-16, 호르무즈 인근서 추락…트럼프 \"구조된 조종사 상태 좋다\"",
+  "ko": "[속보]美 F-16, 호르무즈 인근서 추락…트럼프 \"구조된 조종사 상태 좋다\"",
+  "lang": "ko",
+  "outlet": "파이낸셜뉴스",
+  "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9EWHJRMjQ5THhNYzNocjhlUzBub0NMZHN2OVFxcm5iRDVnNElMc1hBWjI0UHJvR3NOR1lULUdtMk13akM1Q1Y1YjROeHlYNVVGQUlydDU3MTFnUQ?oc=5",
+  "section": "people",
+  "people": [
+   "트럼프"
+  ],
+  "flash": true,
+  "official": false,
+  "also": [
+   "뉴시스"
+  ]
+ },
+ {
+  "id": "b3a412a4b3",
+  "time": "2026-12-05T00:12:12+00:00",
+  "title": "청문회서 무너진 젠슨 황 'AI 황제' 이미지…무한조사 늪으로",
+  "ko": "청문회서 무너진 젠슨 황 'AI 황제' 이미지…무한조사 늪으로",
+  "lang": "ko",
+  "outlet": "연합뉴스",
+  "url": "https://www.yna.co.kr/view/AKR20261205020400091",
+  "section": "ai",
+  "people": [
+   "젠슨 황"
+  ],
+  "flash": false,
+  "official": false,
+  "also": []
+ },
+ {
+  "id": "7767664234",
+  "time": "2026-12-05T00:11:24+00:00",
+  "title": "[속보]美 F-16, 호르무즈 인근서 추락…트럼프 \"구조된 조종사 상태 좋다\"",
+  "ko": "[속보]美 F-16, 호르무즈 인근서 추락…트럼프 \"구조된 조종사 상태 좋다\"",
+  "lang": "ko",
+  "outlet": "뉴시스",
+  "url": "https://www.newsis.com/view/NISX20261205_0003896914",
+  "section": "people",
+  "people": [
+   "트럼프"
+  ],
+  "flash": true,
+  "official": false,
+  "also": [
+   "파이낸셜뉴스"
+  ]
+ },
+ {
+  "id": "c43fe9d0f9",
+  "time": "2026-12-05T00:11:10+00:00",
+  "title": "House lawmakers release Jensen Huang transcript from interview with Nvidia CEO",
+  "ko": "House lawmakers release Jensen Huang transcript from interview with Nvidia CEO",
+  "lang": "en",
+  "outlet": "CBS News",
+  "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBXNnhsTVg4c2FORzd1VEVia0VjbUstdHZfZnJOUTdCS21zWjNOYjBFbDNOeEQ2dzN6cVRHQmtubzBYSHZxaTNua3N4NkZUMmRaQ3JoZlJzeTFGUkI4U2hvZEFqMXMzWG4zeVAwcnV3?oc=5",
+  "section": "ai",
+  "people": [
+   "젠슨 황"
+  ],
+  "flash": false,
+  "official": false,
+  "also": []
+ },
+ {
+  "id": "9c72e0503c",
+  "time": "2026-12-05T00:07:47+00:00",
+  "title": "美언론 \"F-16, 이란에 격추 가능성\"…트럼프는 \"격추여부 몰라\"",
+  "ko": "美언론 \"F-16, 이란에 격추 가능성\"…트럼프는 \"격추여부 몰라\"",
+  "lang": "ko",
+  "outlet": "연합뉴스",
+  "url": "https://www.yna.co.kr/view/AKR20261205021100071",
+  "section": "people",
+  "people": [
+   "트럼프"
+  ],
+  "flash": false,
+  "official": false,
+  "also": []
+ },
+ {
+  "id": "f3acdb0b4f",
+  "time": "2026-12-05T00:07:22+00:00",
+  "title": "Read the full transcript of Jensen Huang's closed-door interview with House committees",
+  "ko": "Read the full transcript of Jensen Huang's closed-door interview with House committees",
+  "lang": "en",
+  "outlet": "CBS News",
+  "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOMUtHSzU0YnItcW9mQWZrRWMtN1MwaHFITDJhVWpYekNjNGxhVHpwSWt2bmMtUjk3RjdwanVGZ1dZdDdZRm4wM0dKZUxLVGc3cVVTQW5SSFQ5SDV5QnU2Z1FtSkhOQzhWaGFLRlVLc0JjbHZWRFREdFJHYURsZEpETktGOEc5dF9O?oc=5",
+  "section": "people",
+  "people": [
+   "젠슨 황"
+  ],
+  "flash": false,
+  "official": false,
+  "also": []
+ },
+ {
+  "id": "e6e1920a31",
+  "time": "2026-12-05T00:05:00+00:00",
+  "title": "[속보]비트코인, 급락 '충격'",
+  "ko": "[속보]비트코인, 급락 '충격'",
+  "lang": "ko",
+  "outlet": "한국경제",
+  "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFAyT0VqbWxJYmFuR3dHSng0cU9HWTItR29oWEZPTS1ZQ0Qxcjh6ZWdNb1FkZEVkTnhzS2ZWLU1ZTUFiSk9mVXpJSjhrSS1pVHhDY3FTRGJRZDRhOU1lVHlkMDNMTUhYRFZYOEo4Vg?oc=5",
+  "section": "crypto",
+  "people": [],
+  "flash": true,
+  "official": false,
+  "also": []
+ },
+ {
+  "id": "ddb5087c03",
+  "time": "2026-12-05T00:04:22+00:00",
+  "title": "오픈AI·앤트로픽도 中 해킹 위협에 무방비? 국가안보 우려",
+  "ko": "오픈AI·앤트로픽도 中 해킹 위협에 무방비? 국가안보 우려",
+  "lang": "ko",
+  "outlet": "파이낸셜뉴스",
+  "url": "https://www.fnnews.com/news/202612050855230665",
+  "section": "ai",
+  "people": [],
+  "flash": false,
+  "official": false,
+  "also": []
+ },
+ {
+  "id": "3f4ecc028b",
+  "time": "2026-12-05T00:03:00+00:00",
+  "title": "Trump champions tech CEOs a day after Jensen Huang’s crushing Senate grilling",
+  "ko": "Trump champions tech CEOs a day after Jensen Huang’s crushing Senate grilling",
+  "lang": "en",
+  "outlet": "The Guardian",
+  "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPLTZzNkoyWUpJLVZEbnp5S0xkWm9yUnV3MHdnc0JHLTZTekFTamxxbnJFelpCUFl3eWs4NXlfeEMwME9XYkpnanc5SHZCOW1GUnhqQlJDYUxqaE81c3ptYkhDQm4zWDZuMk11VG1QZzFNZk96emNMc1c2UzJNQ2FMMldB?oc=5",
+  "section": "people",
+  "people": [
+   "트럼프",
+   "젠슨 황"
+  ],
+  "flash": false,
+  "official": false,
+  "also": []
+ },
+ {
+  "id": "5e0c00fdc9",
+  "time": "2026-12-05T00:01:00+00:00",
+  "title": "Trump brings his brand of ‘peace through strength’ to a defense forum at the Reagan Library",
+  "ko": "Trump brings his brand of ‘peace through strength’ to a defense forum at the Reagan Library",
+  "lang": "en",
+  "outlet": "AP",
+  "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPWUR6bFl1NmNZNFU2bVh2enQ0ZVFFYnh6SnluOTZ6enVDM3ZTNUtvZEJHQmt5akpVXzJwQktCanhJTldST1NGNmxGRU5QNUFJRlFYRU5leFRLeDI5VU5wODB3cFcwZzFuWWc3cVZjZlNyQ2habUVKSEJjbG9BLWlmeVNWM2xXX0c3TVVsYkhKQ1RkQzZFQ1pHZ0FB?oc=5",
+  "section": "people",
+  "people": [
+   "트럼프"
+  ],
+  "flash": false,
+  "official": false,
+  "also": []
+ },
+ {
+  "id": "900ebfc1f4",
+  "time": "2026-12-05T00:01:00+00:00",
+  "title": "House releases transcript of Jensen Huang’s closed-door testimony about Nvidia scandal",
+  "ko": "House releases transcript of Jensen Huang’s closed-door testimony about Nvidia scandal",
+  "lang": "en",
+  "outlet": "NBC News",
+  "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNb1VTcFZ2OFhRMk9UVDhpUUpnRzc4RlFycWNSc3JldEprVHZYSUVTN2JsejJkRGJvU0VyOU1EUEJlR0ljNW9Id0tNcmJVZ0Y1WmdzNDJ3emctREx5cFdWT0xLRmFKdDJ0U195RGNLbUdfNG05NWs1UGRFd1BkU3dCQUlPejI0U1ZodXFhU0dVSWxsS3JNS0dJbi1RVXphaUwwMTl2LWdBQ3pmelpwTUhhWkt6eXcwSlZKV3VMTHJwbDVYTnc?oc=5",
+  "section": "ai",
+  "people": [
+   "젠슨 황"
+  ],
+  "flash": false,
+  "official": false,
+  "also": []
+ },
+ {
+  "id": "75a729075e",
+  "time": "2026-12-05T00:00:04+00:00",
+  "title": "[IPO챗] 내주 신규 상장 없이 7개사 수요예측",
+  "ko": "[IPO챗] 내주 신규 상장 없이 7개사 수요예측",
+  "lang": "ko",
+  "outlet": "연합뉴스",
+  "url": "https://www.yna.co.kr/view/AKR20261204139500008",
+  "section": "kr",
+  "people": [],
+  "flash": false,
+  "official": false,
+  "also": []
+ },
+ {
+  "id": "f7f58d0ae6",
+  "time": "2026-12-05T00:00:02+00:00",
+  "title": "\"트럼프 2기 미국 달러정책 변화…강달러서 외환시장 개입으로\"",
+  "ko": "\"트럼프 2기 미국 달러정책 변화…강달러서 외환시장 개입으로\"",
+  "lang": "ko",
+  "outlet": "연합뉴스",
+  "url": "https://www.yna.co.kr/view/AKR20261204165500002",
+  "section": "money",
+  "people": [
+   "트럼프"
+  ],
+  "flash": false,
+  "official": false,
+  "also": []
+ },
+ {
+  "id": "bacddbcfee",
+  "time": "2026-12-05T00:00:00+00:00",
+  "title": "빅테크 자체 AI 칩 개발 경쟁에…고성능 MLCC, 내년 1분기도 \"없어서 못 판다\"",
+  "ko": "빅테크 자체 AI 칩 개발 경쟁에…고성능 MLCC, 내년 1분기도 \"없어서 못 판다\"",
+  "lang": "ko",
+  "outlet": "뉴시스",
+  "url": "https://www.newsis.com/view/NISX20261204_0003895867",
+  "section": "ai",
+  "people": [],
+  "flash": false,
+  "official": false,
+  "also": []
+ },
+ {
+  "id": "3b06c1ef9d",
+  "time": "2026-12-05T00:00:00+00:00",
+  "title": "혼란스러운 '롤러 코스피', 프로 포커 플레이어라면 어떻게 살아남을까[인치범의 주식투자 부트캠프]",
+  "ko": "혼란스러운 '롤러 코스피', 프로 포커 플레이어라면 어떻게 살아남을까[인치범의 주식투자 부트캠프]",
+  "lang": "ko",
+  "outlet": "파이낸셜뉴스",
+  "url": "https://www.fnnews.com/news/202612041638414862",
+  "section": "kr",
+  "people": [],
+  "flash": false,
+  "official": false,
+  "also": []
+ },
+ {
+  "id": "a3cc12d38c",
+  "time": "2026-12-05T00:00:00+00:00",
+  "title": "[이번주 증시는?] 6일간 달리더니 하루 만에 '와르르'…코스피 뒤흔든 오픈AI의 경고",
+  "ko": "[이번주 증시는?] 6일간 달리더니 하루 만에 '와르르'…코스피 뒤흔든 오픈AI의 경고",
+  "lang": "ko",
+  "outlet": "파이낸셜뉴스",
+  "url": "https://www.fnnews.com/news/202612050819053588",
+  "section": "ai",
+  "people": [],
+  "flash": false,
+  "official": false,
+  "also": []
+ },
+ {
+  "id": "08dc1f7b0b",
+  "time": "2026-12-04T23:59:34+00:00",
+  "title": "Custody firm Anchorage says it was never Trump Media's bitcoin custodian, despite SEC filings",
+  "ko": "Custody firm Anchorage says it was never Trump Media's bitcoin custodian, despite SEC filings",
+  "lang": "en",
+  "outlet": "CoinDesk",
+  "url": "https://www.coindesk.com/markets/2026/12/04/custody-firm-anchorage-says-it-was-never-trump-media-s-bitcoin-custodian-despite-sec-filings",
+  "section": "crypto",
+  "people": [
+   "트럼프"
+  ],
+  "flash": false,
+  "official": false,
+  "also": []
+ },
+ {
+  "id": "e2217f4fb0",
+  "time": "2026-12-04T23:57:37+00:00",
+  "title": "\"앤트로픽·오픈AI 국가 배후 해커에 취약\"-FT",
+  "ko": "\"앤트로픽·오픈AI 국가 배후 해커에 취약\"-FT",
+  "lang": "ko",
+  "outlet": "뉴시스",
+  "url": "https://www.newsis.com/view/NISX20261205_0003896909",
+  "section": "ai",
+  "people": [],
+  "flash": false,
+  "official": false,
+  "also": []
+ },
+ {
+  "id": "06df6c7669",
+  "time": "2026-12-04T23:55:00+00:00",
+  "title": "You will soon be able to trade stocks almost all day long. What to know about the new 23/5 trading.",
+  "ko": "You will soon be able to trade stocks almost all day long. What to know about the new 23/5 trading.",
+  "lang": "en",
+  "outlet": "MarketWatch",
+  "url": "https://www.marketwatch.com/story/you-will-soon-be-able-to-trade-stocks-almost-all-day-long-what-to-know-about-the-new-23-5-trading-ed3cc239?mod=mw_rss_topstories",
+  "section": "global",
+  "people": [],
+  "flash": false,
+  "official": false,
+  "also": []
+ },
+ {
+  "id": "0a3f29972a",
+  "time": "2026-12-04T23:51:40+00:00",
+  "title": "Trump Media reportedly hit by margin call on bitcoin-backed $200 million loan",
+  "ko": "Trump Media reportedly hit by margin call on bitcoin-backed $200 million loan",
+  "lang": "en",
+  "outlet": "CoinDesk",
+  "url": "https://www.coindesk.com/markets/2026/12/04/trump-media-hit-reportedly-hit-by-margin-call-on-bitcoin-backed-usd200-million-loan",
+  "section": "crypto",
+  "people": [
+   "트럼프"
+  ],
+  "flash": false,
+  "official": false,
+  "also": []
+ },
+ {
+  "id": "3a9b6cb884",
+  "time": "2026-12-04T23:50:42+00:00",
+  "title": "엔비디아, 젠슨황 파장에 분기보고서 제출연기…\"재무통제 중대결함\"(종합)",
+  "ko": "엔비디아, 젠슨황 파장에 분기보고서 제출연기…\"재무통제 중대결함\"(종합)",
+  "lang": "ko",
+  "outlet": "연합뉴스",
+  "url": "https://www.yna.co.kr/view/AKR20261205005651091",
+  "section": "ai",
+  "people": [
+   "젠슨 황"
+  ],
+  "flash": false,
+  "official": false,
+  "also": []
+ },
+ {
+  "id": "f6e5e675a7",
+  "time": "2026-12-04T23:46:31+00:00",
+  "title": "Former Trump official John Bolton sentenced to six months in prison",
+  "ko": "Former Trump official John Bolton sentenced to six months in prison",
+  "lang": "en",
+  "outlet": "CNN",
+  "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQYkZKSlZXS1JGQmFfaHRkbWI2d2lNdGhsSEREcnd6WUhPSzVkSWlHUmlwX1VDakRHY3FRLW1nazVOMHlPZzdtTk1PRnRPd3RwRDhfWV9FTTdaYVhNcS05QWtnd2s5Sm0yQXFJaVE3X0FmNVIxVGFLVnZNWUFRY2VQQ1puc0tBQkxFRjk5ZURLRDc1T3BrOC13OE4ydW5XazY4OVEyOWdfX0tOTktRR0xMZ2IwOEpKRWhOa3AteklTdURjaGdhSExr?oc=5",
+  "section": "people",
+  "people": [
+   "트럼프"
+  ],
+  "flash": false,
+  "official": false,
+  "also": [
+   "Al Jazeera"
+  ]
+ },
+ {
+  "id": "3e41065d98",
+  "time": "2026-12-04T23:40:54+00:00",
+  "title": "전 트럼프 변호사, \"젠슨 황 추문에 트럼프 탄핵될 것\"",
+  "ko": "전 트럼프 변호사, \"젠슨 황 추문에 트럼프 탄핵될 것\"",
+  "lang": "ko",
+  "outlet": "뉴시스",
+  "url": "https://www.newsis.com/view/NISX20261205_0003896903",
+  "section": "people",
+  "people": [
+   "트럼프",
+   "젠슨 황"
+  ],
+  "flash": false,
+  "official": false,
+  "also": []
+ },
+ {
+  "id": "9899f29ef8",
+  "time": "2026-12-04T23:39:00+00:00",
+  "title": "앤트로픽·오픈AI, 中해커에 취약…\"모델가중치 탈취 방어 미흡\"",
+  "ko": "앤트로픽·오픈AI, 中해커에 취약…\"모델가중치 탈취 방어 미흡\"",
+  "lang": "ko",
+  "outlet": "연합뉴스",
+  "url": "https://www.yna.co.kr/view/AKR20261205019800009",
+  "section": "ai",
+  "people": [],
+  "flash": false,
+  "official": false,
+  "also": []
+ },
+ {
+  "id": "8ed245600a",
+  "time": "2026-12-04T23:38:00+00:00",
+  "title": "The S&P 500 is shaking up its ranks, adding these stocks from the energy and healthcare sectors",
+  "ko": "The S&P 500 is shaking up its ranks, adding these stocks from the energy and healthcare sectors",
+  "lang": "en",
+  "outlet": "MarketWatch",
+  "url": "https://www.marketwatch.com/story/the-s-p-500-is-shaking-up-its-ranks-adding-these-stocks-from-the-energy-and-healthcare-sectors-70dc83f4?mod=mw_rss_topstories",
+  "section": "global",
+  "people": [],
+  "flash": false,
+  "official": false,
+  "also": []
+ },
+ {
+  "id": "4b82bb0713",
+  "time": "2026-12-04T23:36:35+00:00",
+  "title": "트럼프 \"푸틴 G20 안 올 듯\"...미중러 2차 정상회담 불발",
+  "ko": "트럼프 \"푸틴 G20 안 올 듯\"...미중러 2차 정상회담 불발",
+  "lang": "ko",
+  "outlet": "파이낸셜뉴스",
+  "url": "https://www.fnnews.com/news/202612050829260636",
+  "section": "people",
+  "people": [
+   "트럼프"
+  ],
+  "flash": false,
+  "official": false,
+  "also": []
+ },
+ {
+  "id": "3d66c2650e",
+  "time": "2026-12-04T23:34:27+00:00",
+  "title": "오픈AI가 망친 반등+젠슨 다시 사임?…\"AI, 터지는 게 아니라 꺼진다\" [김현석의 월스트리트나우]",
+  "ko": "오픈AI가 망친 반등+젠슨 다시 사임?…\"AI, 터지는 게 아니라 꺼진다\" [김현석의 월스트리트나우]",
+  "lang": "ko",
+  "outlet": "한국경제",
+  "url": "https://www.hankyung.com/article/202612051052i",
+  "section": "ai",
+  "people": [],
+  "flash": false,
+  "official": false,
+  "also": []
+ },
+ {
+  "id": "0d8431f693",
+  "time": "2026-12-04T23:33:00+00:00",
+  "title": "비트코인 급락에 유통량 58% 손실권…보유 지갑 43%도 손실",
+  "ko": "비트코인 급락에 유통량 58% 손실권…보유 지갑 43%도 손실",
+  "lang": "ko",
+  "outlet": "연합뉴스",
+  "url": "https://www.yna.co.kr/view/AKR20261204162200002",
+  "section": "crypto",
+  "people": [],
+  "flash": false,
+  "official": false,
+  "also": []
+ },
+ {
+  "id": "283dc5b3ee",
+  "time": "2026-12-04T23:31:10+00:00",
+  "title": "오픈AI, 이용자수 대신 단기 매출 우선…상장 대비",
+  "ko": "오픈AI, 이용자수 대신 단기 매출 우선…상장 대비",
+  "lang": "ko",
+  "outlet": "연합뉴스",
+  "url": "https://www.yna.co.kr/view/AKR20261205017900009",
+  "section": "ai",
+  "people": [],
+  "flash": false,
+  "official": false,
+  "also": []
+ },
+ {
+  "id": "8fbe0d0a6f",
+  "time": "2026-12-04T23:30:01+00:00",
+  "title": "Trump Media transfers $25 million to cover Blockchain.com margin call, source says",
+  "ko": "Trump Media transfers $25 million to cover Blockchain.com margin call, source says",
+  "lang": "en",
+  "outlet": "Reuters",
+  "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPS3JaU29MMTFiaktTRk5fMVlQZXF4dHVhLS1Mc3BhQ0MwZ2VndlJPVXc3OG9vVGhCNXZJbTRNUHp4T2pMVk8xcnQtcVhtRXpKLWlrWDJfYXZkVHphQWRmY2pZOXF2RDlZSC1ZMUZadHVvYzFiOV96dEV0T0MzR0R3dWRGeUtJcFpENEdqa0ZXNXBpc2kyaF8zMjF5NVRpZFh1NUt1Z19QN1d0ZlROR2pOdHlCVjFkWEhEUEE?oc=5",
+  "section": "people",
+  "people": [
+   "트럼프"
+  ],
+  "flash": false,
+  "official": false,
+  "also": []
+ },
+ {
+  "id": "26a5b25e98",
+  "time": "2026-12-04T23:20:14+00:00",
+  "title": "트럼프, 북중 정상회담 질문에 단답…\"우리는 만날 것\"",
+  "ko": "트럼프, 북중 정상회담 질문에 단답…\"우리는 만날 것\"",
+  "lang": "ko",
+  "outlet": "파이낸셜뉴스",
+  "url": "https://www.fnnews.com/news/202612050801003816",
+  "section": "people",
+  "people": [
+   "트럼프"
+  ],
+  "flash": false,
+  "official": false,
+  "also": []
+ },
+ {
+  "id": "e975b4af6d",
+  "time": "2026-12-04T23:15:41+00:00",
+  "title": "트럼프 레임덕 본격화…공화 의원들 강하게 맞선다",
+  "ko": "트럼프 레임덕 본격화…공화 의원들 강하게 맞선다",
+  "lang": "ko",
+  "outlet": "뉴시스",
+  "url": "https://www.newsis.com/view/NISX20261205_0003896890",
+  "section": "people",
+  "people": [
+   "트럼프"
+  ],
+  "flash": false,
+  "official": false,
+  "also": []
+ },
+ {
+  "id": "77d671a5c9",
+  "time": "2026-12-04T23:15:26+00:00",
+  "title": "美 공장 지으려다 中 허가에 막혀…SK하이닉스, 뉴욕 투자 철회 보도",
+  "ko": "美 공장 지으려다 中 허가에 막혀…SK하이닉스, 뉴욕 투자 철회 보도",
+  "lang": "ko",
+  "outlet": "한국경제",
+  "url": "https://www.hankyung.com/article/2026120510407",
+  "section": "ai",
+  "people": [],
+  "flash": false,
+  "official": false,
+  "also": []
+ },
+ {
+  "id": "1ceb7edb6f",
+  "time": "2026-12-04T23:13:09+00:00",
+  "title": "'200조원 부자' 버핏의 마지막길…조촐한 가족장으로 영면(종합)",
+  "ko": "'200조원 부자' 버핏의 마지막길…조촐한 가족장으로 영면(종합)",
+  "lang": "ko",
+  "outlet": "연합뉴스",
+  "url": "https://www.yna.co.kr/view/AKR20261205005851072",
+  "section": "people",
+  "people": [
+   "버핏"
+  ],
+  "flash": false,
+  "official": false,
+  "also": []
+ },
+ {
+  "id": "4b656506c4",
+  "time": "2026-12-04T23:12:44+00:00",
+  "title": "Jensen Huang lost his security clearance and is ‘unlikely’ to get it back, Trump official says",
+  "ko": "Jensen Huang lost his security clearance and is ‘unlikely’ to get it back, Trump official says",
+  "lang": "en",
+  "outlet": "NBC News",
+  "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNaVpJMV9pZDc5MV8tZVktTW9SWi01SU9fMTAteWJyNllUcmZfT3l3MFE2Z0FIVlJUNENxNWtiYkU3aGlMZFBEUllaRG9FZDR4bjZCM1RDUGxfMmFmeE5BOVE0Y0QwQXpNTFlVdXVMbFBzLU94UEFaRXlMdms5Q2FGS1RTQU94aDQ1bDhoY1JRaldYT0wtcDR4cGh6Z1BTc1Q0LTlFNk5NRTVuMUM4V2pIejFjaml1RFczR2JWeHNOQTNCRy0yNTJQNw?oc=5",
+  "section": "people",
+  "people": [
+   "트럼프",
+   "젠슨 황"
+  ],
+  "flash": false,
+  "official": false,
+  "also": []
+ },
+ {
+  "id": "5e3dd17ac4",
+  "time": "2026-12-04T23:11:31+00:00",
+  "title": "\"中 연계 해커들, AI 활용해 美 CIA·FBI 등 잇따라 해킹\"(종합)",
+  "ko": "\"中 연계 해커들, AI 활용해 美 CIA·FBI 등 잇따라 해킹\"(종합)",
+  "lang": "ko",
+  "outlet": "연합뉴스",
+  "url": "https://www.yna.co.kr/view/AKR20261205008151072",
+  "section": "ai",
+  "people": [],
+  "flash": false,
+  "official": false,
+  "also": []
+ },
+ {
+  "id": "3f593d2d92",
+  "time": "2026-12-04T23:08:22+00:00",
+  "title": "Kraken parent Payward clears key hurdle to become U.S. crypto trust bank",
+  "ko": "Kraken parent Payward clears key hurdle to become U.S. crypto trust bank",
+  "lang": "en",
+  "outlet": "CoinDesk",
+  "url": "https://www.coindesk.com/policy/2026/12/04/kraken-parent-payward-clears-key-hurdle-to-become-u-s-crypto-trust-bank",
+  "section": "crypto",
+  "people": [],
+  "flash": false,
+  "official": false,
+  "also": []
+ },
+ {
+  "id": "aa46c13313",
+  "time": "2026-12-04T23:08:00+00:00",
+  "title": "Nvidia’s stock falls further as 10-Q filing is delayed due to ‘material weaknesses’ in its protocols",
+  "ko": "Nvidia’s stock falls further as 10-Q filing is delayed due to ‘material weaknesses’ in its protocols",
+  "lang": "en",
+  "outlet": "MarketWatch",
+  "url": "https://www.marketwatch.com/story/nvidias-stock-slides-as-report-says-the-company-may-miss-its-10-q-filing-deadline-2075860f?mod=mw_rss_topstories",
+  "section": "ai",
+  "people": [],
+  "flash": false,
+  "official": false,
+  "also": []
+ },
+ {
+  "id": "31b2c934cd",
+  "time": "2026-12-04T23:07:00+00:00",
+  "title": "Here’s what lies ahead for Berkshire Hathaway after the passing of Warren Buffett, legendary investor and MarketWatch fan",
+  "ko": "Here’s what lies ahead for Berkshire Hathaway after the passing of Warren Buffett, legendary investor and MarketWatch fan",
+  "lang": "en",
+  "outlet": "MarketWatch",
+  "url": "https://www.marketwatch.com/story/heres-what-lies-ahead-for-berkshire-hathaway-after-the-passing-of-warren-buffett-legendary-investor-and-marketwatch-fan-302e0a6f?mod=mw_rss_topstories",
+  "section": "people",
+  "people": [
+   "버핏"
+  ],
+  "flash": false,
+  "official": false,
+  "also": []
+ },
+ {
+  "id": "575b8a63eb",
+  "time": "2026-12-04T23:05:01+00:00",
+  "title": "AI·반도체 붐에 부산 특성화고 입학 경쟁률 '쑥쑥'",
+  "ko": "AI·반도체 붐에 부산 특성화고 입학 경쟁률 '쑥쑥'",
+  "lang": "ko",
+  "outlet": "연합뉴스",
+  "url": "https://www.yna.co.kr/view/AKR20261204075100051",
+  "section": "ai",
+  "people": [],
+  "flash": false,
+  "official": false,
+  "also": []
+ },
+ {
+  "id": "5ad5cdd44a",
+  "time": "2026-12-04T23:05:00+00:00",
+  "title": "수출 하방 받치는 HBM 등 복합구조칩·SSD…11개월째 세자릿수↑",
+  "ko": "수출 하방 받치는 HBM 등 복합구조칩·SSD…11개월째 세자릿수↑",
+  "lang": "ko",
+  "outlet": "연합뉴스",
+  "url": "https://www.yna.co.kr/view/AKR20261204154600003",
+  "section": "ai",
+  "people": [],
+  "flash": false,
+  "official": false,
+  "also": []
+ },
+ {
+  "id": "ea92f2162d",
+  "time": "2026-12-04T23:01:41+00:00",
+  "title": "급락한 코스피에 산타 올까…26번 중 14번만 웃었다",
+  "ko": "급락한 코스피에 산타 올까…26번 중 14번만 웃었다",
+  "lang": "ko",
+  "outlet": "한국경제",
+  "url": "https://www.hankyung.com/article/2026120510077",
+  "section": "kr",
+  "people": [],
+  "flash": false,
+  "official": false,
+  "also": []
+ },
+ {
+  "id": "ed6c16dda0",
+  "time": "2026-12-04T23:00:06+00:00",
+  "title": "아이돌에 꽂힌 줄 알았는데…K팝에 빠졌던 고수들 눈 돌린 곳 [배성수의 액티브 ETF로 보는 최신 트렌드]",
+  "ko": "아이돌에 꽂힌 줄 알았는데…K팝에 빠졌던 고수들 눈 돌린 곳 [배성수의 액티브 ETF로 보는 최신 트렌드]",
+  "lang": "ko",
+  "outlet": "한국경제",
+  "url": "https://www.hankyung.com/article/202612040365i",
+  "section": "money",
+  "people": [],
+  "flash": false,
+  "official": false,
+  "also": []
+ },
+ {
+  "id": "7aa58f7a07",
+  "time": "2026-12-04T23:00:02+00:00",
+  "title": "[금주의 관심인물] '굿바이 거장' 워런 버핏·'심야소집 갑질' 이해욱",
+  "ko": "[금주의 관심인물] '굿바이 거장' 워런 버핏·'심야소집 갑질' 이해욱",
+  "lang": "ko",
+  "outlet": "연합뉴스",
+  "url": "https://www.yna.co.kr/view/AKR20261204156200505",
+  "section": "people",
+  "people": [
+   "버핏"
+  ],
+  "flash": false,
+  "official": false,
+  "also": []
+ },
+ {
+  "id": "4fc12bf445",
+  "time": "2026-12-04T23:00:00+00:00",
+  "title": "주가 누르면 세금 더 낸다…저PBR株 반란 시작될까[갈림길 선 코스피①]",
+  "ko": "주가 누르면 세금 더 낸다…저PBR株 반란 시작될까[갈림길 선 코스피①]",
+  "lang": "ko",
+  "outlet": "뉴시스",
+  "url": "https://www.newsis.com/view/NISX20261204_0003896034",
+  "section": "kr",
+  "people": [],
+  "flash": false,
+  "official": false,
+  "also": []
+ },
+ {
+  "id": "f957532e2b",
+  "time": "2026-12-04T23:00:00+00:00",
+  "title": "\"AI로 만든 실사인데 진짜인 척?\"…이런 영상 인스타 추천 안 뜬다",
+  "ko": "\"AI로 만든 실사인데 진짜인 척?\"…이런 영상 인스타 추천 안 뜬다",
+  "lang": "ko",
+  "outlet": "뉴시스",
+  "url": "https://www.newsis.com/view/NISX20261204_0003895912",
+  "section": "ai",
+  "people": [],
+  "flash": false,
+  "official": false,
+  "also": []
+ },
+ {
+  "id": "807a209c29",
+  "time": "2026-12-04T23:00:00+00:00",
+  "title": "57세 직장인 \"임피로 월급 줄고 주가는 떨어져…노후 괜찮을까요\"[재테크 Q&A]",
+  "ko": "57세 직장인 \"임피로 월급 줄고 주가는 떨어져…노후 괜찮을까요\"[재테크 Q&A]",
+  "lang": "ko",
+  "outlet": "파이낸셜뉴스",
+  "url": "https://www.fnnews.com/news/202612041419576781",
+  "section": "kr",
+  "people": [],
+  "flash": false,
+  "official": false,
+  "also": []
+ },
+ {
+  "id": "1f7d673ea9",
+  "time": "2026-12-04T23:00:00+00:00",
+  "title": "\"3만9000원에 사서 23만원에 팔았다\"…워런 버핏 만난 전문가의 조언",
+  "ko": "\"3만9000원에 사서 23만원에 팔았다\"…워런 버핏 만난 전문가의 조언",
+  "lang": "ko",
+  "outlet": "파이낸셜뉴스",
+  "url": "https://www.fnnews.com/news/202612042135019298",
+  "section": "people",
+  "people": [
+   "버핏"
+  ],
+  "flash": false,
+  "official": false,
+  "also": []
+ },
+ {
+  "id": "3b55c4e81f",
+  "time": "2026-12-04T22:57:12+00:00",
+  "title": "[다음주 경제] 경상흑자 신기록 이어갈까…미국 또 금리 올리나",
+  "ko": "[다음주 경제] 경상흑자 신기록 이어갈까…미국 또 금리 올리나",
+  "lang": "ko",
+  "outlet": "연합뉴스",
+  "url": "https://www.yna.co.kr/view/AKR20261205016000002",
+  "section": "money",
+  "people": [],
+  "flash": false,
+  "official": false,
+  "also": []
+ },
+ {
+  "id": "a275b9c2d6",
+  "time": "2026-12-04T22:45:00+00:00",
+  "title": "Nvidia's Jensen Huang to appear for classified hearing with House Intelligence Committee",
+  "ko": "Nvidia's Jensen Huang to appear for classified hearing with House Intelligence Committee",
+  "lang": "en",
+  "outlet": "CBS News",
+  "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOR2JGQW9nWHA3SFg1WEQ4dklSUHNWUVlZOC1UcUtPc2FqODBJWDR0NjNybjBsbTd4MGp1UXpwenhuQ0NCOV9WU012UzAzZTh5eW5hOGVuWkM1U3AyRzg4NHh0WV9laEEwSWlOcHQtUVJRUUthUEdVaXFlTkxvX3RfR0UxcTBBdW8ydFVwNkNzSQ?oc=5",
+  "section": "ai",
+  "people": [
+   "젠슨 황"
+  ],
+  "flash": false,
+  "official": false,
+  "also": []
+ },
+ {
+  "id": "b774c82b57",
+  "time": "2026-12-04T22:40:33+00:00",
+  "title": "Trump Administration Vows to Save John Wayne’s Name in Airport Standoff",
+  "ko": "Trump Administration Vows to Save John Wayne’s Name in Airport Standoff",
+  "lang": "en",
+  "outlet": "New York Times",
+  "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOY2x1Q0hTdEVFUFZocmw5Rk5VeG5ldGdMd0pDMDh5a2RvSmdEcEx1c0hZX05pOWlhMDJFd0I1dldBeG5OY2pSa1FDMHlULVFFNTRieVhSYXk5dGFSNWFCWnNzZ21LX3Z5aGpQR0VDdkx2TEtEVXhtWVh3eUUwY2RqMGVvVks1ZVVqUmI5MURDd0JfbjFLN3c?oc=5",
+  "section": "people",
+  "people": [
+   "트럼프"
+  ],
+  "flash": false,
+  "official": false,
+  "also": []
+ },
+ {
+  "id": "2e0056f47f",
+  "time": "2026-12-04T22:39:20+00:00",
+  "title": "Judge allows Kennedy Center to close, but Trump seeks 'recognition' before renovations",
+  "ko": "Judge allows Kennedy Center to close, but Trump seeks 'recognition' before renovations",
+  "lang": "en",
+  "outlet": "ABC News",
+  "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOazFVd3VUeVBDNUFvdlB3dmpMcVZSd3o0T1NJLVlFUi1zME41RmhnOXBVMUNCakhSZWR6MzFKQllpci13Sk5JdUVIcmJPM0hvNHprR3d2bE10QTNNVmxBMVVxTGJOdl9sdEpobXZwUV9lWWpKVG11OG5EeXFqd0d0U044ZG5YQ2xxZHlYRG9Genk5ZWJieDVDQ212LUxnUmpGQzRJQ9IBqgFBVV95cUxPUGVtaURJWE1KWjNhUURJVUZFOXZsTTluY1ROQTRzaFN6cEJhcHVRbHdfMzljWVlwZFBBalFfQm9TWmFxTmxla3JscUpERWtNX21wbXEyV3NLUk1ObldhdHotQ0pWLWwyaEt3dUpsNGFzUDVOdkNPaWtsRm85Mm9qVm1wX1FwTlM5ZXpldmJNc3czWDExTkM0bHpyR3ZNbUhvVGFKWjhxdU9uZw?oc=5",
+  "section": "people",
+  "people": [
+   "트럼프"
+  ],
+  "flash": false,
+  "official": false,
+  "also": []
+ },
+ {
+  "id": "6204e787d3",
+  "time": "2026-12-04T22:38:00+00:00",
+  "title": "Jensen Huang expected to testify for third time on Capitol Hill",
+  "ko": "Jensen Huang expected to testify for third time on Capitol Hill",
+  "lang": "en",
+  "outlet": "Politico",
+  "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPUGhfbEtNSFNxWW5MQUdmczZHTVg1NUYtaFZ3cHJfbk13RG1GTFVkeHUyS3AwNlJBV1Rac3JtMk05aVJNQXZtNjZWdzZMUkNQWF9hcFBTZVYxNDNkdHQ1Ymc4Y0RzeUR6NXI5YnF2Tl9teVdqWE8tTjdwRmgySVNzWnB3NVFpLVdLcFAyejFvX2NWZw?oc=5",
+  "section": "people",
+  "people": [
+   "젠슨 황"
+  ],
+  "flash": false,
+  "official": false,
+  "also": []
+ },
+ {
+  "id": "905c692939",
+  "time": "2026-12-04T22:33:19+00:00",
+  "title": "[단독]한동대 개교 후 '31년 무감독 양심시험'…AI 부정행위 '경종'",
+  "ko": "[단독]한동대 개교 후 '31년 무감독 양심시험'…AI 부정행위 '경종'",
+  "lang": "ko",
+  "outlet": "뉴시스",
+  "url": "https://www.newsis.com/view/NISX20261205_0003896876",
+  "section": "ai",
+  "people": [],
+  "flash": false,
+  "official": false,
+  "also": []
+ },
+ {
+  "id": "2bd7752e61",
+  "time": "2026-12-04T22:30:58+00:00",
+  "title": "젠슨황 다음 타깃으로 궁지 몰린 러트닉…트럼프는 계속 엄호",
+  "ko": "젠슨황 다음 타깃으로 궁지 몰린 러트닉…트럼프는 계속 엄호",
+  "lang": "ko",
+  "outlet": "연합뉴스",
+  "url": "https://www.yna.co.kr/view/AKR20261205013300071",
+  "section": "people",
+  "people": [
+   "트럼프",
+   "젠슨 황"
+  ],
+  "flash": false,
+  "official": false,
+  "also": []
+ },
+ {
+  "id": "923a88a7df",
+  "time": "2026-12-04T22:28:56+00:00",
+  "title": "엔비디아 이사회, \"젠슨 황의 불륜 조사\" 발표",
+  "ko": "엔비디아 이사회, \"젠슨 황의 불륜 조사\" 발표",
+  "lang": "ko",
+  "outlet": "뉴시스",
+  "url": "https://www.newsis.com/view/NISX20261205_0003896877",
+  "section": "ai",
+  "people": [
+   "젠슨 황"
+  ],
+  "flash": false,
+  "official": false,
+  "also": []
+ },
+ {
+  "id": "a46a202384",
+  "time": "2026-12-04T22:28:00+00:00",
+  "title": "Trump says he’d ‘rather not focus on’ Epstein files as he reviews bill seeking their release",
+  "ko": "Trump says he’d ‘rather not focus on’ Epstein files as he reviews bill seeking their release",
+  "lang": "en",
+  "outlet": "The Guardian",
+  "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBqekxRd3dzbnVFSzEwcjJsOVcxUlg0c1pieGpuanFySkRycmRQTEU3aDc2RnhEVFdvNU5Ca05zVHc4cGxLMGVuWW9LclBYTW1DenZpZm1WanVrdlVmSkQtUmtNQ0MzMXI2QTNkNlAyMnZqSm5vWi1sOU9IMFQ?oc=5",
+  "section": "people",
+  "people": [
+   "트럼프"
+  ],
+  "flash": false,
+  "official": false,
+  "also": []
+ },
+ {
+  "id": "b52928be60",
+  "time": "2026-12-04T22:25:27+00:00",
+  "title": "뉴욕증시, 엔비디아·오픈AI 겹악재에 하락…나스닥 2.4%↓(종합)",
+  "ko": "뉴욕증시, 엔비디아·오픈AI 겹악재에 하락…나스닥 2.4%↓(종합)",
+  "lang": "ko",
+  "outlet": "연합뉴스",
+  "url": "https://www.yna.co.kr/view/AKR20261205008951072",
+  "section": "ai",
+  "people": [],
+  "flash": false,
+  "official": false,
+  "also": []
+ },
+ {
+  "id": "ef3b6e5dec",
+  "time": "2026-12-04T22:24:31+00:00",
+  "title": "Nvidia is investigating Jensen Huang over conflicts of interest",
+  "ko": "Nvidia is investigating Jensen Huang over conflicts of interest",
+  "lang": "en",
+  "outlet": "CNN",
+  "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPaVJrb3NiSEx6ZmJ1TnJGSXhNMTNXWDdjTjByVVlqMEhhSFZoX1o2M2JBaGZEZTZnOHZjYkw3S3Rqd0NOSjZIOVNKeHB1SENPdVlNdDZiRFlqSE9qejZhR0tVNEtmYURWZVpVN1NsVFk4YmpLYzZfNE96eHJNbmttSWxZM3dNSXU1NkE?oc=5",
+  "section": "ai",
+  "people": [
+   "젠슨 황"
+  ],
+  "flash": false,
+  "official": false,
+  "also": []
+ },
+ {
+  "id": "a777ff6183",
+  "time": "2026-12-04T22:20:00+00:00",
+  "title": "‘No one is coming to save you’: Nvidia hearings preview oversight of Trump admin",
+  "ko": "‘No one is coming to save you’: Nvidia hearings preview oversight of Trump admin",
+  "lang": "en",
+  "outlet": "Politico",
+  "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPZVVEQVY3ekptOGIwMVdPNmJwY3ZPU2JfMUZCblZ3aUR1VUFwclk0OXNZNzZkNjFtZldYMTJaalJFUzV0OFBibGNScTlGTi1qM19ZdDhoLUVYdXBHc2RZSVk2TUI3bzRJd180YXd3YVFIYVhHMV8tQTUyYk9yekxfcjZ5VjRQaTh0d3NhNQ?oc=5",
+  "section": "ai",
+  "people": [
+   "트럼프"
+  ],
+  "flash": false,
+  "official": false,
+  "also": []
+ },
+ {
+  "id": "f2476c2805",
+  "time": "2026-12-04T22:17:50+00:00",
+  "title": "Nvidia CEO Jensen Huang to testify before house intel committee in classified hearing",
+  "ko": "Nvidia CEO Jensen Huang to testify before house intel committee in classified hearing",
+  "lang": "en",
+  "outlet": "CNBC",
+  "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPLUJvZVB3aUZSMjFtQmdwSFZodEQtSk04VU1aVzN3U2RELUJXS04tYlpLVlhtZEFVZnl0Nnk2eXNJdFhOZjllWXoyWUNCRzR3dVlNSXVmcjRpZTRlVXFVaGdsM1RTcVQyaHdDX0tiQmxsUTBZRUQ4LVNId1VQZ0Y1dmMwNkRqdndTOUFOWEk0OEo5c0Mwc0l5aUNMUkVJOVpiVlp4TXhfNWtoeGhzbUVVTTExMDc5S09XWTZ3VDY3OXVaTXhqRFlF?oc=5",
+  "section": "ai",
+  "people": [
+   "젠슨 황"
+  ],
+  "flash": false,
+  "official": false,
+  "also": []
+ },
+ {
+  "id": "01de36af0f",
+  "time": "2026-12-04T22:17:00+00:00",
+  "title": "Trump pardons singer Billie Holiday, golfer Stephen Ames and dozens of others in latest round of clemency",
+  "ko": "Trump pardons singer Billie Holiday, golfer Stephen Ames and dozens of others in latest round of clemency",
+  "lang": "en",
+  "outlet": "CBS News",
+  "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPN2p3aGlYS3lZS21HeW9xM0ZFd1ozMjBMUEJPNjgxd2ZaenBCTVF5aVQ5OXMtTEFJMHNKNkUybWFoV0h5RlVWQjJJdk9rSDlIbm5KZVZIdXJ5VHBOdmRaSUJxOG93VE5wbF9TSUlNSTlSOXkxdEZJRjg0WFdoc09mMkxOLS03OUU?oc=5",
+  "section": "people",
+  "people": [
+   "트럼프"
+  ],
+  "flash": false,
+  "official": false,
+  "also": []
+ },
+ {
+  "id": "5ffba7735d",
+  "time": "2026-12-04T22:16:45+00:00",
+  "title": "\"삼성전자, 美 냉각업체 모덱서스 인수 막바지\"",
+  "ko": "\"삼성전자, 美 냉각업체 모덱서스 인수 막바지\"",
+  "lang": "ko",
+  "outlet": "연합뉴스",
+  "url": "https://www.yna.co.kr/view/AKR20261205012700009",
+  "section": "ai",
+  "people": [],
+  "flash": false,
+  "official": false,
+  "also": []
+ },
+ {
+  "id": "85db40ada9",
+  "time": "2026-12-04T22:15:23+00:00",
+  "title": "Jensen Huang to testify at closed-door House Intelligence hearing Dec. 10, committee says",
+  "ko": "Jensen Huang to testify at closed-door House Intelligence hearing Dec. 10, committee says",
+  "lang": "en",
+  "outlet": "CNBC",
+  "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQeENGQUp5R2JrQUFTXzZPbWo1TnNUbVZfWGFIb1NEaVBpNHR3cE9BVGQ1T3hsZUNuNkM2aUcyczJkU2FmNGgyQ2lHcHhOREFfQzRwbk5wQTM3YWVtQ0I5Q3FrR0syLWVYaTgxYThfeVZTanNDc1RLSHBXVmVGSnJTZ2RnYzJOTWdSQ3hnbnpNT2xSUdIBlwFBVV95cUxOekctVW1rTnhPaDZ0S1RGRExseE5RbjQ1N3BiMGRoNzVnMWZzQnRmcV9EREN0TDBERTExNmFmWFR0UkIzbXdXT1IyYk5aR2RqMWZIOG8zTVg1NDB5YzFXSlUxcmxUc2lTLS1wTmVoOXcyRTluRkNZUWJuV3VnR1NyanpiSEI5bXhOb0tiZkRUc2t1QmRoQXB3?oc=5",
+  "section": "people",
+  "people": [
+   "젠슨 황"
+  ],
+  "flash": false,
+  "official": false,
+  "also": []
+ },
+ {
+  "id": "bb736a57ee",
+  "time": "2026-12-04T22:08:25+00:00",
+  "title": "엔비디아 7.8% 급락…오픈AI 매출 우려까지 덮쳐 [뉴욕증시 브리핑]",
+  "ko": "엔비디아 7.8% 급락…오픈AI 매출 우려까지 덮쳐 [뉴욕증시 브리핑]",
+  "lang": "ko",
+  "outlet": "한국경제",
+  "url": "https://www.hankyung.com/article/2026120509717",
+  "section": "ai",
+  "people": [],
+  "flash": false,
+  "official": false,
+  "also": []
+ },
+ {
+  "id": "ff247470b7",
+  "time": "2026-12-04T22:06:02+00:00",
+  "title": "Trump Media Could Get Rekt as Bitcoin Breaches Estimated Loan Liquidation Levels",
+  "ko": "Trump Media Could Get Rekt as Bitcoin Breaches Estimated Loan Liquidation Levels",
+  "lang": "en",
+  "outlet": "Decrypt",
+  "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQMkxjS19YNldrWDdyUmhaVDcxanBFUTBRU0Y2Z20wV2E2ank1a0tWaW9SalJvVXdKWk1BRzhZWHZVV2lqRTFzdHN3RmtCN2prbF9NZUhYY1NYSnJyYzZ1T2dySEM3U3h3djE5TmgzM1BoU19QUWFPcnYwNFg4anhzUzRfdThMVkhYZTN2UXhGdkxUSzQzMjlCRFBHZ04?oc=5",
+  "section": "crypto",
+  "people": [
+   "트럼프"
+  ],
+  "flash": false,
+  "official": false,
+  "also": []
+ },
+ {
+  "id": "c7e5baca89",
+  "time": "2026-12-04T22:04:28+00:00",
+  "title": "Ex-Trump adviser John Bolton sentenced to 6 months over classified docs, tells judge 'I am sorry'",
+  "ko": "Ex-Trump adviser John Bolton sentenced to 6 months over classified docs, tells judge 'I am sorry'",
+  "lang": "en",
+  "outlet": "ABC News",
+  "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPMjZPQzMtU29pWEszZjl3QnptUHJLZXBiLW9SWEVYYk1xTkVJSFduUjUweEtoUFB5NXJXeDF5TFZTUkkzQl9ucm5QRmdERGRTRWNhU05OWWV0ZWxVNEVJQlh0M1psdERuSXBaLTVObVFMNHhNdnpIUm4xbUQ5VUdzV3hVdUxKTkZPVU56NmNtaWNjMV9wNjE4TGNEODlySl81SnNCd3Bob9IBrAFBVV95cUxQdWNKOVhaNlVXcktaUjVmSU5fMnozeWMtQUNMbGhSVzZVeko1SmFfSm5teTJKanp0ZlZWU3JxdHRnSlFydFQ4cjktN1RUM0VneklQZHZ0MDN5YWpjZklkY1ZManNxUUFhTlBNUmV2cUxPNjdBRVM5ckw4Y1Y1NDhKRHpaeFliLTdESEl3c18tZ1Eya1NmM25CUVl0WXdZb2Q4TkswS3ZQN2ZTNmRx?oc=5",
+  "section": "people",
+  "people": [
+   "트럼프"
+  ],
+  "flash": false,
+  "official": false,
+  "also": []
+ },
+ {
+  "id": "ee5cd316c8",
+  "time": "2026-12-04T22:01:09+00:00",
+  "title": "US judge says Kennedy Center can close in bump for Trump",
+  "ko": "US judge says Kennedy Center can close in bump for Trump",
+  "lang": "en",
+  "outlet": "Al Jazeera",
+  "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNdjRWWjNndWdBQUI4Z0xkNVlsZUtKektrNklKOTlYWW1lMFJFNXQ0U0ZvWFdQWURGb0NCaEg2bFZiSVlkWFRFQ29EbmczeFZWSk9IVU1YWEV2OFU4aVpuZW1QejE5ckNGSWJLVlJhMWZoaVJGZlB0S25HdVVERDVGR3NRTm5RS3FGemhXZkZRYmJlWlhKdkRGOUlpUGhGUdIBowFBVV95cUxPZVV3VzJqYVFQRVZqVXBHaXV5YTZEV1F0TDVGdDBjRExCT2tKUjhhNk80eWRYRmJraGhwYVBVdXIzeno3a0tXN1I2LXduN1h2SEdCVlZWSnU5NThOcWx2cUs0V3h2Ym1jazVLdHBXZk9pcmhKVzdhVlFQU3JuaXNfSUNBemtPaDBmd25ZUU9lazFvLU83OVRCSnM3dlJndkxwSzNF?oc=5",
+  "section": "people",
+  "people": [
+   "트럼프"
+  ],
+  "flash": false,
+  "official": false,
+  "also": [
+   "Politico"
+  ]
+ },
+ {
+  "id": "3ee9755035",
+  "time": "2026-12-04T22:01:00+00:00",
+  "title": "\"누구나 창작자\"…부산국제AI영화제가 보여준 가능성",
+  "ko": "\"누구나 창작자\"…부산국제AI영화제가 보여준 가능성",
+  "lang": "ko",
+  "outlet": "연합뉴스",
+  "url": "https://www.yna.co.kr/view/AKR20261204066600051",
+  "section": "ai",
+  "people": [],
+  "flash": false,
+  "official": false,
+  "also": []
+ },
+ {
+  "id": "26052c68af",
+  "time": "2026-12-04T22:00:20+00:00",
+  "title": "[마켓人] 경제개혁 운동 벌여온 김우찬 코스닥시장위원장",
+  "ko": "[마켓人] 경제개혁 운동 벌여온 김우찬 코스닥시장위원장",
+  "lang": "ko",
+  "outlet": "연합뉴스",
+  "url": "https://www.yna.co.kr/view/AKR20261201175100008",
+  "section": "kr",
+  "people": [],
+  "flash": false,
+  "official": false,
+  "also": []
+ },
+ {
+  "id": "8ec081c377",
+  "time": "2026-12-04T22:00:09+00:00",
+  "title": "대전 반도체거점연구소 청신호?…'3대 메가' 연관성 강조 통했다",
+  "ko": "대전 반도체거점연구소 청신호?…'3대 메가' 연관성 강조 통했다",
+  "lang": "ko",
+  "outlet": "연합뉴스",
+  "url": "https://www.yna.co.kr/view/AKR20261204102400063",
+  "section": "ai",
+  "people": [],
+  "flash": false,
+  "official": false,
+  "also": []
+ },
+ {
+  "id": "befc81785a",
+  "time": "2026-12-04T22:00:00+00:00",
+  "title": "반도체가 벌어온 달러에 원화값 1320원대로…내년 1200원대 전망도",
+  "ko": "반도체가 벌어온 달러에 원화값 1320원대로…내년 1200원대 전망도",
+  "lang": "ko",
+  "outlet": "뉴시스",
+  "url": "https://www.newsis.com/view/NISX20261204_0003896548",
+  "section": "ai",
+  "people": [],
+  "flash": false,
+  "official": false,
+  "also": []
+ },
+ {
+  "id": "78af2e32a7",
+  "time": "2026-12-04T22:00:00+00:00",
+  "title": "계란 한 판 6000원대로 떨어졌는데…AI에 다시 오를라",
+  "ko": "계란 한 판 6000원대로 떨어졌는데…AI에 다시 오를라",
+  "lang": "ko",
+  "outlet": "뉴시스",
+  "url": "https://www.newsis.com/view/NISX20261204_0003895280",
+  "section": "ai",
+  "people": [],
+  "flash": false,
+  "official": false,
+  "also": []
+ },
+ {
+  "id": "9eacb3224e",
+  "time": "2026-12-04T22:00:00+00:00",
+  "title": "삼전닉스 개미들 비명…'오픈AI 악재'에 다시 급락",
+  "ko": "삼전닉스 개미들 비명…'오픈AI 악재'에 다시 급락",
+  "lang": "ko",
+  "outlet": "파이낸셜뉴스",
+  "url": "https://www.fnnews.com/news/202612042218276530",
+  "section": "ai",
+  "people": [],
+  "flash": false,
+  "official": false,
+  "also": []
+ },
+ {
+  "id": "94de9d6e24",
+  "time": "2026-12-04T22:00:00+00:00",
+  "title": "Watch live: Trump gives remarks at Reagan National Defense Forum",
+  "ko": "Watch live: Trump gives remarks at Reagan National Defense Forum",
+  "lang": "en",
+  "outlet": "The Hill",
+  "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOb0xEeHdjSFp1S1Zuc3dqOG1jZU5CMGJHLURFM3l5YlFTaVNfM0JYdThGOGhsMDF0YlJGWFotNzdTckFSWlBJTlFJRzIxa3huZFdkU0owVG00TXlDY29FUmpkVWt2MnhpRmIzaXNHOE1KbUV0Yy1PbG42amhGMmhaYWp4RXQ4elNMYTk0Mk1QWEhKYVhwUWhaX2laRkk0eXZ2eFRpMklFeWdMZ1ZfMVphOU5uQW01R0prTWlQN1hSMjh1REXSAcgBQVVfeXFMUHM5Y1BfNFE2azlxWXRSenBvVzA4TEhySEJfSW9qN3k2Zkw1bW1EVTRmZTBlSFQ5R2xEbGdETV9UYnNlMHRnVFQwVlBkU1pBUVBIMTFqZ3FTb0RQbElTTVpVbDNlaEl5NDhHTldYTngzR1Q5RjU1NTNHZzdnazR6VXFvM3ZycGxWcm9ETXdmVEJFS0lOaUd3b2ZzYTYzV0hkRC1XTGliNDNMZ2tEMlo5S0ZORnAzQ0pXS2RkRm05QXpLRnZQWXBmM2U?oc=5",
+  "section": "people",
+  "people": [
+   "트럼프"
+  ],
+  "flash": false,
+  "official": false,
+  "also": []
+ },
+ {
+  "id": "95d15100e6",
+  "time": "2026-12-04T22:00:00+00:00",
+  "title": "Republicans seek rare distance from Trump on Jensen Huang: From the Politics Desk",
+  "ko": "Republicans seek rare distance from Trump on Jensen Huang: From the Politics Desk",
+  "lang": "en",
+  "outlet": "NBC News",
+  "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNdmtReERucWdXYnRmVjFjUGN6Yndia1hTRU5mU1NkUjFSYzUwak82Ym1CemdDaUcyZEgwTDVXWFJkX2xwS1BNN2JuX0l2czZqYXdJVGFDY0d1LVJlb1MxdUF4ZVhPb19VQWoyQ2EzZG9ScmhHN3hmR1p0aGY4dTBnVmZqMkdIaWc2SzFrbkZtVWNxbUo5NXdFU1F5bXFQNlB0NXFaMTRSSUxGX0o3SVROekI2ZmpBLUhjOGZUb0pn?oc=5",
+  "section": "people",
+  "people": [
+   "트럼프",
+   "젠슨 황"
+  ],
+  "flash": false,
+  "official": false,
+  "also": []
+ },
+ {
+  "id": "7f69342b57",
+  "time": "2026-12-04T21:59:43+00:00",
+  "title": "트럼프, TSMC 美공장 기공식서 \"반도체 지배해야 미래 지배\"",
+  "ko": "트럼프, TSMC 美공장 기공식서 \"반도체 지배해야 미래 지배\"",
+  "lang": "ko",
+  "outlet": "연합뉴스",
+  "url": "https://www.yna.co.kr/view/AKR20261205010100071",
+  "section": "ai",
+  "people": [
+   "트럼프"
+  ],
+  "flash": false,
+  "official": false,
+  "also": []
+ },
+ {
+  "id": "0b56346841",
+  "time": "2026-12-04T21:55:57+00:00",
+  "title": "Trump posthumously pardons jazz legend Billie Holiday",
+  "ko": "Trump posthumously pardons jazz legend Billie Holiday",
+  "lang": "en",
+  "outlet": "BBC",
+  "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE83cnVFclVzS2V2YnhzT1BKV1JOcDZiOTc3Q25ZdnBsZ0VTdjkzUDMzSjlISGFZeGpnVGFzX2JnV055SEx6eTJ1aGtaZGJrZ25IemVfcVcwNWxycGM?oc=5",
+  "section": "people",
+  "people": [
+   "트럼프"
+  ],
+  "flash": false,
+  "official": false,
+  "also": []
+ },
+ {
+  "id": "f29f95bf79",
+  "time": "2026-12-04T21:53:50+00:00",
+  "title": "Trump’s Chip Industry Love Fest Has One Notable Absence: Jensen Huang",
+  "ko": "Trump’s Chip Industry Love Fest Has One Notable Absence: Jensen Huang",
+  "lang": "en",
+  "outlet": "New York Times",
+  "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQNHVIXzBWdVVvcjVyTXhHd2FLaHloV2ZVTVBGWkhMYjFtRi1yWG5WRk11UldTMFNRbG9HcTZYYmNwY3JEZXl6aDl6Y2VZSGFKdVVGdkNqU21BV1NXbFk5Vjh2QXNmVExEOExfZmtuZjB1TVEyaDZEQXI5azM0UDFqNmMwdG84dkpEMHl3?oc=5",
+  "section": "ai",
+  "people": [
+   "트럼프",
+   "젠슨 황"
+  ],
+  "flash": false,
+  "official": false,
+  "also": []
+ },
+ {
+  "id": "654f3f0c8a",
+  "time": "2026-12-04T21:47:59+00:00",
+  "title": "중국 해커들, 인공지능 해킹도구 사용 미 CIA·FBI 침입",
+  "ko": "중국 해커들, 인공지능 해킹도구 사용 미 CIA·FBI 침입",
+  "lang": "ko",
+  "outlet": "뉴시스",
+  "url": "https://www.newsis.com/view/NISX20261205_0003896872",
+  "section": "ai",
+  "people": [],
+  "flash": false,
+  "official": false,
+  "also": []
+ },
+ {
+  "id": "075bf3b28a",
+  "time": "2026-12-04T21:44:38+00:00",
+  "title": "Trump’s ex-national security adviser Bolton sentenced to six months in prison",
+  "ko": "Trump’s ex-national security adviser Bolton sentenced to six months in prison",
+  "lang": "en",
+  "outlet": "Al Jazeera",
+  "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNUXZwM3dkcmVfa1ljSUdwUW84NERCMHBpOUg4V1B4WFF2aFhEQlNMWjNhQTFZZHhXSEhkSVh2cms0RlN0ODZKemNfRlNMTTlISXdHVHgtcWlfaUxoNUwtZFdpVEptMHpVU25ZTFVXMElLNVBLdkV1dDByQUkxenRIQklTeDBLZ3N1Si1BR25KcWdVdDBPLU14YXAxZDNwWml3RVhMTEIxY3RvQ3dyT2V0ckdKV3JMNlXSAbwBQVVfeXFMTkdGZFY5VzRMWUVDRVdGcHB3WENHY0ROZzUtUDNPUTVDUnBTRjdGQzJjMnFwcU5PMm1Zd1NRMXBJZjFreWJqOHFsdFNYNk9acWJVcE1aT0VrQll2cl9VNlRSa2JKYVZfWWlxRms0YnFid2RobEcwSUtILUlkVGdneVZqNXBFV3o1NTR2bnp6aUZZS2VkTEJTNnZBcWNBTnFhdnVNYjE3QkJDQk1uZ1ZEQVg2bHZHbTQydTBiY0M?oc=5",
+  "section": "people",
+  "people": [
+   "트럼프"
+  ],
+  "flash": false,
+  "official": false,
+  "also": [
+   "CNN"
+  ]
+ },
+ {
+  "id": "1ebf6b183e",
+  "time": "2026-12-04T21:44:00+00:00",
+  "title": "[국제유가] 1.4% 하락…브렌트유, 91.63달러",
+  "ko": "[국제유가] 1.4% 하락…브렌트유, 91.63달러",
+  "lang": "ko",
+  "outlet": "파이낸셜뉴스",
+  "url": "https://www.fnnews.com/news/202612050641263745",
+  "section": "money",
+  "people": [],
+  "flash": false,
+  "official": false,
+  "also": []
+ },
+ {
+  "id": "1fe23fbf7e",
+  "time": "2026-12-04T21:43:52+00:00",
+  "title": "오픈AI·엔비디아 악재에 AI 인프라주 급락",
+  "ko": "오픈AI·엔비디아 악재에 AI 인프라주 급락",
+  "lang": "ko",
+  "outlet": "연합뉴스",
+  "url": "https://www.yna.co.kr/view/AKR20261205010000009",
+  "section": "ai",
+  "people": [],
+  "flash": false,
+  "official": false,
+  "also": []
+ },
+ {
   "id": "1ac116ac13",
   "time": "2026-12-04T17:53:28+00:00",
   "title": "\"美중간선거 직전 3주간 '검은돈' 난무…선거자금 불투명 심각\"",
@@ -41,7 +1383,9 @@
   ],
   "flash": false,
   "official": false,
-  "also": []
+  "also": [
+   "Al Jazeera"
+  ]
  },
  {
   "id": "151134c158",
