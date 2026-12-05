@@ -1,5 +1,557 @@
 [
  {
+  "id": "582d07d97e",
+  "time": "2026-12-05T23:10:55+00:00",
+  "title": "위성 제조·관제에 AI까지… 제주, 민간 우주산업 거점에 도전하다",
+  "ko": "위성 제조·관제에 AI까지… 제주, 민간 우주산업 거점에 도전하다",
+  "lang": "ko",
+  "outlet": "파이낸셜뉴스",
+  "url": "https://www.fnnews.com/news/202612060759490133",
+  "section": "ai",
+  "people": [],
+  "flash": false,
+  "official": false,
+  "also": []
+ },
+ {
+  "id": "cfe641a72f",
+  "time": "2026-12-05T23:00:00+00:00",
+  "title": "과제부터 졸업논문까지, 필수가 된 AI…교수는 '검증 지옥'",
+  "ko": "과제부터 졸업논문까지, 필수가 된 AI…교수는 '검증 지옥'",
+  "lang": "ko",
+  "outlet": "뉴시스",
+  "url": "https://www.newsis.com/view/NISX20261204_0003896557",
+  "section": "ai",
+  "people": [],
+  "flash": false,
+  "official": false,
+  "also": []
+ },
+ {
+  "id": "2a393cf1d5",
+  "time": "2026-12-05T23:00:00+00:00",
+  "title": "이번주 '이종섭 도피 혐의' 尹 항소심 본격화…노소영 '비자금 의혹' 증인 신문도",
+  "ko": "이번주 '이종섭 도피 혐의' 尹 항소심 본격화…노소영 '비자금 의혹' 증인 신문도",
+  "lang": "ko",
+  "outlet": "뉴시스",
+  "url": "https://www.newsis.com/view/NISX20261204_0003896745",
+  "section": "money",
+  "people": [],
+  "flash": false,
+  "official": false,
+  "also": []
+ },
+ {
+  "id": "b3cc5af7a9",
+  "time": "2026-12-05T23:00:00+00:00",
+  "title": "배당에 자사주 소각까지…'주주환원 빅뱅' 오나[갈림길 선 코스피②]",
+  "ko": "배당에 자사주 소각까지…'주주환원 빅뱅' 오나[갈림길 선 코스피②]",
+  "lang": "ko",
+  "outlet": "뉴시스",
+  "url": "https://www.newsis.com/view/NISX20261205_0003897151",
+  "section": "kr",
+  "people": [],
+  "flash": false,
+  "official": false,
+  "also": []
+ },
+ {
+  "id": "111b01a515",
+  "time": "2026-12-05T22:55:01+00:00",
+  "title": "K팝 시장 'AI 아이돌' 우후죽순…버추얼 이어 새 성공모델 될까",
+  "ko": "K팝 시장 'AI 아이돌' 우후죽순…버추얼 이어 새 성공모델 될까",
+  "lang": "ko",
+  "outlet": "연합뉴스",
+  "url": "https://www.yna.co.kr/view/AKR20261204174300005",
+  "section": "ai",
+  "people": [],
+  "flash": false,
+  "official": false,
+  "also": []
+ },
+ {
+  "id": "989d281ec9",
+  "time": "2026-12-05T22:23:20+00:00",
+  "title": "美 뉴욕주·트럼프 정부 또 충돌…이민자 구금시설 저지 소송",
+  "ko": "美 뉴욕주·트럼프 정부 또 충돌…이민자 구금시설 저지 소송",
+  "lang": "ko",
+  "outlet": "연합뉴스",
+  "url": "https://www.yna.co.kr/view/AKR20261206007200072",
+  "section": "people",
+  "people": [
+   "트럼프"
+  ],
+  "flash": false,
+  "official": false,
+  "also": []
+ },
+ {
+  "id": "3685a31c8f",
+  "time": "2026-12-05T22:19:31+00:00",
+  "title": "Trump’s new press secretary is a diplomat, former Green Beret — and an unusual pick",
+  "ko": "Trump’s new press secretary is a diplomat, former Green Beret — and an unusual pick",
+  "lang": "en",
+  "outlet": "Washington Post",
+  "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPbjhfNDlfZkNPa2I0OFBiZklGOFFYVXNUQ0pWUDBLUHl0aGRocHFjdVRqbjdHZG1KTFZOTlJNUzUzM05Ja1dxd2ZNQ0Q3Y3ROM0FvT0lFaUhwUFhUOGpBWWtIQmVmaURDVEM5b0NUcDQtYmcwUGNWY2RmZlR6NVNtMFl1aUVPclZGYXVsblZXTlBodkdmWHVmZlZGMzV0Sm9nNThqLXF5b2djN29VWHRONTFBZVhwUjVzNUp6Rg?oc=5",
+  "section": "people",
+  "people": [
+   "트럼프"
+  ],
+  "flash": false,
+  "official": false,
+  "also": []
+ },
+ {
+  "id": "e528b51fda",
+  "time": "2026-12-05T22:17:53+00:00",
+  "title": "트럼프 '입'으로 백악관 돌아오는 왈츠…정책조언 역할도 할듯",
+  "ko": "트럼프 '입'으로 백악관 돌아오는 왈츠…정책조언 역할도 할듯",
+  "lang": "ko",
+  "outlet": "연합뉴스",
+  "url": "https://www.yna.co.kr/view/AKR20261206006600071",
+  "section": "people",
+  "people": [
+   "트럼프"
+  ],
+  "flash": false,
+  "official": false,
+  "also": []
+ },
+ {
+  "id": "a8c52b45be",
+  "time": "2026-12-05T22:14:00+00:00",
+  "title": "5 Takeaways From Nvidia CEO Jensen Huang’s Closed-Door Interview",
+  "ko": "5 Takeaways From Nvidia CEO Jensen Huang’s Closed-Door Interview",
+  "lang": "en",
+  "outlet": "Barron's",
+  "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQUW53WkNFeUhXNnpZU3ZJaldVSGhkUVVMZ21Za3YycXZWRVRScFdRUlNSOUdqdl9LUDVhbFBfWVkzeWdQNmFqX0MtX2NlT2s2X1ZGeERmMi1mMFM2UmpFc3BzU2UtUWJoZkF3eFpwbHQxVm5oX3lxSmZUYTlSMk9QZ2J1ZGJISGZsUThHWGRqdmQ?oc=5",
+  "section": "ai",
+  "people": [
+   "젠슨 황"
+  ],
+  "flash": false,
+  "official": false,
+  "also": []
+ },
+ {
+  "id": "4c955955d3",
+  "time": "2026-12-05T22:00:10+00:00",
+  "title": "[인터뷰] AWS 과학자 \"AI 신뢰성, 수학으로 증명하는 시대 온다\"",
+  "ko": "[인터뷰] AWS 과학자 \"AI 신뢰성, 수학으로 증명하는 시대 온다\"",
+  "lang": "ko",
+  "outlet": "연합뉴스",
+  "url": "https://www.yna.co.kr/view/AKR20261204136300017",
+  "section": "ai",
+  "people": [],
+  "flash": false,
+  "official": false,
+  "also": []
+ },
+ {
+  "id": "28f9e323ac",
+  "time": "2026-12-05T22:00:08+00:00",
+  "title": "[르포] 로봇이 상품 나르고 AI가 포장 지시…아마존의 물류 혁신",
+  "ko": "[르포] 로봇이 상품 나르고 AI가 포장 지시…아마존의 물류 혁신",
+  "lang": "ko",
+  "outlet": "연합뉴스",
+  "url": "https://www.yna.co.kr/view/AKR20261204123500017",
+  "section": "ai",
+  "people": [],
+  "flash": false,
+  "official": false,
+  "also": []
+ },
+ {
+  "id": "5efc2aeedb",
+  "time": "2026-12-05T22:00:00+00:00",
+  "title": "[뉴욕증시-주간전망] 소문난 올해 마지막 FOMC와 미래 가늠자 CPI",
+  "ko": "[뉴욕증시-주간전망] 소문난 올해 마지막 FOMC와 미래 가늠자 CPI",
+  "lang": "ko",
+  "outlet": "연합뉴스",
+  "url": "https://www.yna.co.kr/view/AKR20261206006100009",
+  "section": "global",
+  "people": [],
+  "flash": false,
+  "official": false,
+  "also": []
+ },
+ {
+  "id": "7178643bc6",
+  "time": "2026-12-05T22:00:00+00:00",
+  "title": "오픈AI·엔비디아 쇼크 딛고 다시 산타랠리?…FOMC·브로드컴 '분수령'[주간증시전망]",
+  "ko": "오픈AI·엔비디아 쇼크 딛고 다시 산타랠리?…FOMC·브로드컴 '분수령'[주간증시전망]",
+  "lang": "ko",
+  "outlet": "뉴시스",
+  "url": "https://www.newsis.com/view/NISX20261204_0003895797",
+  "section": "ai",
+  "people": [],
+  "flash": false,
+  "official": false,
+  "also": []
+ },
+ {
+  "id": "9a267af27f",
+  "time": "2026-12-05T22:00:00+00:00",
+  "title": "\"서학개미 환호?\" 美 주식 24시간 거래한다…코스피 자금이탈 커질까",
+  "ko": "\"서학개미 환호?\" 美 주식 24시간 거래한다…코스피 자금이탈 커질까",
+  "lang": "ko",
+  "outlet": "뉴시스",
+  "url": "https://www.newsis.com/view/NISX20261204_0003896466",
+  "section": "kr",
+  "people": [],
+  "flash": false,
+  "official": false,
+  "also": []
+ },
+ {
+  "id": "f131b82556",
+  "time": "2026-12-05T22:00:00+00:00",
+  "title": "Jensen Huang’s Senate performance was revealing — but not because of his answers",
+  "ko": "Jensen Huang’s Senate performance was revealing — but not because of his answers",
+  "lang": "en",
+  "outlet": "MarketWatch",
+  "url": "https://www.marketwatch.com/story/jensen-huangs-senate-performance-was-revealing-but-not-because-of-his-answers-f7c74bd3?mod=mw_rss_topstories",
+  "section": "people",
+  "people": [
+   "젠슨 황"
+  ],
+  "flash": false,
+  "official": false,
+  "also": []
+ },
+ {
+  "id": "7989a2c52c",
+  "time": "2026-12-05T22:00:00+00:00",
+  "title": "Shrinking US population projection linked to Trump policies sparks alarm",
+  "ko": "Shrinking US population projection linked to Trump policies sparks alarm",
+  "lang": "en",
+  "outlet": "The Hill",
+  "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxON3lDMUZTVGNkczhiYUZST3dwb2pMeU9xS3RCM0c5TFJib054b2xaSTZvMVFzSHR4U2lXcllwdHBNQjBqTnRwdnlRR0NDQUxpZGgwV2NDNHdVbFlvREtFTDRUWTVybTZvaElmaWNBNlFQVk1CZ0QyV3ltVGtJV0dneWNTOUZNTzlKZnZ3MVBXWdIBlAFBVV95cUxQcXM0S3FRaTk4R2xHLXkyU3BQME1uelhTVXNLckhNakZ6T2dhTC1iX0dERFVFbm0xbHpkQ2NEa2otNDJyUzdBUWtUZDFJVE9MM2tlVVg0MmVYeDdDVFh4UW55cFRRSG5zNlVnRXFRMjFpWERsZG14Q2h6bjJFNXZtQVVSUFdLamhRaEN2ejVqdTlzMkdm?oc=5",
+  "section": "people",
+  "people": [
+   "트럼프"
+  ],
+  "flash": false,
+  "official": false,
+  "also": []
+ },
+ {
+  "id": "c2d66e5fc2",
+  "time": "2026-12-05T21:56:09+00:00",
+  "title": "오픈AI·앤트로픽 \"인터넷암호 약점발견…내년상반기 체계 전환\"",
+  "ko": "오픈AI·앤트로픽 \"인터넷암호 약점발견…내년상반기 체계 전환\"",
+  "lang": "ko",
+  "outlet": "연합뉴스",
+  "url": "https://www.yna.co.kr/view/AKR20261206005700091",
+  "section": "ai",
+  "people": [],
+  "flash": false,
+  "official": false,
+  "also": []
+ },
+ {
+  "id": "5beceef3d7",
+  "time": "2026-12-05T21:46:47+00:00",
+  "title": "Who is Mike Waltz, Donald Trump’s new White House press secretary?",
+  "ko": "Who is Mike Waltz, Donald Trump’s new White House press secretary?",
+  "lang": "en",
+  "outlet": "Al Jazeera",
+  "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVXYwQnd3TEpuMUN2V3JaZzhVVmRNY01PUjhqazYzcTkwYS1kSkdnR29nWUJIQjc5Ml8yVUk0NVNjY2Z2bFk1S2dHX1lSRm51Q2dtR2ZTM0ZuRnliMDdsdmVsSlFaM2hfREZJeEZ2SlFLVTJlVEFpRWNvcFY2WmUwLXE5eHgzSS1QM1VZdVNNUk1JaER5N016Q3lPNjY1Q2xlTFYzT1NXSdIBrAFBVV95cUxOdkI3dG8wMkpDdVVsZWx2WExtVWpTaktSN1RXenlzODB4elEyRkVVTWVvOE4yOXkwZTk2NUZwNGdFMGtYdlZ6Vi13V3puWDM4WGxXWEtKSG5fX2VDNGMyMkN2WjBGYk5xUXhaMW1PY29uZU9mZVpPQ2dSM3IyVW1Vak5RRm9fTzRCSm9iNGNTaFdUOXNOZTRfTWh6bWtiYnVmdVoxb2lWUzEyS2pX?oc=5",
+  "section": "people",
+  "people": [
+   "트럼프"
+  ],
+  "flash": false,
+  "official": false,
+  "also": []
+ },
+ {
+  "id": "d9593b2de5",
+  "time": "2026-12-05T21:45:01+00:00",
+  "title": "식당 예약부터 구매 취소까지…피클이 던진 'AI 대리권' 논쟁",
+  "ko": "식당 예약부터 구매 취소까지…피클이 던진 'AI 대리권' 논쟁",
+  "lang": "ko",
+  "outlet": "연합뉴스",
+  "url": "https://www.yna.co.kr/view/AKR20261204168400017",
+  "section": "ai",
+  "people": [],
+  "flash": false,
+  "official": false,
+  "also": []
+ },
+ {
+  "id": "57b349263a",
+  "time": "2026-12-05T21:45:01+00:00",
+  "title": "금융당국, 입출금 적은 코인업체에 '100% 콜드월렛' 권고",
+  "ko": "금융당국, 입출금 적은 코인업체에 '100% 콜드월렛' 권고",
+  "lang": "ko",
+  "outlet": "연합뉴스",
+  "url": "https://www.yna.co.kr/view/AKR20261205049000002",
+  "section": "crypto",
+  "people": [],
+  "flash": false,
+  "official": false,
+  "also": []
+ },
+ {
+  "id": "cd1f7eba66",
+  "time": "2026-12-05T21:33:01+00:00",
+  "title": "증시 조정에 저축은행 실적 급랭…상위 10곳 3분기 순익 73%↓",
+  "ko": "증시 조정에 저축은행 실적 급랭…상위 10곳 3분기 순익 73%↓",
+  "lang": "ko",
+  "outlet": "연합뉴스",
+  "url": "https://www.yna.co.kr/view/AKR20261205043100002",
+  "section": "global",
+  "people": [],
+  "flash": false,
+  "official": false,
+  "also": []
+ },
+ {
+  "id": "51c709f255",
+  "time": "2026-12-05T21:33:00+00:00",
+  "title": "AI 메모리로 쏠리는 삼성·SK…구형 D램 파고드는 중국",
+  "ko": "AI 메모리로 쏠리는 삼성·SK…구형 D램 파고드는 중국",
+  "lang": "ko",
+  "outlet": "연합뉴스",
+  "url": "https://www.yna.co.kr/view/AKR20261205045300003",
+  "section": "ai",
+  "people": [],
+  "flash": false,
+  "official": false,
+  "also": []
+ },
+ {
+  "id": "85cac45b4c",
+  "time": "2026-12-05T21:30:25+00:00",
+  "title": "오픈AI·앤스로픽, '양자내성암호' 내년 상반기 조기 전환…AI 보안 위협 고조",
+  "ko": "오픈AI·앤스로픽, '양자내성암호' 내년 상반기 조기 전환…AI 보안 위협 고조",
+  "lang": "ko",
+  "outlet": "파이낸셜뉴스",
+  "url": "https://www.fnnews.com/news/202612060442362452",
+  "section": "ai",
+  "people": [],
+  "flash": false,
+  "official": false,
+  "also": []
+ },
+ {
+  "id": "64cb33c28f",
+  "time": "2026-12-05T21:25:02+00:00",
+  "title": "이번주부터 '나스닥 23시간 거래' 개시…서학개미 영향은",
+  "ko": "이번주부터 '나스닥 23시간 거래' 개시…서학개미 영향은",
+  "lang": "ko",
+  "outlet": "연합뉴스",
+  "url": "https://www.yna.co.kr/view/AKR20261205032800008",
+  "section": "global",
+  "people": [],
+  "flash": false,
+  "official": false,
+  "also": []
+ },
+ {
+  "id": "44a5e06e7b",
+  "time": "2026-12-05T21:25:01+00:00",
+  "title": "韓 반도체 수출 14% 베트남으로…아세안 공급망 거점 부상",
+  "ko": "韓 반도체 수출 14% 베트남으로…아세안 공급망 거점 부상",
+  "lang": "ko",
+  "outlet": "연합뉴스",
+  "url": "https://www.yna.co.kr/view/AKR20261205039900003",
+  "section": "ai",
+  "people": [],
+  "flash": false,
+  "official": false,
+  "also": []
+ },
+ {
+  "id": "2f42314065",
+  "time": "2026-12-05T21:20:01+00:00",
+  "title": "코스닥 70% IR 미실시…거래소, 내달 공청회·의무화 추진",
+  "ko": "코스닥 70% IR 미실시…거래소, 내달 공청회·의무화 추진",
+  "lang": "ko",
+  "outlet": "연합뉴스",
+  "url": "https://www.yna.co.kr/view/AKR20261205025100008",
+  "section": "kr",
+  "people": [],
+  "flash": false,
+  "official": false,
+  "also": []
+ },
+ {
+  "id": "6f46246820",
+  "time": "2026-12-05T21:15:01+00:00",
+  "title": "\"슬슬 움직일까?\" '파킹형' ETF 자금, 국내외 지수 상품 '이동'",
+  "ko": "\"슬슬 움직일까?\" '파킹형' ETF 자금, 국내외 지수 상품 '이동'",
+  "lang": "ko",
+  "outlet": "연합뉴스",
+  "url": "https://www.yna.co.kr/view/AKR20261205026900008",
+  "section": "money",
+  "people": [],
+  "flash": false,
+  "official": false,
+  "also": []
+ },
+ {
+  "id": "27e65d53c6",
+  "time": "2026-12-05T21:13:00+00:00",
+  "title": "삼성전자 전삼노 노조, 반도체 성과급 지급 제동…DX 위주 전환",
+  "ko": "삼성전자 전삼노 노조, 반도체 성과급 지급 제동…DX 위주 전환",
+  "lang": "ko",
+  "outlet": "연합뉴스",
+  "url": "https://www.yna.co.kr/view/AKR20261205039100003",
+  "section": "ai",
+  "people": [],
+  "flash": false,
+  "official": false,
+  "also": []
+ },
+ {
+  "id": "dcd14943e0",
+  "time": "2026-12-05T21:11:01+00:00",
+  "title": "한은은 4.1%·노무라는 2.9%…엇갈리는 내년 한국 경제 전망",
+  "ko": "한은은 4.1%·노무라는 2.9%…엇갈리는 내년 한국 경제 전망",
+  "lang": "ko",
+  "outlet": "연합뉴스",
+  "url": "https://www.yna.co.kr/view/AKR20261205040600002",
+  "section": "money",
+  "people": [],
+  "flash": false,
+  "official": false,
+  "also": []
+ },
+ {
+  "id": "51658cafa3",
+  "time": "2026-12-05T21:11:01+00:00",
+  "title": "SK하이닉스, 일본 조직도 격상…메모리 개발부터 현지 밀착",
+  "ko": "SK하이닉스, 일본 조직도 격상…메모리 개발부터 현지 밀착",
+  "lang": "ko",
+  "outlet": "연합뉴스",
+  "url": "https://www.yna.co.kr/view/AKR20261205043200003",
+  "section": "ai",
+  "people": [],
+  "flash": false,
+  "official": false,
+  "also": []
+ },
+ {
+  "id": "5eeadf4717",
+  "time": "2026-12-05T21:10:00+00:00",
+  "title": "최근 코스피 상승에도 하락장 베팅 늘어…공매도 잔고 증가",
+  "ko": "최근 코스피 상승에도 하락장 베팅 늘어…공매도 잔고 증가",
+  "lang": "ko",
+  "outlet": "연합뉴스",
+  "url": "https://www.yna.co.kr/view/AKR20261205024200008",
+  "section": "kr",
+  "people": [],
+  "flash": false,
+  "official": false,
+  "also": []
+ },
+ {
+  "id": "87dd895738",
+  "time": "2026-12-05T21:02:00+00:00",
+  "title": "Trump fires back with executive actions after John Wayne’s name removed from airport",
+  "ko": "Trump fires back with executive actions after John Wayne’s name removed from airport",
+  "lang": "en",
+  "outlet": "NBC News",
+  "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPVlRGT3BmRGpZaGFaalJJRmhROFpzbWd4aWhfMXM2X1lyNjhZR0pMamR0bjdMWXlTV1gyTE16VFZNaXQzZHJQNHh4RkxpdldxZDJ4cUxodnF4ZlQ2WldUdUF6NFh1TVgzQTRZME1vYWp0cUZlLWNQV2FqOGR5LWduQ1p6dEtjMW5DczV4ZVFXZ25YSjBZalRJQl9SanN6UjJHLUs3MjBfOEtRdUVWSVJOUzQzTXpaOTk4WkRHTkliN0FyZzBUUmZDcVN4SUhFOXJZ?oc=5",
+  "section": "people",
+  "people": [
+   "트럼프"
+  ],
+  "flash": false,
+  "official": false,
+  "also": []
+ },
+ {
+  "id": "69cdc3b04c",
+  "time": "2026-12-05T21:01:00+00:00",
+  "title": "\"눈 사진으로 건강 본다\"…의료AI 기업들 '혈투'",
+  "ko": "\"눈 사진으로 건강 본다\"…의료AI 기업들 '혈투'",
+  "lang": "ko",
+  "outlet": "뉴시스",
+  "url": "https://www.newsis.com/view/NISX20261204_0003896483",
+  "section": "ai",
+  "people": [],
+  "flash": false,
+  "official": false,
+  "also": []
+ },
+ {
+  "id": "7409b81654",
+  "time": "2026-12-05T21:00:01+00:00",
+  "title": "[마켓인사이트] 잘나다가 오픈AI발 악재에 '덜컹'…코스피 향배는",
+  "ko": "[마켓인사이트] 잘나다가 오픈AI발 악재에 '덜컹'…코스피 향배는",
+  "lang": "ko",
+  "outlet": "연합뉴스",
+  "url": "https://www.yna.co.kr/view/AKR20261205028400008",
+  "section": "ai",
+  "people": [],
+  "flash": false,
+  "official": false,
+  "also": []
+ },
+ {
+  "id": "85b9122d05",
+  "time": "2026-12-05T21:00:00+00:00",
+  "title": "머스크의 '스타링크' 韓 상륙 1년…집보다 하늘·바다서 통했다",
+  "ko": "머스크의 '스타링크' 韓 상륙 1년…집보다 하늘·바다서 통했다",
+  "lang": "ko",
+  "outlet": "뉴시스",
+  "url": "https://www.newsis.com/view/NISX20261203_0003894764",
+  "section": "people",
+  "people": [
+   "머스크"
+  ],
+  "flash": false,
+  "official": false,
+  "also": []
+ },
+ {
+  "id": "886d917d57",
+  "time": "2026-12-05T20:55:51+00:00",
+  "title": "삼전닉스 담은 2배 ETF, 해외서 봇물…주가 변동성 더 커질라",
+  "ko": "삼전닉스 담은 2배 ETF, 해외서 봇물…주가 변동성 더 커질라",
+  "lang": "ko",
+  "outlet": "매일경제",
+  "url": "https://www.mk.co.kr/news/stock/12226958",
+  "section": "kr",
+  "people": [],
+  "flash": false,
+  "official": false,
+  "also": []
+ },
+ {
+  "id": "3ea199abea",
+  "time": "2026-12-05T20:53:00+00:00",
+  "title": "칩플레이션 직격탄…컴퓨터 물가 25.1%↑·태블릿PC 등 24.3%↑",
+  "ko": "칩플레이션 직격탄…컴퓨터 물가 25.1%↑·태블릿PC 등 24.3%↑",
+  "lang": "ko",
+  "outlet": "연합뉴스",
+  "url": "https://www.yna.co.kr/view/AKR20261204174400002",
+  "section": "ai",
+  "people": [],
+  "flash": false,
+  "official": false,
+  "also": []
+ },
+ {
+  "id": "e173c2d57c",
+  "time": "2026-12-05T20:30:00+00:00",
+  "title": "Newsom, Trump trade taunts over California death sentence commutations",
+  "ko": "Newsom, Trump trade taunts over California death sentence commutations",
+  "lang": "en",
+  "outlet": "The Hill",
+  "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNVGVmSEpuX0RzS0tsT0xPUDlRdmJrMS1MMDFNNkVEbzl6aWJCU1JOWVpOSXA4SDJuLWRJV2hhUTdicURwVVJ3SjJja3cxMjNwekNFZGRMaHJSV0V3NlFVWXlVX2xmMmpkLW5rZGtkeWdvQU5vV1BORG1zYTRyb1ozdlBuVG4xeVRm0gGOAUFVX3lxTE9FbURJZE1Sd01ETmoyUGtvZjRFa1Ytc1FWajhRcW9fbTRNLXhmNUxCTG1qWXlJaThQRzRfbHVpRXk3RGtURWV0X1JneHN1eWlkQWJVeFlySDZUMjJjUTRtSVRCVm0tSU01RDZKVnBsZl9UNjl4QU1pbmU2Z0ZzcTgyTjl3MmF0a3dQOE92cEE?oc=5",
+  "section": "people",
+  "people": [
+   "트럼프"
+  ],
+  "flash": false,
+  "official": false,
+  "also": []
+ },
+ {
   "id": "ad2359e92b",
   "time": "2026-12-05T17:24:07+00:00",
   "title": "영국 MI6 수장 \"AI, 잠재적으로 재앙적 위험\"…대규모 사이버 혼란 경고",
@@ -4414,605 +4966,6 @@
   "url": "https://www.fnnews.com/news/202612041006152611",
   "section": "global",
   "people": [],
-  "flash": false,
-  "official": false,
-  "also": []
- },
- {
-  "id": "09a0a5812a",
-  "time": "2026-12-03T20:00:02+00:00",
-  "title": "[인터뷰] AWS 부사장 \"최첨단 AI 없어도 방어 가능…하네스가 관건\"",
-  "ko": "[인터뷰] AWS 부사장 \"최첨단 AI 없어도 방어 가능…하네스가 관건\"",
-  "lang": "ko",
-  "outlet": "연합뉴스",
-  "url": "https://www.yna.co.kr/view/AKR20261203008200017",
-  "section": "ai",
-  "people": [],
-  "flash": false,
-  "official": false,
-  "also": []
- },
- {
-  "id": "823193d623",
-  "time": "2026-12-03T20:00:00+00:00",
-  "title": "'재산 99% 기부' 약속한 버핏 떠나자…억만장자 기부 운동 '시들'",
-  "ko": "'재산 99% 기부' 약속한 버핏 떠나자…억만장자 기부 운동 '시들'",
-  "lang": "ko",
-  "outlet": "뉴시스",
-  "url": "https://www.newsis.com/view/NISX20261203_0003894017",
-  "section": "people",
-  "people": [
-   "버핏"
-  ],
-  "flash": false,
-  "official": false,
-  "also": []
- },
- {
-  "id": "8f0d59b960",
-  "time": "2026-12-03T20:00:00+00:00",
-  "title": "“대량 매도하니 연 30%씩 급등” … ‘버핏의 착오’에서 찾은 투자 공식",
-  "ko": "“대량 매도하니 연 30%씩 급등” … ‘버핏의 착오’에서 찾은 투자 공식",
-  "lang": "ko",
-  "outlet": "매일경제",
-  "url": "https://www.mk.co.kr/news/it/12225604",
-  "section": "people",
-  "people": [
-   "버핏"
-  ],
-  "flash": false,
-  "official": false,
-  "also": []
- },
- {
-  "id": "b9363b3d8c",
-  "time": "2026-12-03T19:57:00+00:00",
-  "title": "Nvidia’s Jensen Huang is battling to defend his stewardship over the AI ecosystem. And here’s how exposed the S&P 500 really is.",
-  "ko": "Nvidia’s Jensen Huang is battling to defend his stewardship over the AI ecosystem. And here’s how exposed the S&P 500 really is.",
-  "lang": "en",
-  "outlet": "MarketWatch",
-  "url": "https://www.marketwatch.com/story/nvidias-jensen-huang-is-battling-to-defend-his-stewardship-over-the-ai-ecosystem-and-heres-how-exposed-the-s-p-500-really-is-d5330984?mod=mw_rss_topstories",
-  "section": "ai",
-  "people": [
-   "젠슨 황"
-  ],
-  "flash": false,
-  "official": false,
-  "also": []
- },
- {
-  "id": "f97756ad49",
-  "time": "2026-12-03T19:53:52+00:00",
-  "title": "Takeaways from Nvidia CEO Jensen Huang's grilling by US senators",
-  "ko": "Takeaways from Nvidia CEO Jensen Huang's grilling by US senators",
-  "lang": "en",
-  "outlet": "Reuters",
-  "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPV0padkNUZEIwMTM1djFYeUYwTGEwRE9GbHV3NElHbEM1cUhQZkpZQ25OWUEzYkFGXzItYndkTWlPSDF6UmZ4TUpOQWZ0SkRISGxRQlIwRnpNUFVLeUN0MDlHVnNuLTBoRzFRay1CME5QNmIyeV9PVmNTNm1lYUo4Rk5ITkQ2NW1CaGVQRHBxNjJkT0tNX05qU1NINEFaWTlJSERjcDc3RG1Ydw?oc=5",
-  "section": "ai",
-  "people": [
-   "젠슨 황"
-  ],
-  "flash": false,
-  "official": false,
-  "also": []
- },
- {
-  "id": "4daa5746e8",
-  "time": "2026-12-03T19:51:30+00:00",
-  "title": "Jeffries says he and Trump had a ‘positive’ talk on health care, immigration",
-  "ko": "Jeffries says he and Trump had a ‘positive’ talk on health care, immigration",
-  "lang": "en",
-  "outlet": "Washington Post",
-  "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOU25BeHZqX3R6VUdsUFhRdVF2cjV0UEJBNGNXb3E2SmRmajNoTXhGVFhNRXdoZ3l0Q2JDTTZjTlI1dVJuLUF1VjN1YlNqeEItRFgzYVU1VjRuSEppTmpsS0pocF81LV9zQUZzNi1MVzVVdWhJV1RheGRfNXpld0thQzZ6V05ueUVCV2dJWkJUdDlZT0V0b3dLS3c5TDZDRTRDVzlIUHdxT0NOc0lnOTF4WF9QbEdHUUE?oc=5",
-  "section": "people",
-  "people": [
-   "트럼프"
-  ],
-  "flash": false,
-  "official": false,
-  "also": []
- },
- {
-  "id": "800002c86c",
-  "time": "2026-12-03T19:43:53+00:00",
-  "title": "\"거짓말하고 있다\"…美 상원, 젠슨 황 3시간30분 추궁",
-  "ko": "\"거짓말하고 있다\"…美 상원, 젠슨 황 3시간30분 추궁",
-  "lang": "ko",
-  "outlet": "파이낸셜뉴스",
-  "url": "https://www.fnnews.com/news/202612040442039388",
-  "section": "people",
-  "people": [
-   "젠슨 황"
-  ],
-  "flash": false,
-  "official": false,
-  "also": []
- },
- {
-  "id": "bc02a96404",
-  "time": "2026-12-03T19:30:00+00:00",
-  "title": "버핏도 처음엔 ‘싼 주식’만 찾았다 … 우리가 몰랐던 ‘투자의 전설’ [버핏100]",
-  "ko": "버핏도 처음엔 ‘싼 주식’만 찾았다 … 우리가 몰랐던 ‘투자의 전설’ [버핏100]",
-  "lang": "ko",
-  "outlet": "매일경제",
-  "url": "https://www.mk.co.kr/news/stock/12225343",
-  "section": "people",
-  "people": [
-   "버핏"
-  ],
-  "flash": false,
-  "official": false,
-  "also": []
- },
- {
-  "id": "e555c3d97a",
-  "time": "2026-12-03T19:17:02+00:00",
-  "title": "What we learned from Nvidia CEO Jensen Huang's Senate testimony",
-  "ko": "What we learned from Nvidia CEO Jensen Huang's Senate testimony",
-  "lang": "en",
-  "outlet": "NPR",
-  "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQXzdOMkYwN2h3OWFkSWxZVnoySFZETWdXYVdPb2xqS2NsMUU2akd3bVlVSmYtRW9kcG5Vd3ViaF92aTVOMUd3ZmxvUGhfRFVpaHkxS2g2SjlOZDJJek95TzMxald4R3Rfel9wRFo4SUh3X2xLeThHSmpaWGhxV2RRVGJPWEdJYzlVTHBmLVJGX1A1VmJ2Tmc?oc=5",
-  "section": "ai",
-  "people": [
-   "젠슨 황"
-  ],
-  "flash": false,
-  "official": false,
-  "also": []
- },
- {
-  "id": "d9691b3dc4",
-  "time": "2026-12-03T19:17:01+00:00",
-  "title": "Analysis | Five takeaways from Jensen Huang’s heated testimony to Congress",
-  "ko": "Analysis | Five takeaways from Jensen Huang’s heated testimony to Congress",
-  "lang": "en",
-  "outlet": "Washington Post",
-  "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOb1pVSGYxc0hDSi1PWnc5bUZtYWtKM0RQUDJmMGN6Q2UxWnVlQ2llZTdULU5XYzVtbEtPejlJMTJHbG55dlAxdUQ2OFdmbEJWckFQN2JVbTk0Sm9yRG5wakZwd0pzckw4anN3VWpjNEQycWkzUXpOczJBeFpacXVUcDlpcklJR1dSdWJSYmYzTzdpOFBjY2xkbjNZX3hVTndrM016V3gtSC1kVkFVZVBWUGd3?oc=5",
-  "section": "people",
-  "people": [
-   "젠슨 황"
-  ],
-  "flash": false,
-  "official": false,
-  "also": []
- },
- {
-  "id": "7ad25d1597",
-  "time": "2026-12-03T19:16:31+00:00",
-  "title": "Nvidia’s Jensen Huang Faces Public Scolding at Senate Hearing",
-  "ko": "Nvidia’s Jensen Huang Faces Public Scolding at Senate Hearing",
-  "lang": "en",
-  "outlet": "New York Times",
-  "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPRVprMFBzSWdYZENZUWoxaTVYaFhMYVE3ckNCOVlzck1fOFd4ZlZfVWxLSWtWcWhPVDN4VTlmZmV0bmp3UUZiZmVVM0d4Vjk4bmpZQkpBbnlyZ05ibUE4TmNCdVlsMkYxMHB5b3BzRDZYeVdFN3cwSm1PRXFHUW9lWlB5bw?oc=5",
-  "section": "ai",
-  "people": [
-   "젠슨 황"
-  ],
-  "flash": false,
-  "official": false,
-  "also": []
- },
- {
-  "id": "df942ced86",
-  "time": "2026-12-03T19:16:13+00:00",
-  "title": "‘Trump promenade’ designs to be released this month, official says",
-  "ko": "‘Trump promenade’ designs to be released this month, official says",
-  "lang": "en",
-  "outlet": "Washington Post",
-  "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNdzFpTWR4a1lHdjRBTTg0WWdpaElLLXlZWFVQYUlPbnNValdLWmhoSXNYdnJnbVpaWnRYUnN4Y3FDQVhqcDdBWVpoUXI3b3JNZDVQU3phbzRRZXh5azJWVDQyY0t1LTlvU3U2VmJlenl5VHdjNV9FZXVmU21NTGJ5dVRQb1FtOXV3QlFkUWExT0dGNmpqbkViZ0hhTGJ1My1KTE44LURwWUhZbG5OTVRoR0d6dWJnT25GcFRtRTZ2STI1QQ?oc=5",
-  "section": "people",
-  "people": [
-   "트럼프"
-  ],
-  "flash": false,
-  "official": false,
-  "also": []
- },
- {
-  "id": "c774afe196",
-  "time": "2026-12-03T19:16:10+00:00",
-  "title": "젠슨 황 \"美 기밀정보 접근 인가 받았다\"…앨리스 황과 불륜 미신고 시인(종합)",
-  "ko": "젠슨 황 \"美 기밀정보 접근 인가 받았다\"…앨리스 황과 불륜 미신고 시인(종합)",
-  "lang": "ko",
-  "outlet": "뉴시스",
-  "url": "https://www.newsis.com/view/NISX20261204_0003895240",
-  "section": "people",
-  "people": [
-   "젠슨 황"
-  ],
-  "flash": false,
-  "official": false,
-  "also": []
- },
- {
-  "id": "86d8900a3a",
-  "time": "2026-12-03T19:16:00+00:00",
-  "title": "Jensen Huang faces bruising questions over affairs, chip smuggling at contentious Senate hearing",
-  "ko": "Jensen Huang faces bruising questions over affairs, chip smuggling at contentious Senate hearing",
-  "lang": "en",
-  "outlet": "AP",
-  "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNQUswS1BlVmI1WnY2UnM4ajY2eFhlZEhNRFliZ21veUc1bGpGcUpCSzRvOUdCcHhfb0VTTlhqQjRfUjZka3N6S3o3Rl9PelgydExLZGROQ19UdlhFWjZWcUphMnU1WU41V1hrUDNObjVmOVpMZFFWNjBpaHY3NUwzUXFMYlRkRVVMazVheWhyYnpLdw?oc=5",
-  "section": "ai",
-  "people": [
-   "젠슨 황"
-  ],
-  "flash": false,
-  "official": false,
-  "also": []
- },
- {
-  "id": "97a444c4ca",
-  "time": "2026-12-03T19:14:51+00:00",
-  "title": "Jensen Huang Divorce Speculation As He Confirms Affairs: Why Wife Lori Huang Could Walk Away With Half",
-  "ko": "Jensen Huang Divorce Speculation As He Confirms Affairs: Why Wife Lori Huang Could Walk Away With Half",
-  "lang": "en",
-  "outlet": "Forbes",
-  "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNOF9kODNFSkFnUEpkcUxMbVdhcGZBRW1FUUxMb3FmXzdfb1F4S3ZuREw0R0Z4bzh4V3d3S2ZuOFB1eTRmRGwxSXZWMVBPc3pvZHJFa0RLcXVET2dZYnI5QmtJV0hGZjdFU1RWWXNuSXkxTHd0T1ctRnZDd2xHZS1mbDU2Y0xxNFl4Tk56TVN3X0FkV1g3Ylpmb3Ntd1N3cTc3c3lvVEpFOXFDVTEySkJ6SUUtZ2kzTTI2S3c2Qks3b2RWSjhHV0Z2Nm8zQm5FS05ndHQtSnFuWFdwanFjNEtXZVc4bUQ1MmNwaXgxZzRRanJ3ZnVzQmtRQndPbXdLdjBK?oc=5",
-  "section": "people",
-  "people": [
-   "젠슨 황"
-  ],
-  "flash": false,
-  "official": false,
-  "also": []
- },
- {
-  "id": "0607d2ba3c",
-  "time": "2026-12-03T19:03:50+00:00",
-  "title": "젠슨황 \"앨리스황과 올해초까지 성관계…사랑한 사이 아니었다\"(종합)",
-  "ko": "젠슨황 \"앨리스황과 올해초까지 성관계…사랑한 사이 아니었다\"(종합)",
-  "lang": "ko",
-  "outlet": "연합뉴스",
-  "url": "https://www.yna.co.kr/view/AKR20261204002851071",
-  "section": "people",
-  "people": [
-   "젠슨 황"
-  ],
-  "flash": false,
-  "official": false,
-  "also": []
- },
- {
-  "id": "a9524b3604",
-  "time": "2026-12-03T19:02:48+00:00",
-  "title": "NYT: Trump says Republicans should feel ‘comfortable’ investigating Huang",
-  "ko": "NYT: Trump says Republicans should feel ‘comfortable’ investigating Huang",
-  "lang": "en",
-  "outlet": "NBC News",
-  "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPRXJDREJVWm9uSlNyTENYc29GcE8zMG8yb1dkbVNmVWNJYzhuYTZBeFdXQTUybkNHZWdzXzBwVUZWcDlxQkhMOU94Ym0zU2Q3eDA2OVlPZ0l6MFk0QkdESndVemNGeTNtbHpsaFYyOHJDYVh6ckgzUXNhUzZBLWF2ZjA1cm9ySm9IVjVfNkQ2ZE9SSDdiRlVkb0tEV1JiT1lCbXJtWTdjaXV1RnY2RW9DNm9vWQ?oc=5",
-  "section": "people",
-  "people": [
-   "트럼프"
-  ],
-  "flash": false,
-  "official": false,
-  "also": []
- },
- {
-  "id": "1c84ea49a3",
-  "time": "2026-12-03T19:02:31+00:00",
-  "title": "Paul Weiss appeals for fees from Trump-era immigration cases",
-  "ko": "Paul Weiss appeals for fees from Trump-era immigration cases",
-  "lang": "en",
-  "outlet": "Reuters",
-  "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQS2ctOFhtZHo1cU5QYjdDRllucGJKRFNqdmxVMmZSY0YxVUdYMzc1WXJESnFrcTN4R2V3REp3TzZSUWVIcXBmREdNdHRjNFJaZjNNMk1TWC1lMlZqb0oweU5Od1g5Z2IxODE2eUVTTkFVcUl2eDE3STBzNWZpOFJpVHF6bEZrdFYwMGx3dlZ4S1NxSFkzNFE3M0pkYVpvWWplTmNYbkQ1SQ?oc=5",
-  "section": "people",
-  "people": [
-   "트럼프"
-  ],
-  "flash": false,
-  "official": false,
-  "also": []
- },
- {
-  "id": "6e3a58adf2",
-  "time": "2026-12-03T19:01:36+00:00",
-  "title": "Something strange was happening in Nvidia options as CEO Jensen Huang testified before Congress",
-  "ko": "Something strange was happening in Nvidia options as CEO Jensen Huang testified before Congress",
-  "lang": "en",
-  "outlet": "CNBC",
-  "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNY3ExeThXY0s1a3VWSmV4c0huZ3d3RDdqWDBIV0tvU2k0anlMTWJfOWxBSXFvbUVXU1pfMXVkMEpjaE84aEltX0ZvclFYek9SVm1wWTUwR1pFTWdTU0VrTU82ZUhrZ0wxNk5uN3NKOXpzWXV1NzNYakUzaWlRU29qR2ROcnZGd9IBiwFBVV95cUxObS1rektYbEdRNEhuTGtyM1dfSUZXVlkwYWZnVEltY2tneGhTZGFZZnFOZTdHSGx6Q1RJdWFzMjJFZmV6MmFuQWdVb3gzN2NfbHlOelZUN3FnbkNiSGRCd0tYZm9hNnJKcE82ZDJjdU53OHY5S3Y0QU1RcDQwME1SNWhrVXFmc282N3JB?oc=5",
-  "section": "ai",
-  "people": [
-   "젠슨 황"
-  ],
-  "flash": false,
-  "official": false,
-  "also": []
- },
- {
-  "id": "52d01820fc",
-  "time": "2026-12-03T19:00:00+00:00",
-  "title": "NEWSLETTER: Jensen Huang's hearing offers early glimpse of a 2028 issue: AI",
-  "ko": "NEWSLETTER: Jensen Huang's hearing offers early glimpse of a 2028 issue: AI",
-  "lang": "en",
-  "outlet": "Reuters",
-  "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPS0ZPalNLMXFxYngxZnM2aENYWURnVEVnYlFrQjR0OWMwLVhZVmhsNkVqM2xQeXNKczBJa1ZLNXBjUlgtdXRWaWFJSHFlZ1NKMEFCcnl3OU9Yd0twRl9wWW9fa1BHVW5tU3ZyRzZUZWpEMjdydDRaaF9XRGRaYUJ0SGpVd1d2dUk3NUxOSnJraVNCdDYwbVh1MjFXMlNfNTNZSXdr?oc=5",
-  "section": "ai",
-  "people": [
-   "젠슨 황"
-  ],
-  "flash": false,
-  "official": false,
-  "also": []
- },
- {
-  "id": "b47d74aa01",
-  "time": "2026-12-03T18:54:03+00:00",
-  "title": "Trump to sign permit reform law that speeds up energy projects, streamlines environmental reviews",
-  "ko": "Trump to sign permit reform law that speeds up energy projects, streamlines environmental reviews",
-  "lang": "en",
-  "outlet": "CNBC",
-  "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5KMGJxV0NmY2FCS1hxZHF4c0tDelpzRGduRDNPUkEzR1pPRFJjSFdpb3otRjl6a0F2QVdTc1I4WmtfaFVaMHhxWnNBaXloLU01aGFhY3JzVXFoYzJVZUxRQjJRN2JreTNHOGp5MjlhTWdZQzTSAXhBVV95cUxOS0RCSG9YcVdQaHdzcDJENExVNEM4bkkwdFREU09KN2FFSi12cWlLaVJoOTE1aTNjUkdQZ1ZUZXVlOV9LMHdyRUVfQ3N4YWlWV1RNZGRmazVkcVlPWjRhU3VBUEZmSDNtZ1BQUVNxNVVPOVZMUUxWZ1g?oc=5",
-  "section": "people",
-  "people": [
-   "트럼프"
-  ],
-  "flash": false,
-  "official": false,
-  "also": []
- },
- {
-  "id": "73a7ce61fd",
-  "time": "2026-12-03T18:54:00+00:00",
-  "title": "How to invest your retirement account like Warren Buffett",
-  "ko": "How to invest your retirement account like Warren Buffett",
-  "lang": "en",
-  "outlet": "MarketWatch",
-  "url": "https://www.marketwatch.com/story/how-to-invest-your-retirement-account-like-warren-buffett-f8b1f469?mod=mw_rss_topstories",
-  "section": "people",
-  "people": [
-   "버핏"
-  ],
-  "flash": false,
-  "official": false,
-  "also": []
- },
- {
-  "id": "73bc873b41",
-  "time": "2026-12-03T18:51:26+00:00",
-  "title": "Jensen Huang Grilled About Affair With Alice Huang in Senate Testimony",
-  "ko": "Jensen Huang Grilled About Affair With Alice Huang in Senate Testimony",
-  "lang": "en",
-  "outlet": "New York Times",
-  "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQSmlfRkw5eXpoVFEtSVJZMWZJVHU2QXE5YWRDVzREWS16a24xNTN6aHJsTHVNWEk5dmtxNVpueXZsQmVPV3pHQ2ZQQTNaVDllVWhzNmc3eWwyWENSYWVMRnFuZDBybHpFa2trZ25YVHE0eVhGYVY3NHRSNVBaaGF2Rm5wTmtkRUFuU0FBTjl5dXF5dw?oc=5",
-  "section": "people",
-  "people": [
-   "젠슨 황"
-  ],
-  "flash": false,
-  "official": false,
-  "also": []
- },
- {
-  "id": "36aba1f17e",
-  "time": "2026-12-03T18:45:17+00:00",
-  "title": "Trump to Sign BAAJA Permitting Bill That Could Curb Attacks on Wind and Solar",
-  "ko": "Trump to Sign BAAJA Permitting Bill That Could Curb Attacks on Wind and Solar",
-  "lang": "en",
-  "outlet": "New York Times",
-  "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPOG9kbFUxc1VEU2p3U19hT1hmMzVwdFpSZWg1eTlVVGE3NTJxZnV6Z3BTMkdoRHhyYTQzLUhXSnc4bVhKUW9PbWhzQndfdVRZZzctOG90Q0ZhQkhMcUhEZ0gzMVNkYnkteEU3dXpfM3NodXNwTy1fVVpqcURtNVEzWnZMSQ?oc=5",
-  "section": "people",
-  "people": [
-   "트럼프"
-  ],
-  "flash": false,
-  "official": false,
-  "also": []
- },
- {
-  "id": "c85b6a9e9d",
-  "time": "2026-12-03T18:42:00+00:00",
-  "title": "Trump expected to issue more than 60 pardons and commutations, sources say",
-  "ko": "Trump expected to issue more than 60 pardons and commutations, sources say",
-  "lang": "en",
-  "outlet": "CBS News",
-  "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5VZ2daOWJzRDNYVFRwYWhUS0V4UUxfeFR3TmMxYllyQ0p5NXpuXzQyejlCazNqam8zTl9xVWpMdTI2OUhyX1phZXVKMktEaHNhaV9LNEJqUGpJSXFQNE45dmw1azZsSVZjRjlj?oc=5",
-  "section": "people",
-  "people": [
-   "트럼프"
-  ],
-  "flash": false,
-  "official": false,
-  "also": []
- },
- {
-  "id": "e939025849",
-  "time": "2026-12-03T18:36:22+00:00",
-  "title": "비트코인 5만달러선까지 추락…美 양자·AI 보안경고에 시장공포",
-  "ko": "비트코인 5만달러선까지 추락…美 양자·AI 보안경고에 시장공포",
-  "lang": "ko",
-  "outlet": "연합뉴스",
-  "url": "https://www.yna.co.kr/view/AKR20261204003700091",
-  "section": "ai",
-  "people": [],
-  "flash": false,
-  "official": false,
-  "also": []
- },
- {
-  "id": "96f5a252c6",
-  "time": "2026-12-03T18:24:10+00:00",
-  "title": "Nvidia CEO says affair with alleged spy went on after he learned of China chip smuggling",
-  "ko": "Nvidia CEO says affair with alleged spy went on after he learned of China chip smuggling",
-  "lang": "en",
-  "outlet": "NBC News",
-  "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNVm55UmlHc3lOWDJLZGhnYjluLU1fRVI0Q2hwUVBQZzhVcXJPTUw2TEhlUVg0eDJuUE96YnlFQU9LRm8wSThEYkMtVHJvUWpQVC1jRno0MGdfR2o2S1IxQXhkd1BfWjRPVDFQTDNOY3h1WF9BWTViM2tpQjRNQUQxUXVOZjdWejRMNzBGaG1ieHBfRklBcEZwZHVjeUlkeFk?oc=5",
-  "section": "ai",
-  "people": [],
-  "flash": false,
-  "official": false,
-  "also": []
- },
- {
-  "id": "e2109fe144",
-  "time": "2026-12-03T18:20:00+00:00",
-  "title": "Watch live: Trump to sign sweeping bipartisan energy permitting bill",
-  "ko": "Watch live: Trump to sign sweeping bipartisan energy permitting bill",
-  "lang": "en",
-  "outlet": "The Hill",
-  "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQRkFGVWVrZTdtdnFXckx2OXE1c01XWlhyck1uWXlHQXhqcUt6Ul9DRmMxYXBVVkhCRTdRNGNfeUJDVUZhMnVsbS1kcHM5dTZnVmhDcmhZTE5BTm84S1YxVGdEWklGYmdfbTRjY1dsanpxcmhUOXhGYUUzWlhabUloSENhQUp6cDVndnNOZkNScVBhLVhEN2JsYXZmSEFRLVBaaHprbmd4alVtajNhbFZvemJ4Mi1NaXdqc2VMZVhuQVRCblFOTkk1S0Vn0gHPAUFVX3lxTFB1d1pmRXU4akpNOF9EMjFUMUFNWTQwUC04UTVjVTExamhLd1Jlek5sb3ZHUzdtbDdrZzFteGE4WndCTGd1SS1ibEpCRjhuQ1B5VFNqTGY5U09IbVh5dl9iTjB0MV9kRnJ3V3haUUt5VE9QckJOMENzclNUaEhiNXVfZXl0eWg0NVpkbnZPWDdPM19jbl9ZMS1NVmRGTXF2RFFkeFFmSksxMFlXMkZIci1aWHdCNm9pZU9rd1h0bkprYXR1NHgyM3h3VzBBMjd4dw?oc=5",
-  "section": "people",
-  "people": [
-   "트럼프"
-  ],
-  "flash": false,
-  "official": false,
-  "also": []
- },
- {
-  "id": "fe3b2e8d7b",
-  "time": "2026-12-03T18:19:00+00:00",
-  "title": "Trump’s CDC director blames lawsuit for faulty tool to look up vaccines in the US",
-  "ko": "Trump’s CDC director blames lawsuit for faulty tool to look up vaccines in the US",
-  "lang": "en",
-  "outlet": "The Guardian",
-  "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5qNURpcXNFMmdOU010ZC1XV0pQLVVCMERvek5uN0drY2h5R0p2d2xKNTNqQ0VTWm5MRDlvR016V0Fmc09jaEV3TFd6dklkNHNFbmlQaTBvM3VrUXZzREEwQVU2c1dNekd3VnI4RjBCbFhGek0?oc=5",
-  "section": "people",
-  "people": [
-   "트럼프"
-  ],
-  "flash": false,
-  "official": false,
-  "also": []
- },
- {
-  "id": "8d6cbb99da",
-  "time": "2026-12-03T18:08:40+00:00",
-  "title": "Trump and Jeffries Talk Health Care and Immigration in Cordial Call",
-  "ko": "Trump and Jeffries Talk Health Care and Immigration in Cordial Call",
-  "lang": "en",
-  "outlet": "New York Times",
-  "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1KSk5USkd4UzNMYWZSdnRxOVQwWXRHWUczSXVaZVVBbXMyMWF2SHNHcGRKWjVhOU5kd0w3WXBiU01TRThlajM5Q0Z4ekl2ZmRFa2tGcjVJMFNmanF6eElsSG5ScWR4ZFB3WDY3azJWTjQtVFBXa002eTVGRQ?oc=5",
-  "section": "people",
-  "people": [
-   "트럼프"
-  ],
-  "flash": false,
-  "official": false,
-  "also": []
- },
- {
-  "id": "b972e1e29c",
-  "time": "2026-12-03T18:01:29+00:00",
-  "title": "This renewable energy stock just got an assist from Elon Musk. Here’s what the charts say",
-  "ko": "This renewable energy stock just got an assist from Elon Musk. Here’s what the charts say",
-  "lang": "en",
-  "outlet": "CNBC",
-  "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPNFdUMXNCd245Rm00cmFDSERKRUo5TnJyb1lDeDg4STVScjVVQW9NLTFMTkpHenBVYTEzY3FvVjRJUEh6bndwMkNnODBFRG05cThmaU8yaGdOdHlaOWN4NVE4ckk4NDNCdVU3aWlUYWNUZlhYZ2FvczJ2aGR3S1FkQk5HNTg2a0VaUDlZWlBtU2pkNkVzU0tkdlBGZnVHT0Y4UWxYY3FDZVYxdnYtb3FpMFk3RVdwWmgzU1pEbTRuUDZJUQ?oc=5",
-  "section": "people",
-  "people": [
-   "머스크"
-  ],
-  "flash": false,
-  "official": false,
-  "also": []
- },
- {
-  "id": "00880023fd",
-  "time": "2026-12-03T18:01:00+00:00",
-  "title": "Anthropic shares reach a new high as cybersecurity fears spike",
-  "ko": "Anthropic shares reach a new high as cybersecurity fears spike",
-  "lang": "en",
-  "outlet": "MarketWatch",
-  "url": "https://www.marketwatch.com/story/anthropic-shares-reach-a-new-high-as-cybersecurity-fears-spike-6f632de1?mod=mw_rss_topstories",
-  "section": "ai",
-  "people": [],
-  "flash": false,
-  "official": false,
-  "also": []
- },
- {
-  "id": "3e4884e340",
-  "time": "2026-12-03T18:00:00+00:00",
-  "title": "‘Maximum transparency’: The Trump administration plan to upend medical research",
-  "ko": "‘Maximum transparency’: The Trump administration plan to upend medical research",
-  "lang": "en",
-  "outlet": "Politico",
-  "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOYmRQYlF2MkJObnpSWTQzcjVycXJscGhTeTYyMElMV2lPd0E5OGxWU2tUcVo4dWJNWmhaN0NhNE8tX3prX293VTFEOEY2X0xvZTZqbWxBQkNUOEpOaE1vejU4OGh1SGJabGpmUWpoYUliX0ExZ0tjY0VUaW1NZU5oYmluYTgyZVR3SHdobTB1SElpSUpjY3k3WUtidE9wQUstOEUwOWxuRkQ?oc=5",
-  "section": "people",
-  "people": [
-   "트럼프"
-  ],
-  "flash": false,
-  "official": false,
-  "also": []
- },
- {
-  "id": "9fb3846765",
-  "time": "2026-12-03T17:52:00+00:00",
-  "title": "The internet has an encryption problem. These cybersecurity stocks could be the biggest winners.",
-  "ko": "The internet has an encryption problem. These cybersecurity stocks could be the biggest winners.",
-  "lang": "en",
-  "outlet": "MarketWatch",
-  "url": "https://www.marketwatch.com/story/the-internet-has-an-encryption-problem-these-cybersecurity-stocks-could-be-the-biggest-winners-73731ea5?mod=mw_rss_topstories",
-  "section": "global",
-  "people": [],
-  "flash": false,
-  "official": false,
-  "also": []
- },
- {
-  "id": "a56c459bad",
-  "time": "2026-12-03T17:44:00+00:00",
-  "title": "Senators baffled by Jensen Huang's non-answers on Alice Huang: ‘Do you think Elvis is still alive?’",
-  "ko": "Senators baffled by Jensen Huang's non-answers on Alice Huang: ‘Do you think Elvis is still alive?’",
-  "lang": "en",
-  "outlet": "Fortune",
-  "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQRTJ0bmN3cnBZUklWY3QtTUpsVWhqc2NQc0NPMWNpRFl1UjFOWm42RG9CajkzbzZHLWprUFhPOVN6T1I2bGVyQ2dSWUd3QkhSZWFld3pZR050MmdyS2JSblliTHNEeEc5MU9RdUI4N0xOOTdsYTF4QXhhMnA5bDVlc0o5SWMxaTRHZWNTWk5iN3BCc3JpZVk4?oc=5",
-  "section": "people",
-  "people": [
-   "젠슨 황"
-  ],
-  "flash": false,
-  "official": false,
-  "also": []
- },
- {
-  "id": "a7b6d5ff15",
-  "time": "2026-12-03T17:38:28+00:00",
-  "title": "젠슨 황 \"사임 후 트럼프·밴스 통화…돌아오면 기쁠거라더라\"",
-  "ko": "젠슨 황 \"사임 후 트럼프·밴스 통화…돌아오면 기쁠거라더라\"",
-  "lang": "ko",
-  "outlet": "뉴시스",
-  "url": "https://www.newsis.com/view/NISX20261204_0003895236",
-  "section": "people",
-  "people": [
-   "트럼프",
-   "젠슨 황"
-  ],
-  "flash": false,
-  "official": false,
-  "also": []
- },
- {
-  "id": "e6f7583181",
-  "time": "2026-12-03T17:36:34+00:00",
-  "title": "‘The board did not ask me to leave,’ Jensen Huang says",
-  "ko": "‘The board did not ask me to leave,’ Jensen Huang says",
-  "lang": "en",
-  "outlet": "TechCrunch",
-  "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQOWtyR3g4R1doRkRlVVlhRHBNLUkxemlZOW9mT0R6M1JjRWxVUjlPUlQ3bExPZzl5M2M1c3V4Zmx1X1ZwQkhZanRONm5YQmwyWWR4X1U5QmhXekZFS09QZEpYODNNU1UtaFNoVTNQYXI1UHVNNnBQd0JsRVludkJDTEhmVjlJN3NWRGg3dW94WQ?oc=5",
-  "section": "people",
-  "people": [
-   "젠슨 황"
-  ],
-  "flash": false,
-  "official": false,
-  "also": []
- },
- {
-  "id": "b7f4c9230a",
-  "time": "2026-12-03T17:35:00+00:00",
-  "title": "Trump again argues he should have won Nobel Prize in remarks on committee chief’s departure",
-  "ko": "Trump again argues he should have won Nobel Prize in remarks on committee chief’s departure",
-  "lang": "en",
-  "outlet": "The Hill",
-  "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQd3ItUXlDSkJ5ZjA2dkxncy1GN1BaQUdGaERfWFlwTnd2R2tOTF9WUENfQVREcjVsNGdYU21XaHVsbEFwV1lwcEgzRzFaMGtLMlhKX2NULXhBaTdEc09rUkVTU1VHeVlXUnEyVU93cDlUeDV4T2FrSTlXYVVieElfUi01V3Zfdm5UVlpGQlhB0gGTAUFVX3lxTE13MnVZOGE0ME90T3c1Tl84Snc1OTFHTWlZSlRvZWdRUG84YnBlclY1M0xQalRRTlhqZnVzcDRqMnpmQ0NmczRuRXpBSk1XNlBkaFdNcmlEMjZpNmExR2g1Y1Qyb3ZscTRVRFU3YVZydk9FN0NMeDNHSnRuM2ZneDZudG16NGRDcktMeU1Pb3RXT055MA?oc=5",
-  "section": "people",
-  "people": [
-   "트럼프"
-  ],
   "flash": false,
   "official": false,
   "also": []
