@@ -1,10 +1,10 @@
 {
- "date": "2026-12-04",
- "generated_at": "2026-12-04T05:05:32.278094+09:00",
+ "date": "2026-12-05",
+ "generated_at": "2026-12-05T10:35:54.099272+09:00",
  "mode": "draft",
  "articles": [
   {
-   "headline": "[속보] 세무사 수석 구속영장 기각…\"증거인멸 염려 적어\"",
+   "headline": "SK하이닉스, 美 뉴욕주 59조원 규모 낸드공장 건설 계획 철회",
    "dek": "",
    "key_points": [],
    "body": [],
@@ -12,63 +12,60 @@
    "section": "ai",
    "importance": 10,
    "outlets": [
-    "MBC",
-    "국민일보",
-    "뉴스1",
+    "AI타임스",
     "뉴시스",
     "매일경제",
-    "머니투데이",
-    "아시아경제",
-    "아이뉴스24",
     "연합뉴스",
-    "중앙일보",
+    "이데일리",
+    "전자신문",
+    "조선일보",
     "파이낸셜뉴스",
-    "한겨레"
+    "한국경제"
    ],
    "official": false,
    "draft": true,
    "sources": [
     {
      "n": 1,
-     "outlet": "한겨레",
-     "title": "세무사 수석 합격 뒤 ‘AI 커닝’ 자수…구속영장 기각",
-     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5nMGs1NVFfWW1FYTd3QTd0V2gySjRKTXR0THdCSXdyLVMwTEw1U2MtTXlUN0phdkhQSVhQQlFqZlVaNFFfYi15cmp1UUpzX0JsczhaMi1IclNkQzhkZzF5enVnV0JPVmxud1k1YmtJS2ZKZw?oc=5",
-     "published": "2026-12-03T15:49:00+00:00"
+     "outlet": "AI타임스",
+     "title": "SK하이닉스, 59조 규모 미국 낸드 공장 건설 계획 철회",
+     "url": "https://www.aitimes.com/news/articleView.html?idxno=218126",
+     "published": "2026-12-05T09:32:34+00:00"
     },
     {
      "n": 2,
-     "outlet": "MBC",
-     "title": "'AI 부정행위' 세무사 수석 구속영장 기각‥\"증거인멸 우려 적어\"",
-     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9pY2dUOUxyLWhtVU9tcVRWNGkxbkt4cnctR1k4M0Jubi14c2xhSkRJcm5Db0N4RF9oWGV3a01Zb1ptcVlmVHpmYjdkdHhrSEZCUGJ1bS1lOXhJU25rbGs3Wm9NLVRQblFKNERhaEJWRmI2X0dBM0Jr0gF3QVVfeXFMTXhjYnk2QS1wNmNRLUdyeWhickJRaTJzVHJHbmk0NTk5czdBaWtKZW9YZGVDZXV3UWdGVGJTamZHV1B3djFpbWNGY2JKWU5WWFhiaTBneUFMdWF0RXBacVVQM3BMMzNHWW90c1J4U0t5OERVbUlPS2s?oc=5",
-     "published": "2026-12-03T11:46:25+00:00"
+     "outlet": "전자신문",
+     "title": "“SK하이닉스, 美 뉴욕 60조 규모 낸드 공장 계획 접었다”",
+     "url": "https://www.etnews.com/20261205000039",
+     "published": "2026-12-04T23:36:16+00:00"
     },
     {
      "n": 3,
-     "outlet": "연합뉴스",
-     "title": "'AI커닝' 세무사시험 수석 구속영장 기각…\"증거인멸 우려 적어\"(종합)",
-     "url": "https://www.yna.co.kr/view/AKR20261203051351004",
-     "published": "2026-12-03T11:26:27+00:00"
+     "outlet": "파이낸셜뉴스",
+     "title": "SK하이닉스, 美 뉴욕 59조원 규모 낸드공장 건설 철회",
+     "url": "https://www.fnnews.com/news/202612050048153142",
+     "published": "2026-12-04T15:51:24+00:00"
     },
     {
      "n": 4,
-     "outlet": "국민일보",
-     "title": "[속보] ‘세무냥이’ 구속영장 기각…法 “증거인멸 염려 적어”",
-     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5mN3FNV1NadE1iU1BPYk95dFZBMmg4QUtJXzRlOUdMdktkcnJfNW9ibm1qZF9EWW0wVmEyN3R1RVlBQnFXZlpPQmlzWUZjdk9aM2tRLXNacHM?oc=5",
-     "published": "2026-12-03T11:23:15+00:00"
+     "outlet": "연합뉴스",
+     "title": "\"SK하이닉스, 美뉴욕주 60조원 규모 낸드 공장 계획 철회\"(종합)",
+     "url": "https://www.yna.co.kr/view/AKR20261204175051072",
+     "published": "2026-12-04T15:23:37+00:00"
     },
     {
      "n": 5,
      "outlet": "파이낸셜뉴스",
-     "title": "'AI 부정행위' 세무사 수석, 구속 면해...\"증거인멸·도주 염려 없어\"",
-     "url": "https://www.fnnews.com/news/202612032015511656",
-     "published": "2026-12-03T11:19:29+00:00"
+     "title": "SK하이닉스 솔리다임, 59조 규모 美 뉴욕 낸드 공장 건설 계획 철회",
+     "url": "https://www.fnnews.com/news/202612050000317227",
+     "published": "2026-12-04T15:03:49+00:00"
     },
     {
      "n": 6,
-     "outlet": "매일경제",
-     "title": "[속보] 세무사 수석 구속영장 기각…“증거인멸 염려 적어”",
-     "url": "https://www.mk.co.kr/news/society/12225575",
-     "published": "2026-12-03T11:16:37+00:00"
+     "outlet": "이데일리",
+     "title": "[美특징주]SK하이닉스, 하락…美 반도체 공장 건설 철회 소식",
+     "url": "http://www.edaily.co.kr/news/newspath.asp?newsid=04532966645675240",
+     "published": "2026-12-04T14:37:48+00:00"
     }
    ],
    "factcheck": null,
@@ -77,7 +74,7 @@
    "slug": "01"
   },
   {
-   "headline": "코스피, 3.2% 올라 5,500선 탈환…6거래일 연속 상승",
+   "headline": "[속보] 코스닥 이어 코스피도 매도 사이드카…4%대 급락",
    "dek": "",
    "key_points": [],
    "body": [],
@@ -85,7 +82,7 @@
    "section": "kr",
    "importance": 10,
    "outlets": [
-    "KBS",
+    "MBC",
     "SBS",
     "YTN",
     "뉴스핌",
@@ -96,52 +93,54 @@
     "전자신문",
     "조선일보",
     "중앙일보",
-    "한국경제"
+    "한겨레",
+    "한국경제",
+    "한국일보"
    ],
    "official": false,
    "draft": true,
    "sources": [
     {
      "n": 1,
-     "outlet": "동아일보",
-     "title": "코스피 한달만에 5500선 회복… 외국인, 5거래일간 7조 순매수",
-     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBwRFpGN1lfWWhRZ1FTTkY5bjZoZ3R2Q3B3NmE4bGduaGNvcXRLSThFN3Bsb3B5QnpYWlRLamFhN0hJblhyMnNjWTJEVC11WFROTlUyNF8ycDl5aEpGd0pVeHdYeEtoczJJZnBTVkp0VC1icGJROGfSAWZBVV95cUxONHducVRTUkFhN3lwcWN2cVZPMUVoZWIya0dkNV9WX0x6N016cFI4d0JMNTdpZkRjc1d4amxjWFZJa3pmZFJEaU91VEY5c2tfTDZucnE2X3d1d3BEaDFSVGR6TDVGYnc?oc=5",
-     "published": "2026-12-03T15:30:00+00:00"
+     "outlet": "한겨레",
+     "title": "‘오픈AI발 충격’에 코스피·코스닥 동시 매도 사이드카",
+     "url": "https://www.hani.co.kr/arti/economy/finance/1290572.html",
+     "published": "2026-12-05T01:35:50.952705+00:00"
     },
     {
      "n": 2,
-     "outlet": "한국경제",
-     "title": "연기금·외국인 쌍끌이…한달 만에 5500 회복",
-     "url": "https://www.hankyung.com/article/2026120383011",
-     "published": "2026-12-03T09:08:02+00:00"
+     "outlet": "동아일보",
+     "title": "‘오픈AI 충격’ 韓증시 덮쳤다… 코스피-코스닥 매도 사이드카",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5DaDFlc2NERk1DTzNLWERNS3hLVF9xeVZYcGtWbThOcTF4MzZhVGNwYkFZbHg1X2pHTkxJcFVVOHQzQVVFQ2EzVTlPaWUtdmtmQ0RPdkxiWFBaQXF0eThqZ0szdEljWno1Z0NNTUgybEhVWmk2QkHSAWZBVV95cUxOYmZDak5aeEJKXzRQTTVvM2JIa190R2VkSkx1dTBrakMxRmRqSXBPRzFWaFhqRWxBTzlKcXFhWkpKWVdRSk12aGNaQ3VHaHpOQnF4SGd3bFJrTGtLNzc2d01nVWpfV1E?oc=5",
+     "published": "2026-12-04T16:40:00+00:00"
     },
     {
      "n": 3,
-     "outlet": "SBS",
-     "title": "20만전자·130만닉스 '껑충'…코스피 한 달 만에 5500선 안착",
-     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1kUDhKMDdZMlBLeDB4czYxNG5kOEI3WUtkUjk5d1EwWUJIdGNvQlkySEM1Um9NdTZCbGlOQmVCYUZMVko2bGFOMG5rUldCNDFkejNr0gFYQVVfeXFMTVVOR3pzV0ZnMnFGTG82OWNzS3dySXRhQ19pNGpnWGRKRmlOTjNLaTg3V3VkUU5Ia25CanM1aEN6UjdlNEhpalpubDNwMFhCSDJHSGtEZjJ4Rw?oc=5",
-     "published": "2026-12-03T08:50:00+00:00"
+     "outlet": "한국경제",
+     "title": "오픈AI 성장정체 우려에 휘청…코스피·코스닥 매도 사이드카",
+     "url": "https://www.hankyung.com/article/2026120405841",
+     "published": "2026-12-04T08:43:01+00:00"
     },
     {
      "n": 4,
-     "outlet": "머니투데이",
-     "title": "코스피, 한 달 만에 5500 탈환…젠슨 황 청문회에 '촉각'",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5QNktkMTN4WGpnUFRGRUdHeFgyMy1Ud0w3dGpySF9vM3FlZ2l5bERfZm1lZDY3U2M1dFowbUtxRGRJbTNQZGNRLVpOWTltZEpZY3pLZ3NsMU90Q3E5VkptNmZmWUFycGFaOGlZWVR30gFuQVVfeXFMTlA2S2QxM3hYamdQVEZFR0d4WDIzLVR3TDd0anJIX28zcWVnaXlsRF9mbWVkNjdTYzV0WjBtS3FEZEltM1BkY1EtWk5ZOW1kSlljektnc2wxT3RDcTlWSm02ZmZZQXJwYVo4aVlZVHc?oc=5",
-     "published": "2026-12-03T08:02:40+00:00"
+     "outlet": "한국경제",
+     "title": "[장마감시황]오픈AI 쇼크에 코스피·코스닥 5% 급락…사이드카 연쇄 발동",
+     "url": "https://www.hankyung.com/article/202612040346i",
+     "published": "2026-12-04T07:31:15+00:00"
     },
     {
      "n": 5,
-     "outlet": "매일경제",
-     "title": "‘20만 전자’ 고지 일단 탈환…코스피, 3%대 급등해 5500선 회복",
-     "url": "https://www.mk.co.kr/news/stock/12225292",
-     "published": "2026-12-03T07:29:06+00:00"
+     "outlet": "뉴스핌",
+     "title": "'오픈AI 쇼크'로 하락 마감한 코스피-코스닥",
+     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5DR2ZfaDkzekFlQ1dlcDdiLXphU0FFYXJyb1dmdGNXVThHYjJfSU5zZm1tTTNPNE5MclJOakV3d1R5d2JGVW15VDZZTVN3NFMyR0xPeEZGSWxETEdq?oc=5",
+     "published": "2026-12-04T06:58:00+00:00"
     },
     {
      "n": 6,
-     "outlet": "KBS",
-     "title": "코스피 6거래일 연속 상승…5,500선 회복",
-     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFA2bVRKR3pINVdaSnMxSDRLRl9BTGYwQ1pBOVlWUkpacXdCemxVU09BcDRjQkRpZWZyOWpZOUdqSm5tX25JbzRndGdOVTVoczNkZXpnbnJaVmlHLWR5MkxKU2xGNmhNQQ?oc=5",
-     "published": "2026-12-03T07:27:00+00:00"
+     "outlet": "한국일보",
+     "title": "AI 수익성 우려에...코스피·코스닥 잇따라 매도 사이드카 발동",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9XYmNWLU1aTmRRUU8yYmE5UkZYd1hYZWp2RnF6Y0NnUzd4RG1CY01MNlU5WUY0ZGVkQ2xPSGdmQmZiREtqYkkwTURBbzhiMWVxV2g1VFlvVERkODZSRUZzeXZHUUYtTV9rVDNleWFB0gFzQVVfeXFMTms4dGIyYmgzaFNoc2s2S2FNRlVBRjY0X0ZseTVFMWZvXy0tOUlLcnU4T2JWNTFRQnZzYkhvZGhzQkRmdmhLVWRRTXgtZVQ2b3NIVzgwaUN5bWQ0bURDZm5yRjB2VDlCNXlfLU1GQ2JHUmNENA?oc=5",
+     "published": "2026-12-04T06:25:00+00:00"
     }
    ],
    "factcheck": null,
@@ -150,19 +149,22 @@
    "slug": "02"
   },
   {
-   "headline": "[1보] 차기 신한은행장에 김정남 신한펀드파트너스 대표 내정",
+   "headline": "뉴욕증시, 엔비디아·오픈AI 겹악재에 하락…나스닥 2.4%↓(종합)",
    "dek": "",
    "key_points": [],
    "body": [],
    "tags": [],
-   "section": "money",
-   "importance": 8,
+   "section": "ai",
+   "importance": 10,
    "outlets": [
-    "SBS",
+    "MBC",
+    "YTN",
     "경향신문",
+    "뉴시스",
+    "머니투데이",
     "연합뉴스",
+    "이투데이",
     "조선일보",
-    "한겨레",
     "한국경제"
    ],
    "official": false,
@@ -170,113 +172,126 @@
    "sources": [
     {
      "n": 1,
-     "outlet": "한겨레",
-     "title": "차기 신한은행장에 김정남 신한펀드파트너스 대표 내정",
-     "url": "https://www.hani.co.kr/arti/economy/finance/1290422.html",
-     "published": "2026-12-03T20:05:27.615873+00:00"
+     "outlet": "조선일보",
+     "title": "엔비디아·오픈AI 겹악재에 뉴욕증시 급락…나스닥 2.4%↓",
+     "url": "https://www.chosun.com/economy/economy_general/2026/12/05/6VQ577UNURCFLO53PQIETXSTCU/",
+     "published": "2026-12-05T00:43:59+00:00"
     },
     {
      "n": 2,
      "outlet": "경향신문",
-     "title": "차기 신한은행장에 김정남 후보 내정",
-     "url": "https://www.khan.co.kr/article/202612032026015/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
-     "published": "2026-12-03T11:26:01+00:00"
+     "title": "뉴욕증시, 엔비디아·오픈AI 악재에 일제히 하락…나스닥 2.37%↓",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNWUZEM19sWlc0VnhpOGo0MWZQUWFPVGo0YkhtOTY5Z1p4dkljS2s2cFVyMXBNVWFDM2p3aDlNNUcyOGNlNmxDVHlES2Y0Uy1RdXNNV3BKYWpUOEdIdG1taFF6RmhUZDVEVGRkWFkybVhobHd1b1UwTzFzN0R5T2RVcDdLeW1KWmdLSFdOOE1yS2F3ZmtNQnNKNDVOWkdrdzVCbjU3UTlxU3hTZ9IBX0FVX3lxTFBEeDB4RG9TbUN0Zk9hTGZoWFNoc2ZWYW1UTEwwMGh5RXZoX1BvQlBEVS1GMlgxVmRBVVhNNnl2bWdtSGtVQ2lycFpzUXQ3RzVWSUxWYkk4N1JsczNiV0JF?oc=5",
+     "published": "2026-12-04T22:36:00+00:00"
     },
     {
      "n": 3,
-     "outlet": "한국경제",
-     "title": "차기 신한은행장에 AX 이끈 김정남",
-     "url": "https://www.hankyung.com/article/2026120382851",
-     "published": "2026-12-03T08:59:50+00:00"
+     "outlet": "연합뉴스",
+     "title": "뉴욕증시, 엔비디아·오픈AI 겹악재에 하락…나스닥 2.4%↓(종합)",
+     "url": "https://www.yna.co.kr/view/AKR20261205008951072",
+     "published": "2026-12-04T22:25:27+00:00"
     },
     {
      "n": 4,
-     "outlet": "경향신문",
-     "title": "차기 신한은행장에 김정남 신한펀드파트너스 사장 내정",
-     "url": "https://www.khan.co.kr/article/202612031734001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
-     "published": "2026-12-03T08:34:00+00:00"
+     "outlet": "조선일보",
+     "title": "뉴욕증시, 엔비디아·AI 악재에 일제히 하락… 나스닥 2.4%↓",
+     "url": "https://www.chosun.com/economy/stock-finance/2026/12/05/GBSTQZRWGFSTSM3CHBRTENTBGI/",
+     "published": "2026-12-04T21:57:55+00:00"
     },
     {
      "n": 5,
-     "outlet": "SBS",
-     "title": "차기 신한은행장에 김정남 신한펀드파트너스 대표 내정",
-     "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008876525",
-     "published": "2026-12-03T08:00:00+00:00"
+     "outlet": "머니투데이",
+     "title": "엔비디아·오픈AI 겹악재에 비명…나스닥 2.37% 급락[뉴욕마감]",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9JRHdLUUx1WURNVGRZVTNKZTZUVXNjREwxaU9jUjFuRkxFcWp0QzhLa0xSWXlIQl9LQVlXdEFNek1JcjlWN2FyUlVMaFp6clV3SEhRRURTZlF5X2l5YjBydzZ0ZVZJbjE10gFuQVVfeXFMTUxyNExSOWhhaERKTjZPNF9zeXhPU3RlYTd4RE9xWnNsRm0wcE5vbGZOZVhBenRRajNuWUpaSzUySUdtanMxTnQwQnhWUElLekJnV2l3a0RGM2x3UDZEd1FFQ1J6ampDeGZGeGZjc1E?oc=5",
+     "published": "2026-12-04T21:54:13+00:00"
     },
     {
      "n": 6,
-     "outlet": "조선일보",
-     "title": "차기 신한은행장에 김정남 신한펀드파트너스 대표 내정",
-     "url": "https://www.chosun.com/economy/stock-finance/2026/12/03/MFTDOZLBGRQWIZBQGY3DAMBWGI/",
-     "published": "2026-12-03T07:53:17+00:00"
+     "outlet": "YTN",
+     "title": "뉴욕 증시, 엔비디아·오픈AI 겹악재에 동반 하락 마감",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1idTVQcFFiNFVKQ0U1eXlxeEc4b3oxcDJabFZoWHZnU3BITmh3ODN4MHZLd2JOTHhhZ2h3WU9XU1VSVFllY2swdzVqaEVJQmtEa2t5bXZBZzEyZHJ2VXc?oc=5",
+     "published": "2026-12-04T21:48:00+00:00"
     }
    ],
    "factcheck": null,
-   "score": 102,
+   "score": 128,
    "rank": 3,
    "slug": "03"
   },
   {
-   "headline": "정상혁 신한은행장, 신한투자증권으로 이동…이선훈과 각자대표 체제",
+   "headline": "Trump backs Nvidia's Jensen Huang despite bipartisan grilling",
    "dek": "",
    "key_points": [],
    "body": [],
    "tags": [],
-   "section": "money",
+   "section": "ai",
    "importance": 7,
    "outlets": [
-    "블로터",
-    "연합뉴스",
-    "이데일리",
-    "조선일보",
-    "한국경제"
+    "ABC News",
+    "Axios",
+    "BBC",
+    "CNN",
+    "NBC News",
+    "Reuters",
+    "TechCrunch",
+    "The Guardian",
+    "The Verge",
+    "Wall Street Journal",
+    "Washington Post"
    ],
    "official": false,
    "draft": true,
    "sources": [
     {
      "n": 1,
-     "outlet": "블로터",
-     "title": "신한투자증권, 4년만에 각자대표 체제로…정상혁 신한은행장 투입",
-     "url": "https://www.bloter.net/news/articleView.html?idxno=680418",
-     "published": "2026-12-03T17:52:43+00:00"
+     "outlet": "ABC News",
+     "title": "Nvidia misses an SEC deadline for a quarterly report as it investigates Jensen Huang's affairs",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQUHdpcTFUUV8tUFBMVFZNS1lWbGlTNnAydjRXa0FRWC11TVo4U0ZWajE2cEhOSTlZdS1iRDdNOHVFUmtJQlFGZmlxSXVhUm1oRF9Fc1dmYm9aUjBBYmZUR1V1Ry1wdEdrX01kcFg5SjJGb3FLQmJEanV6OVpicjhrX0dqTXcwQ2NQQkFSdXB1QmxVSmYxS2psZWRNbVZ3eUNsY0pFeFM0emR0RXdQcWppWk9LNy3SAboBQVVfeXFMUEJMS1VmQkVReGZMMTBfcGNlTWVyOExFa2gwd2VSckhpRWtQdEpkQzhseGNESWRXNnNBX2x1TXdGb29EZmZ3LXVUX0tFLU5vZHI3MVdIajdET0VCUE42cVlGM1VicUZDYnVlR1U5UG4yNU9SSWRQQXlGNG81c0RCTWRaM0NSM2FHRW44QTZSc2JwLWhMQ1BncVBxdTBwS3VsY2VOY2huU1Z6WkJwaU9QdGxrYkpOZGdmSC1R?oc=5",
+     "published": "2026-12-05T01:03:42+00:00"
     },
     {
      "n": 2,
-     "outlet": "조선일보",
-     "title": "정상혁 신한은행장, 신한투자증권으로 이동…이선훈과 각자대표 체제",
-     "url": "https://www.chosun.com/economy/stock-finance/2026/12/03/MEYDQNRUG4YDGOJZMJRDAMJZGI/",
-     "published": "2026-12-03T09:05:33+00:00"
+     "outlet": "The Guardian",
+     "title": "Nvidia delays filing quarterly report amid board investigation of CEO Huang",
+     "url": "https://www.theguardian.com/technology/2026/dec/04/nvidia-delays-filing-quarterly-report",
+     "published": "2026-12-04T22:58:14+00:00"
     },
     {
      "n": 3,
-     "outlet": "이데일리",
-     "title": "신한은행장이 증권사 대표로…정상혁·이선훈 각자대표 체제",
-     "url": "http://www.edaily.co.kr/news/newspath.asp?newsid=04159046645674912",
-     "published": "2026-12-03T08:28:48+00:00"
+     "outlet": "Reuters",
+     "title": "Trump backs Nvidia's Jensen Huang despite bipartisan grilling",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQT3VzTkgwMHBnLUxQUWFjc1MtczRKTFZEZlRVVWhFcnQ4VzBmVnFBYkpOSDJadURIekFNbHczRkpmTm9rd2ZGdWdtYVo1c0ZPejYxaFlDc05pdjR1cWFsMUxILWNrTVAtanFId1BRX1ZwQTYxN1dJWTM1dGxveC1KRnd0SlhmX2lZeC1mYWwwOVN0Z3JQcGVyMTJoaDRLMTdaM2tWcU0talRocTFiZXc?oc=5",
+     "published": "2026-12-04T22:42:19+00:00"
     },
     {
      "n": 4,
-     "outlet": "한국경제",
-     "title": "정상혁 신한은행장, 증권 대표로…이선훈과 각자대표 체제",
-     "url": "https://www.hankyung.com/article/2026120379756",
-     "published": "2026-12-03T07:51:38+00:00"
+     "outlet": "Axios",
+     "title": "Jensen Huang scrutiny lingers as Nvidia stock plunges",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9xMWZWWDFjeWw2bFc2VG1iaWY5b0RDTFBYclcwMDlsWVlKMmdQclRBaGpjNlRPNDBHVmg0Q0xhRnJmY05WQkxxQVRramJvOF9pbTVFOHotZm9HLWMtSEJnQjQ1MkFWRm1ramk3T25SeThzZ2ljSXc?oc=5",
+     "published": "2026-12-04T22:26:06+00:00"
     },
     {
      "n": 5,
-     "outlet": "연합뉴스",
-     "title": "[속보] 정상혁 신한은행장, 신한투자증권 미래사업총괄대표로 이동",
-     "url": "https://www.yna.co.kr/view/AKR20261203159900002",
-     "published": "2026-12-03T07:28:33+00:00"
+     "outlet": "CNN",
+     "title": "Nvidia delays filing key financial report as it investigates CEO Jensen Huang",
+     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPaVJrb3NiSEx6ZmJ1TnJGSXhNMTNXWDdjTjByVVlqMEhhSFZoX1o2M2JBaGZEZTZnOHZjYkw3S3Rqd0NOSjZIOVNKeHB1SENPdVlNdDZiRFlqSE9qejZhR0tVNEtmYURWZVpVN1NsVFk4YmpLYzZfNE96eHJNbmttSWxZM3dNSXU1NkE?oc=5",
+     "published": "2026-12-04T22:24:31+00:00"
+    },
+    {
+     "n": 6,
+     "outlet": "BBC",
+     "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
+     "url": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-04T21:13:36+00:00"
     }
    ],
    "factcheck": null,
-   "score": 89,
+   "score": 98,
    "rank": 4,
    "slug": "04"
   },
   {
-   "headline": "Bitcoin plunges after encryption warnings",
+   "headline": "Bitcoin plunges below $50,000 on fears AI could crack its security",
    "dek": "",
    "key_points": [],
    "body": [],
@@ -284,60 +299,59 @@
    "section": "crypto",
    "importance": 5,
    "outlets": [
-    "Business Insider",
-    "CoinDesk",
+    "BBC",
+    "CNBC",
     "Decrypt",
-    "Forbes",
-    "MarketWatch",
-    "Reuters",
-    "Semafor",
+    "Financial Times",
+    "Fox Business",
+    "New York Times",
     "The Block",
-    "The Guardian"
+    "Wall Street Journal"
    ],
    "official": false,
    "draft": true,
    "sources": [
     {
      "n": 1,
-     "outlet": "MarketWatch",
-     "title": "Big Tech’s encryption warning is rattling crypto markets. Here’s what needs to happen before bitcoin gets back to $60,000.",
-     "url": "https://www.marketwatch.com/story/why-big-techs-encryption-warning-sent-bitcoin-down-over-10-77ba7697?mod=mw_rss_topstories",
-     "published": "2026-12-03T19:57:00+00:00"
+     "outlet": "Fox Business",
+     "title": "Bitcoin plunges amid cybersecurity fears",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5nWTBEN2NQNXZPckRtdjJsVjE2dVo3TmRCSU1kbUJTenI2NXR3Y29wWUpxZlhTUjA4cklkTmhfcS0tTUt2LXNVdFlyeS0tamw4S05JNUhBbVNmTGs?oc=5",
+     "published": "2026-12-05T01:32:57+00:00"
     },
     {
      "n": 2,
-     "outlet": "Reuters",
-     "title": "Crypto market value plunges below $2 trillion after big tech encryption warning",
-     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNSDNBNUxMNnZKR3NKa09zU0N6VndmOG80d1VOYi12WHA3cHhTbGxsRHVzRzMtQk95all3YXBSTWpYVVJoVmRmdERUZE1tN0dKWGs0YkFFdk1wSF9EaGpqMEc5cElGMTJQU0doaFlvX2hCSExtQ3JlOVUxek5NdUJaT0dlRDdOdFZIc2o5UGdKODU0cmhQckFibXZBOVFEVHBUaVhFOEtoYVZMMzFxWUJIcmItV0RuYmduM2c?oc=5",
-     "published": "2026-12-03T19:46:48+00:00"
+     "outlet": "Financial Times",
+     "title": "Bitcoin plunges below $50,000 on fears AI could crack its security",
+     "url": "https://www.ft.com/content/3e510b20-6ac5-4051-878b-f6c85515e5ac?syn-25a6b1a6=1",
+     "published": "2026-12-04T21:38:03+00:00"
     },
     {
      "n": 3,
-     "outlet": "Business Insider",
-     "title": "Bitcoin wallets dormant for nearly 20 years are suddenly active as encryption threats shake markets",
-     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPX2E1bnRBZTUwamVLR254VnF4LXdCbWpXSWVYUGxFZEQ3NTd0b29FVFcxbFdGZGZPVVFkRGo2Z3FyTFVuM0dnT2ozNjd2WnAtWjctLXdQTmxoZDJTcWxoUXQ1TElMb1lNcXgtcWJqbW9GNHNEczZ4WGR1SDBVV09LU2l2WEtRUDdXa2FOeFA2WHZodkJ1ekgzQUZtOUNqY1dqVGRyb21wU011dUhhOHc?oc=5",
-     "published": "2026-12-03T17:27:00+00:00"
+     "outlet": "Wall Street Journal",
+     "title": "Bitcoin Falls Under $50,000 on Mounting Encryption-Security Concerns",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQUmhpcjRTVHdwRlJyLVNLaHR6M0JaZlpMSUxCWVRuZUh3Slp3X1hXR1owbDRzRWtfUGNDQjk4Ty0yZEx6MkVCTUFFMG5IdnlPbFNxbHRkS0kwZFlEemYxQmR4d3JSQ3Z1WEFBQ1M4MXlJQUxOS0REM3ZNeWx6c3JydXlENzEtNVVYbm9tRGplRF9xV0VmMzkwN0RZWDlCam9sMHRSSA?oc=5",
+     "published": "2026-12-04T18:52:00+00:00"
     },
     {
      "n": 4,
-     "outlet": "MarketWatch",
-     "title": "Why Big Tech’s encryption warning sent bitcoin down over 10%",
-     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPX1ZxR19wNzJ6dnNtUHlYSnI4d00wMXZjaHdXVE5wSDktT3pncEFHX0RNVS1PWmtUZHVrc2UzS052bmVtM21XNjdvbFIyYUVwbXluazhpOTBHMUlwRTVDejhHTGc0cXpLWDBhLUxNZUxEUVVBUk13WDdkazlPQ2FPOWRDWlVULWozNUZrNEUyVURjWWFyYm9CWVBzaG9VeHZQRzVr?oc=5",
-     "published": "2026-12-03T16:40:00+00:00"
+     "outlet": "Decrypt",
+     "title": "Elon Musk Says Bitcoin Faces 'No Immediate Risk' From AI as Crypto Security Fears Mount",
+     "url": "https://decrypt.co/384573/elon-muskbitcoin-faces-no-immediate-risk-ai-crypto-security-fears",
+     "published": "2026-12-04T18:15:47+00:00"
     },
     {
      "n": 5,
-     "outlet": "MarketWatch",
-     "title": "Cybersecurity stocks jump and bitcoin slumps after Big Tech warns of encryption dangers",
-     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNU3N2N3o2Ui1aNExSWEpBMC1NNE1wS2duMHRSUWtuOEZxSDMyWkEyUDBpaFdjTl9TblBfX0U0LU9MbGdhM2VteUNBWDhMT1pkdU51cHhFOGFoZ0dBWkI1RTRpeXB5OHBleUliNkx6NVpPbnlRLXVOTjFSR3h6X1hJLXE5U0pCVHlCTGk3VE1MSzZNNjdrLUp4elFNWVRFZTYwbkRUQ21ScXNHYUQ0RE9RcS14UGZEZ2tVQVlGdnFXV3o5Q0U?oc=5",
-     "published": "2026-12-03T16:29:00+00:00"
+     "outlet": "The Block",
+     "title": "Ripple CEO says firm ‘moving faster’ to make XRP ‘quantum-safe’ as crypto scrambles to upgrade security",
+     "url": "https://www.theblock.co/news/ecosystems/2026-12-04-ripple-ceo-says-firm-moving-faster-to-make-xrp-quantum-safe-as-crypto-scrambles-to-upgrade-security-450165",
+     "published": "2026-12-04T13:59:19+00:00"
     },
     {
      "n": 6,
-     "outlet": "The Guardian",
-     "title": "No 10 says UK has ‘some of strongest defences in world’ after tech giants’ encryption warning; Bitcoin tumbles most in four years – as it happened",
-     "url": "https://www.theguardian.com/business/live/2026/dec/03/tech-advanced-encryption-asian-shares-ftse-100-record-high-thames-water-live-news-updates",
-     "published": "2026-12-03T15:11:44+00:00"
+     "outlet": "CNBC",
+     "title": "Bitcoin drops below $50,000 for the first time in 2 years on fears AI will crack its encryption",
+     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBMTTZweUVEMGVlUGdJd0JyRmxBbE01cF83VU55OGlwV0lxWkFwYWcxVFVuN0pCNFRXbVZrR3dGV1dROTQycmtoNHg3Nk4tUXpvOWN2VTRaTXJHY2ZPVHFiUHNMLWl2MFZEbTg5cUhLUmliSFZaSkVuNjVn0gF_QVVfeXFMTmtrSXhlMjAyODZQdzFvbHJuNXM4WjVaRU1Qb2ZfcUotN0ZoU1dWcWRLMzU3XzdQT2Ewc2YzS0drUnBlb3dQQ1VJMlJvb1NGczN3R0Z3OGNNU01TcXNRamFPWkZKLVNvVnowa3NOc05EM2dkZGJwVnBaUDZXczdGbw?oc=5",
+     "published": "2026-12-04T12:04:29+00:00"
     }
    ],
    "factcheck": null,
@@ -346,57 +360,15 @@
    "slug": "05"
   },
   {
-   "headline": "식약처 내년 예산 8850억원 확정…AI 식품안전·마약류 관리 강화",
+   "headline": "앤트로픽, 21일 나스닥100 지수 편입 확정",
    "dek": "",
    "key_points": [],
    "body": [],
    "tags": [],
    "section": "ai",
-   "importance": 5,
+   "importance": 6,
    "outlets": [
-    "뉴시스",
-    "연합뉴스",
-    "조선일보"
-   ],
-   "official": false,
-   "draft": true,
-   "sources": [
-    {
-     "n": 1,
-     "outlet": "조선일보",
-     "title": "식약처 내년 예산 8850억원 확정…AI 식품안전·마약류 관리 강화",
-     "url": "https://www.chosun.com/economy/science/2026/12/03/HA4TINBZHBSGMZBWMQZGMODFGU/",
-     "published": "2026-12-03T09:05:45+00:00"
-    },
-    {
-     "n": 2,
-     "outlet": "뉴시스",
-     "title": "식약처, 내년 예산 8850억 확정…전년보다 6.4%↑",
-     "url": "https://www.newsis.com/view/NISX20261203_0003894997",
-     "published": "2026-12-03T08:24:06+00:00"
-    },
-    {
-     "n": 3,
-     "outlet": "연합뉴스",
-     "title": "식약처 내년 예산 8천850억원…AI도입·식의약 안전강화 투자",
-     "url": "https://www.yna.co.kr/view/AKR20261203170900017",
-     "published": "2026-12-03T08:16:57+00:00"
-    }
-   ],
-   "factcheck": null,
-   "score": 63,
-   "rank": 6,
-   "slug": "06"
-  },
-  {
-   "headline": "정부, 제조현장 AI 전문인력 2만명 육성…2030년까지 1만명 배치",
-   "dek": "",
-   "key_points": [],
-   "body": [],
-   "tags": [],
-   "section": "ai",
-   "importance": 5,
-   "outlets": [
+    "AI타임스",
     "뉴시스",
     "연합뉴스",
     "이데일리"
@@ -406,33 +378,307 @@
    "sources": [
     {
      "n": 1,
-     "outlet": "연합뉴스",
-     "title": "정부, 제조현장 AI 주치의 2만명 키운다…2030년까지 1만명 배치",
-     "url": "https://www.yna.co.kr/view/AKR20261203154900003",
-     "published": "2026-12-03T07:10:13+00:00"
+     "outlet": "AI타임스",
+     "title": "앤트로픽, 21일 나스닥100 지수 편입 확정",
+     "url": "https://www.aitimes.com/news/articleView.html?idxno=218132",
+     "published": "2026-12-05T09:24:49+00:00"
     },
     {
      "n": 2,
      "outlet": "이데일리",
-     "title": "정부, 2030년까지 제조 AI 인재 2만명 육성…청년 ‘첫 경력’ 만든다",
-     "url": "http://www.edaily.co.kr/news/newspath.asp?newsid=03345606645674912",
-     "published": "2026-12-03T05:35:04+00:00"
+     "title": "[美특징주]앤스로픽, 21일 나스닥100지수 편입…주가는 하락",
+     "url": "http://www.edaily.co.kr/news/newspath.asp?newsid=04542806645675240",
+     "published": "2026-12-04T14:45:48+00:00"
     },
     {
      "n": 3,
+     "outlet": "연합뉴스",
+     "title": "앤트로픽, 21일 나스닥100 편입…\"패시브 펀드 수요 16조원\"",
+     "url": "https://www.yna.co.kr/view/AKR20261204069900009",
+     "published": "2026-12-04T02:04:40+00:00"
+    },
+    {
+     "n": 4,
      "outlet": "뉴시스",
-     "title": "정부, 제조현장 AI 전문인력 2만명 육성…2030년까지 1만명 배치",
-     "url": "https://www.newsis.com/view/NISX20261203_0003893641",
-     "published": "2026-12-03T05:30:00+00:00"
+     "title": "앤트로픽, 21일 나스닥100 편입…상장 한 달 만",
+     "url": "https://www.newsis.com/view/NISX20261204_0003895723",
+     "published": "2026-12-04T01:59:10+00:00"
     }
    ],
    "factcheck": null,
-   "score": 63,
+   "score": 76,
+   "rank": 6,
+   "slug": "06"
+  },
+  {
+   "headline": "\"앤트로픽·오픈AI 국가 배후 해커에 취약\"-FT",
+   "dek": "",
+   "key_points": [],
+   "body": [],
+   "tags": [],
+   "section": "ai",
+   "importance": 6,
+   "outlets": [
+    "뉴스핌",
+    "뉴시스",
+    "문화일보",
+    "연합뉴스"
+   ],
+   "official": false,
+   "draft": true,
+   "sources": [
+    {
+     "n": 1,
+     "outlet": "문화일보",
+     "title": "앤트로픽·오픈AI 보안 비상… 中해커 공격에 취약",
+     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE82SU13TDNnMlFfQ0hic2pSMVZsUE5kNmZLSTRuYnRWS1pQOEs5SkVIUGdpdGV5U2IzOEJFZ3FLRzhsOGtWbUJaOFA0S1cxa0F0?oc=5",
+     "published": "2026-12-05T00:17:51+00:00"
+    },
+    {
+     "n": 2,
+     "outlet": "뉴시스",
+     "title": "\"앤트로픽·오픈AI 국가 배후 해커에 취약\"-FT",
+     "url": "https://www.newsis.com/view/NISX20261205_0003896909",
+     "published": "2026-12-04T23:57:37+00:00"
+    },
+    {
+     "n": 3,
+     "outlet": "연합뉴스",
+     "title": "앤트로픽·오픈AI, 中해커에 취약…\"모델가중치 탈취 방어 미흡\"",
+     "url": "https://www.yna.co.kr/view/AKR20261205019800009",
+     "published": "2026-12-04T23:39:00+00:00"
+    },
+    {
+     "n": 4,
+     "outlet": "뉴스핌",
+     "title": "FT \"앤스로픽·오픈AI, 중국 등 국가 해킹에 취약\"",
+     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5TWkR1TmlCQ204MmFIVVV4U2Myblhxa1R6WWl5OWo1c0Ffc3VJbnI2OVFiTzNtWWFHLWZjX1ZUTXlfTlVaVFlXV2UxX3ZMMzE5ZE10Y2pDREdIejU4?oc=5",
+     "published": "2026-12-04T22:00:00+00:00"
+    }
+   ],
+   "factcheck": null,
+   "score": 76,
    "rank": 7,
    "slug": "07"
   },
   {
-   "headline": "코스피, 美기술주 약세에도 상승…5,400선 회복",
+   "headline": "美 11월 '고용 충격'…비농업 일자리 예상 밖 6000명 감소·실업률 4.0%",
+   "dek": "",
+   "key_points": [],
+   "body": [],
+   "tags": [],
+   "section": "money",
+   "importance": 6,
+   "outlets": [
+    "뉴스핌",
+    "연합뉴스",
+    "파이낸셜뉴스",
+    "한국경제"
+   ],
+   "official": false,
+   "draft": true,
+   "sources": [
+    {
+     "n": 1,
+     "outlet": "파이낸셜뉴스",
+     "title": "美 11월 고용 6000명 감소…금리 인상 앞둔 연준 딜레마",
+     "url": "https://www.fnnews.com/news/202612050039044471",
+     "published": "2026-12-04T15:40:15+00:00"
+    },
+    {
+     "n": 2,
+     "outlet": "파이낸셜뉴스",
+     "title": "美 11월 '고용 충격'…비농업 일자리 예상 밖 6000명 감소·실업률 4.0%",
+     "url": "https://www.fnnews.com/news/202612042253266096",
+     "published": "2026-12-04T13:58:29+00:00"
+    },
+    {
+     "n": 3,
+     "outlet": "연합뉴스",
+     "title": "[2보] 美 11월 '고용 충격'…예상 밖 6천명 감소",
+     "url": "https://www.yna.co.kr/view/AKR20261204176000072",
+     "published": "2026-12-04T13:37:09+00:00"
+    },
+    {
+     "n": 4,
+     "outlet": "파이낸셜뉴스",
+     "title": "[속보] 美 11월 비농업 고용 6000명 감소, 예상치 크게 하회…실업률 4.0%",
+     "url": "https://www.fnnews.com/news/202612042236125637",
+     "published": "2026-12-04T13:36:24+00:00"
+    },
+    {
+     "n": 5,
+     "outlet": "한국경제",
+     "title": "美 11월 고용 6000명 줄었다…'예상치 크게 하회'",
+     "url": "https://www.hankyung.com/article/2026120408737",
+     "published": "2026-12-04T13:35:58+00:00"
+    },
+    {
+     "n": 6,
+     "outlet": "연합뉴스",
+     "title": "[1보] 美 11월 고용 예상 밖 6천명 감소…실업률 4.0%",
+     "url": "https://www.yna.co.kr/view/AKR20261204175600072",
+     "published": "2026-12-04T13:32:15+00:00"
+    }
+   ],
+   "factcheck": null,
+   "score": 76,
+   "rank": 8,
+   "slug": "08"
+  },
+  {
+   "headline": "코스피, 7거래일 만에 상승세 꺾여…5% 급락 마감",
+   "dek": "",
+   "key_points": [],
+   "body": [],
+   "tags": [],
+   "section": "kr",
+   "importance": 6,
+   "outlets": [
+    "SBS",
+    "YTN",
+    "매일경제",
+    "연합뉴스"
+   ],
+   "official": false,
+   "draft": true,
+   "sources": [
+    {
+     "n": 1,
+     "outlet": "연합뉴스",
+     "title": "'검은 금요일' 코스피, 5% 급락…7거래일만에 상승세 꺾여(종합)",
+     "url": "https://www.yna.co.kr/view/AKR20261204135100008",
+     "published": "2026-12-04T07:25:04+00:00"
+    },
+    {
+     "n": 2,
+     "outlet": "YTN",
+     "title": "코스피, 7거래일만에 상승세 꺾여...5% 급락 마감",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE95MDl1Nm9YMTF5aGhvX24tel9mNEtjUUNRMmY5Y3ZBV2NHV1ZmUXZFeGF5R1l4X0JiZF9CVXBrZC1tZXg1ZTNmaTdra1cxZGNtWkdzaEVqaFlJUWxEazlHQktQbTFzSTcxZjQzdlRkelN5dlk2ZUE?oc=5",
+     "published": "2026-12-04T07:17:00+00:00"
+    },
+    {
+     "n": 3,
+     "outlet": "SBS",
+     "title": "코스피, 7거래일만에 상승세 꺾여…5% 급락 마감",
+     "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008878150",
+     "published": "2026-12-04T06:57:00+00:00"
+    },
+    {
+     "n": 4,
+     "outlet": "연합뉴스",
+     "title": "코스피, 7거래일 만에 상승세 꺾여…5% 급락 마감",
+     "url": "https://www.yna.co.kr/view/AKR20261204125300008",
+     "published": "2026-12-04T06:36:45+00:00"
+    },
+    {
+     "n": 5,
+     "outlet": "매일경제",
+     "title": "코스피, 7거래일 만에 상승세 꺾여…5% 급락 마감",
+     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9DNVhyTTVzQlpJMjQ4ZDhKWjJlSTZ4VkdWdGtsVjRva2lIOGt3MWpnSnoxRnYwcTA2amZKekVpbEkwdHpkQl9xR0d5T3pNbkFlWWc?oc=5",
+     "published": "2026-12-04T06:36:45+00:00"
+    }
+   ],
+   "factcheck": null,
+   "score": 76,
+   "rank": 9,
+   "slug": "09"
+  },
+  {
+   "headline": "[속보]美 F-16, 호르무즈 인근서 추락…트럼프 \"구조된 조종사 상태 좋다\"",
+   "dek": "",
+   "key_points": [],
+   "body": [],
+   "tags": [],
+   "section": "people",
+   "importance": 5,
+   "outlets": [
+    "뉴시스",
+    "연합뉴스",
+    "파이낸셜뉴스"
+   ],
+   "official": false,
+   "draft": true,
+   "sources": [
+    {
+     "n": 1,
+     "outlet": "뉴시스",
+     "title": "美 F-16, 호르무즈 인근서 추락…트럼프 \"조종사 상태 양호\"(종합)",
+     "url": "https://www.newsis.com/view/NISX20261205_0003896929",
+     "published": "2026-12-05T00:50:43+00:00"
+    },
+    {
+     "n": 2,
+     "outlet": "파이낸셜뉴스",
+     "title": "[속보]美 F-16, 호르무즈 인근서 추락…트럼프 \"구조된 조종사 상태 좋다\"",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9EWHJRMjQ5THhNYzNocjhlUzBub0NMZHN2OVFxcm5iRDVnNElMc1hBWjI0UHJvR3NOR1lULUdtMk13akM1Q1Y1YjROeHlYNVVGQUlydDU3MTFnUQ?oc=5",
+     "published": "2026-12-05T00:12:13+00:00"
+    },
+    {
+     "n": 3,
+     "outlet": "뉴시스",
+     "title": "[속보]美 F-16, 호르무즈 인근서 추락…트럼프 \"구조된 조종사 상태 좋다\"",
+     "url": "https://www.newsis.com/view/NISX20261205_0003896914",
+     "published": "2026-12-05T00:11:24+00:00"
+    },
+    {
+     "n": 4,
+     "outlet": "연합뉴스",
+     "title": "미 F-16, 호르무즈 인근서 추락…무인수상정이 조종사 구조",
+     "url": "https://www.yna.co.kr/view/AKR20261205018700009",
+     "published": "2026-12-04T23:32:24+00:00"
+    }
+   ],
+   "factcheck": null,
+   "score": 63,
+   "rank": 10,
+   "slug": "10"
+  },
+  {
+   "headline": "트럼프 \"푸틴 G20 안 올 듯\"...미중러 2차 정상회담 불발",
+   "dek": "",
+   "key_points": [],
+   "body": [],
+   "tags": [],
+   "section": "people",
+   "importance": 5,
+   "outlets": [
+    "뉴시스",
+    "연합뉴스",
+    "파이낸셜뉴스"
+   ],
+   "official": false,
+   "draft": true,
+   "sources": [
+    {
+     "n": 1,
+     "outlet": "파이낸셜뉴스",
+     "title": "트럼프 \"푸틴 G20 안 올 듯\"...미중러 2차 정상회담 불발",
+     "url": "https://www.fnnews.com/news/202612050829260636",
+     "published": "2026-12-04T23:36:35+00:00"
+    },
+    {
+     "n": 2,
+     "outlet": "뉴시스",
+     "title": "트럼프 \"푸틴, G20 불참할 듯\"…한 달 만 미중러 회담 불투명",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1NTlZDRTc4a2VMdHR3UGVXaDZZV3oxQURqNm54SnVZV2lRVGliaGtkOElxejRneTkxUjNVYWhJeDdyYmp6QkdqMDJjcVZNZHIwWFhOMUlqLVpoY1dWVTlLM9IBeEFVX3lxTE0tMTE4TFp0TTZlaGdPdVpnUTNhLTJEdWZCSVhjUEVEOFl2blE3endsMWtqMUNqbGhnLTZaWmRRZDd5MF9DMTd3aExEandYQkQyV2ZXaWd6ZkR2NVlRa05Hc1h0TDdCVlpLZHJhb0lEZlpKRVdCczJWTQ?oc=5",
+     "published": "2026-12-04T16:53:49+00:00"
+    },
+    {
+     "n": 3,
+     "outlet": "연합뉴스",
+     "title": "트럼프 \"푸틴 G20 안 올 듯\"…미중러 정상회담 재개최 불발",
+     "url": "https://www.yna.co.kr/view/AKR20261205001500071",
+     "published": "2026-12-04T16:02:28+00:00"
+    }
+   ],
+   "factcheck": null,
+   "score": 63,
+   "rank": 11,
+   "slug": "11"
+  },
+  {
+   "headline": "[속보] 코스피, 5.01% 내린 5,241.55로 장 종료",
    "dek": "",
    "key_points": [],
    "body": [],
@@ -441,118 +687,196 @@
    "importance": 5,
    "outlets": [
     "YTN",
-    "연합뉴스",
-    "한국경제"
+    "서울신문",
+    "연합뉴스"
    ],
    "official": false,
    "draft": true,
    "sources": [
     {
      "n": 1,
-     "outlet": "한국경제",
-     "title": "[오전시황] 5400 뚫은 코스피…미 반도체주 조정에도 상승 탄력 여전",
-     "url": "https://www.hankyung.com/article/202612036823i",
-     "published": "2026-12-03T02:11:06+00:00"
+     "outlet": "연합뉴스",
+     "title": "[속보] 코스피, 5.01% 내린 5,241.55 마감",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBZVnlxeGRiVlQteEtPT2N5eV9QSC1NdEdBeFEtbXp3T0VWVEcxMmpQUExaYWlmR1NYeEs0ZWNvbTFVWjZJRkhzZ0VBLWRrNjI5YVJmWWRDV3FkOHMyemhjVHFzdnpoTVU?oc=5",
+     "published": "2026-12-04T06:59:00+00:00"
     },
     {
      "n": 2,
-     "outlet": "연합뉴스",
-     "title": "코스피, 美기술주 약세에도 상승…5,400선 회복",
-     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5vZHFUWmdUVG8xWHlzNk1oQ3hVUWp6QTJNcXl4aFd4LU95WnhNRDBpbTRpMGdwYTZvVHY0cUFtSlk0bzdYdTZoeWwydkV5eTFKb3ptYVlBU3FnSUV2NTRLMWVfdnppRGs?oc=5",
-     "published": "2026-12-03T01:53:00+00:00"
+     "outlet": "서울신문",
+     "title": "[마감시황]코스피 5,241.55로 5.01% 급락 마감…외국인·개인 동반 매도",
+     "url": "https://www.seoul.co.kr/news/newsView.php?id=20261204500201",
+     "published": "2026-12-04T06:50:55+00:00"
     },
     {
      "n": 3,
      "outlet": "YTN",
-     "title": "코스피, 5,400선 회복 시도...상승세 끌고 갈까?",
-     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE4wOXcyVFVEaThUYTMwQTFVZ25LamxFYmRnQl96cDltOS1uZnJJdkFsV0RBSEpBdjFONDRTLUdiU0tDd1NIUzJVZFZfWFIzaTJ6YV9hLURDd2xRakxNQmc?oc=5",
-     "published": "2026-12-03T00:05:00+00:00"
+     "title": "[속보] 코스피, 5.01% 내린 5,241.55로 장 종료",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5RNC1fNndvSGRHU2FOaWFOSGpCaGcxWVE4Wl93R1pTQkRTcGJzdzR1dGNOc0QyZEtLWUhnaTY4cGZ4TENRY3lNYlFKYmlkMXlTNlFPYmNVZk82Q0JQQUd0ZmNZQUh6dDZOQk44YU9ydw?oc=5",
+     "published": "2026-12-04T06:39:00+00:00"
+    },
+    {
+     "n": 4,
+     "outlet": "YTN",
+     "title": "속보 코스피, 5.01% 내린 5,241.55로 장 종료",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9BcVVzQ25BQkRPcGFENTJ1MFBES1RWWkMwbjAxWkM4bV9UTjExa2E3SXlwRGJpdmM5MmtZcDRGRTVzc2pQeXFLUGxpbDYyQkE2N0dJbTAzNFkzenZaelE?oc=5",
+     "published": "2026-12-04T06:39:00+00:00"
+    },
+    {
+     "n": 5,
+     "outlet": "연합뉴스",
+     "title": "코스피 5% 급락해 5,241.55에 장 마감…코스닥 5.92% 하락",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9UTENDMnRCdkd1WlpxOUY2X2lfYnRzbGFnQ054NVZVY3BVVkpnamJ0RF9TaXRqWmtoemtDVTFWUHdrMWcyY0UtNl94VGw5T25kNmF6OE84emtYdDZqTjFZMHV2UGpxRWc?oc=5",
+     "published": "2026-12-04T06:38:00+00:00"
+    },
+    {
+     "n": 6,
+     "outlet": "연합뉴스",
+     "title": "[코스피] 276.72p(5.01%) 내린 5,241.55(장종료)",
+     "url": "https://www.yna.co.kr/view/AKR20261204123700008",
+     "published": "2026-12-04T06:33:08+00:00"
     }
    ],
    "factcheck": null,
    "score": 63,
-   "rank": 8,
-   "slug": "08"
+   "rank": 12,
+   "slug": "12"
   },
   {
-   "headline": "Bitcoin Hits Two-Year Low as AI, Quantum Concerns Rattle Crypto",
+   "headline": "코스피, 7거래일째 오르며 5,600선 탈환 시도…코스닥은 보합",
    "dek": "",
    "key_points": [],
    "body": [],
    "tags": [],
-   "section": "ai",
-   "importance": 4,
+   "section": "kr",
+   "importance": 5,
    "outlets": [
-    "Bloomberg",
-    "CoinDesk",
-    "Cointelegraph",
-    "Decrypt",
-    "Fortune",
-    "The Block"
+    "SBS",
+    "매일경제",
+    "연합뉴스"
    ],
    "official": false,
    "draft": true,
    "sources": [
     {
      "n": 1,
-     "outlet": "Bloomberg",
-     "title": "Bitcoin Hits Two-Year Low as AI, Quantum Concerns Rattle Crypto",
-     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQZTNKZnNHcVlvSjRhQkNPSWpQSzRlQTlkNlQ2enpJRW5mcXNXRnNjdVBoaHA1ME9mMG8wcVVmd05abXlPeEoyRnFBN0VfNjNMZ3hVTzhabFAtdXF4T1Z4T2xUWXZsUnlScm5EXzVyRjZrSHpRWXljZGtHd2tDMTJFNXRNX0tkaTNubWppUGZjN3AzaENqLWtFakJfaXZ0ZmxidnlDZ1k5NGQwdUZtaFc2RA?oc=5",
-     "published": "2026-12-03T18:26:52+00:00"
+     "outlet": "연합뉴스",
+     "title": "코스피, 7거래일째 오르며 5,600선 안착 시도…상승탄력 다소 둔화",
+     "url": "https://www.yna.co.kr/view/AKR20261204075600008",
+     "published": "2026-12-04T02:28:20+00:00"
     },
     {
      "n": 2,
-     "outlet": "The Block",
-     "title": "‘No need to panic’: CZ, Saylor and crypto leaders push back against post-quantum fears as bitcoin tumbles",
-     "url": "https://www.theblock.co/news/ecosystems/2026-12-03-cz-saylor-crypto-leaders-push-back-post-quantum-fears-bitcoin-449700",
-     "published": "2026-12-03T17:56:30+00:00"
+     "outlet": "매일경제",
+     "title": "코스피, 7거래일째 오르며 5,600선 안착 시도…상승탄력 다소 둔화",
+     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFB6czFKRDB5MjlENTB3UVV2Q1hDckUzNHlOYVEyVFdCckJaVy1VMjVwWjR4YXpHMVRvSDNuMFlRdV91b0JnQ0tfRW9UcXZzeFBfalE?oc=5",
+     "published": "2026-12-04T02:28:20+00:00"
     },
     {
      "n": 3,
-     "outlet": "Decrypt",
-     "title": "Bitcoin Crashes to Two-Year Low: It’s Not Just AI and Quantum Fears",
-     "url": "https://decrypt.co/384492/bitcoin-price-crashes-two-year-low-ai-quantum-fears",
-     "published": "2026-12-03T16:58:47+00:00"
+     "outlet": "연합뉴스",
+     "title": "코스피, 7거래일째 오르며 장중 5,600선 탈환…코스닥 보합(종합)",
+     "url": "https://www.yna.co.kr/view/AKR20261204043100008",
+     "published": "2026-12-04T00:39:00+00:00"
     },
     {
      "n": 4,
-     "outlet": "Fortune",
-     "title": "Bitcoin tumbles to $51,000 after Anthropic and tech giants back NSA call to prepare for quantum computing",
-     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQVE9LNmhyakNtRURxSEo1VU1xai1iVVFvZUZlakdSYU56WWdOY1BFQll4emJucW9IdDViZFE0OXZiVXFrODlmVklOaEdLOHNxMDEzbGNzS1RCRlBJU0w5RjhpLUM2bWpWUFkyNkJJdGZGdnAwQnczVkJsdmEwb2xSQVdJV3FoMnl4V3lfaEh3S2xoVFRULUlNY1FEMnQ?oc=5",
-     "published": "2026-12-03T16:46:00+00:00"
+     "outlet": "SBS",
+     "title": "코스피, 7거래일째 오르며 5,600선 탈환 시도…코스닥은 보합",
+     "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008877359",
+     "published": "2026-12-04T00:26:00+00:00"
     },
     {
      "n": 5,
-     "outlet": "Cointelegraph",
-     "title": "Bitcoin falls to 28-month low of $52K on quantum, AI security fears",
-     "url": "https://cointelegraph.com/markets/bitcoin-crashes-28-month-low-52-crypto-diverges-security-risk?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-     "published": "2026-12-03T12:02:13+00:00"
-    },
-    {
-     "n": 6,
-     "outlet": "CoinDesk",
-     "title": "Live updates: Bitcoin sharply lower on AI/quantum fears, as experts debate what is and what isn't fud",
-     "url": "https://www.coindesk.com/markets/2026/12/03/live-updates-bitcoin-nosedives-below-usd53-000-as-quantum-fears-grip-crypto",
-     "published": "2026-12-03T10:00:49+00:00"
+     "outlet": "연합뉴스",
+     "title": "코스피, 7거래일째 오르며 5,600선 탈환 시도…코스닥은 보합",
+     "url": "https://www.yna.co.kr/view/AKR20261204034500008",
+     "published": "2026-12-04T00:06:09+00:00"
     }
    ],
    "factcheck": null,
-   "score": 62,
-   "rank": 9,
-   "slug": "09"
+   "score": 63,
+   "rank": 13,
+   "slug": "13"
   },
   {
-   "headline": "'실거주 1주택 종부세 공제 14억' 국회 통과",
+   "headline": "US economy loses 6,000 jobs in November ahead of Fed rate decision",
    "dek": "",
    "key_points": [],
    "body": [],
    "tags": [],
-   "section": "crypto",
+   "section": "money",
+   "importance": 4,
+   "outlets": [
+    "AP",
+    "BBC",
+    "CNBC",
+    "CoinDesk",
+    "Cointelegraph",
+    "The Guardian"
+   ],
+   "official": false,
+   "draft": true,
+   "sources": [
+    {
+     "n": 1,
+     "outlet": "AP",
+     "title": "US loses 6,000 jobs but unemployment falls as retirements, immigration crackdown reshape job market",
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQVFJfU2JkaDFtV1VCdnFSNjdKTDYya2VhNzRWN1VWYUdoNGpZYVJ2Vmcwc08wNDFrQWl5MFdPQlQ0b0NKNHNLdjQ2ZTRHdGIzbkp1a0Mycl9OT1dvdElOTVUtWV9WYlF6RVU1dkJ4d09IaU4zNnpXUnp4WVF3T09VSW5oSEZuN3d2Y19UdXphUml4dVpqMXBxdmVyMFN4T1NjWXJwY2k5UGtPZjRqbTdxRGdQckpMMkdY?oc=5",
+     "published": "2026-12-04T22:41:00+00:00"
+    },
+    {
+     "n": 2,
+     "outlet": "Cointelegraph",
+     "title": "US economy loses 6,000 jobs in November ahead of Fed rate decision",
+     "url": "https://cointelegraph.com/news/us-economy-loses-6000-jobs-november-fed-rate-decision?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+     "published": "2026-12-04T17:18:57+00:00"
+    },
+    {
+     "n": 3,
+     "outlet": "BBC",
+     "title": "Surprise 6,000 fall in US jobs in November ahead of Fed rate decision",
+     "url": "https://www.bbc.co.uk/news/articles/c5y4jgzp8n3mo?at_medium=RSS&at_campaign=rss",
+     "published": "2026-12-04T14:59:42+00:00"
+    },
+    {
+     "n": 4,
+     "outlet": "The Guardian",
+     "title": "US unexpectedly lost 6,000 jobs in November, a stark contrast to economists’ predictions",
+     "url": "https://www.theguardian.com/business/2026/dec/04/us-jobs-unemployment-november",
+     "published": "2026-12-04T13:41:07+00:00"
+    },
+    {
+     "n": 5,
+     "outlet": "CoinDesk",
+     "title": "U.S. unexpectedly lost 6,000 jobs in November even as unemployment rate dropped to 4%",
+     "url": "https://www.coindesk.com/markets/2026/12/04/u-s-lost-6-000-jobs-in-november-even-as-unemployment-rate-dropped-to-4",
+     "published": "2026-12-04T13:32:32+00:00"
+    },
+    {
+     "n": 6,
+     "outlet": "CNBC",
+     "title": "Jobs market hits the brakes with 'shocking' 6,000 drop in November, clouding the picture for the Fed",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5uNFQ2b081aWRTVU0wQldTN0tHZmthMTdWRXd1N0dRbjczelgxNnRjUFZndTE0ZXdibFZUY3A1UFd5TWRTWEVDVHV5WXdUdTFLVDJrQWhUb2phVExLaUdodGN1OUlIQUNLUmZhdlRLNkPSAXZBVV95cUxQdEFGVDMzRVJXUTlZeUdBZU1fOEVFbXVaZmdydkhPR3lMbEdCV3podG43ZS12cHM2LXRGRGcxSVVIaGlMRl9NOEFxeXlwT0piTkJCSmlxdnVlbWNjakVEMmw1TVhiVEZmMVNITzc4WUxwRGtvOWl3?oc=5",
+     "published": "2026-12-04T13:30:59+00:00"
+    }
+   ],
+   "factcheck": null,
+   "score": 62,
+   "rank": 14,
+   "slug": "14"
+  },
+  {
+   "headline": "3분기 증시 한파에, 증권사 순익 60% 뚝",
+   "dek": "",
+   "key_points": [],
+   "body": [],
+   "tags": [],
+   "section": "kr",
    "importance": 5,
    "outlets": [
     "SBS",
-    "한겨레",
-    "헤럴드경제"
+    "매일경제",
+    "한겨레"
    ],
    "official": false,
    "draft": true,
@@ -560,32 +884,32 @@
     {
      "n": 1,
      "outlet": "한겨레",
-     "title": "미래대응기금 신설·실거주 1주택 종부세 공제 14억…국회 통과",
-     "url": "https://www.hani.co.kr/arti/economy/economy_general/1290275.html",
-     "published": "2026-12-03T20:05:27.616374+00:00"
+     "title": "코스피 급락에 3분기 증권사 순이익 60%↓",
+     "url": "https://www.hani.co.kr/arti/economy/finance/1290508.html",
+     "published": "2026-12-05T01:35:50.952854+00:00"
     },
     {
      "n": 2,
-     "outlet": "헤럴드경제",
-     "title": "실거주 1주택 종부세 공제 14억…가상자산 과세 2029년으로",
-     "url": "https://biz.heraldcorp.com/article/10957479",
-     "published": "2026-12-03T08:43:04+00:00"
+     "outlet": "매일경제",
+     "title": "3분기 증시 한파에, 증권사 순익 60% 뚝",
+     "url": "https://www.mk.co.kr/news/stock/12226399",
+     "published": "2026-12-04T08:39:39+00:00"
     },
     {
      "n": 3,
      "outlet": "SBS",
-     "title": "'실거주 1주택 종부세 공제 14억' 국회 통과",
-     "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008875126",
-     "published": "2026-12-02T22:18:00+00:00"
+     "title": "증시 급락에 증권사 3분기 순익 60% 급감…3.1조원 줄어",
+     "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008877251",
+     "published": "2026-12-03T23:50:00+00:00"
     }
    ],
    "factcheck": null,
    "score": 61,
-   "rank": 10,
-   "slug": "10"
+   "rank": 15,
+   "slug": "15"
   },
   {
-   "headline": "과기정통부, 2027년 예산 29.7조 확정...AI 대전환 등 집중 투입",
+   "headline": "AI 암호 위협에 비트코인 5만달러 붕괴…2년 4개월 만에 최저",
    "dek": "",
    "key_points": [],
    "body": [],
@@ -593,231 +917,42 @@
    "section": "ai",
    "importance": 5,
    "outlets": [
-    "AI타임스",
-    "SBS",
-    "파이낸셜뉴스"
+    "경향신문",
+    "매일경제",
+    "조선일보"
    ],
    "official": false,
    "draft": true,
    "sources": [
     {
      "n": 1,
-     "outlet": "AI타임스",
-     "title": "과기정통부, 2027년 예산 29.7조 확정...AI 대전환 등 집중 투입",
-     "url": "https://www.aitimes.com/news/articleView.html?idxno=218055",
-     "published": "2026-12-03T12:02:24+00:00"
+     "outlet": "매일경제",
+     "title": "[속보] 비트코인 5만달러 깨졌다…2년 4개월만에 처음",
+     "url": "https://www.mk.co.kr/news/economy/12226791",
+     "published": "2026-12-05T00:29:07+00:00"
     },
     {
      "n": 2,
-     "outlet": "파이낸셜뉴스",
-     "title": "문체부 2027년 예산 9조6307억 확정",
-     "url": "https://www.fnnews.com/news/202612031804049877",
-     "published": "2026-12-03T09:04:05+00:00"
+     "outlet": "경향신문",
+     "title": "AI 암호 위협에 비트코인 5만달러 붕괴…2년 4개월 만에 최저",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1MNV9KWmNtMVh5bHRqVExFQkRkaXYzTDM4YnB5ZGNmUllWd0JxWTNwVGY4a0VoWlNSZ0c2QnlweklTMlFwTzZqcUphME40OU5rS0dpNzhGVUlGNFk1b2Qw0gFfQVVfeXFMTUw1X0paY20xWHlsdGpUTEVCRGRpdjNMMzhicHlkY2ZSWVZ3QnFZM3BUZjhrRWhaU1JnRzZCeXB6SVMyUXBPNmpxSmEwTjQ5TmtLR2k3OEZVSUY0WTVvZDA?oc=5",
+     "published": "2026-12-04T22:53:00+00:00"
     },
     {
      "n": 3,
-     "outlet": "SBS",
-     "title": "내년 과기정통부 예산 29.7조…'AI 대전환' 확대",
-     "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008876743",
-     "published": "2026-12-03T09:00:00+00:00"
+     "outlet": "조선일보",
+     "title": "AI 암호 위협에 비트코인, 2년 4개월 만에 5만 달러 선 붕괴",
+     "url": "https://www.chosun.com/economy/stock-finance/2026/12/05/GE3WCOLDMVSTKMRVGQYTOMBVME/",
+     "published": "2026-12-04T22:10:48+00:00"
     }
    ],
    "factcheck": null,
    "score": 61,
-   "rank": 11,
-   "slug": "11"
-  },
-  {
-   "headline": "AI 발전에 가상자산 보안 우려 고조…비트코인 13% 급락",
-   "dek": "",
-   "key_points": [],
-   "body": [],
-   "tags": [],
-   "section": "ai",
-   "importance": 4,
-   "outlets": [
-    "뉴시스",
-    "블로터"
-   ],
-   "official": false,
-   "draft": true,
-   "sources": [
-    {
-     "n": 1,
-     "outlet": "블로터",
-     "title": "AI發 보안 우려에 가상자산 시장 흔들…비트코인 약 2년만에 최저",
-     "url": "https://www.bloter.net/news/articleView.html?idxno=680452",
-     "published": "2026-12-04T02:56:30+00:00"
-    },
-    {
-     "n": 2,
-     "outlet": "뉴시스",
-     "title": "AI 발전에 가상자산 보안 우려 고조…비트코인 13% 급락",
-     "url": "https://www.newsis.com/view/NISX20261203_0003895198",
-     "published": "2026-12-03T13:20:59+00:00"
-    }
-   ],
-   "factcheck": null,
-   "score": 50,
-   "rank": 12,
-   "slug": "12"
-  },
-  {
-   "headline": "AI發 암호체계 위협에 가상화폐주 급락·사이버 보안주 급등",
-   "dek": "",
-   "key_points": [],
-   "body": [],
-   "tags": [],
-   "section": "ai",
-   "importance": 4,
-   "outlets": [
-    "KBS",
-    "연합뉴스"
-   ],
-   "official": false,
-   "draft": true,
-   "sources": [
-    {
-     "n": 1,
-     "outlet": "KBS",
-     "title": "AI발 암호체계 위협에 미 증시 사이버 보안주 급등",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4tY0tjajZPdlhvLURuaHRENXNVM0Q3cGw5YWVPLVlDbFFRWXlSb2Zzb2VseGFaOGZvMEtlV1lyRDB1cWlhcVYtTnhQc1BHNmV4b0hFMnJnY2w1Nlk?oc=5",
-     "published": "2026-12-03T16:38:00+00:00"
-    },
-    {
-     "n": 2,
-     "outlet": "연합뉴스",
-     "title": "AI發 암호체계 위협에 가상화폐주 급락·사이버 보안주 급등",
-     "url": "https://www.yna.co.kr/view/AKR20261204000800072",
-     "published": "2026-12-03T15:42:17+00:00"
-    }
-   ],
-   "factcheck": null,
-   "score": 50,
-   "rank": 13,
-   "slug": "13"
-  },
-  {
-   "headline": "SK브로드밴드, AX추진실 신설…AI 전환에 속도",
-   "dek": "",
-   "key_points": [],
-   "body": [],
-   "tags": [],
-   "section": "ai",
-   "importance": 4,
-   "outlets": [
-    "블로터",
-    "연합뉴스"
-   ],
-   "official": false,
-   "draft": true,
-   "sources": [
-    {
-     "n": 1,
-     "outlet": "블로터",
-     "title": "SKB, 'AX추진실·사업개발실' 신설…AI 전환·신사업 발굴 가속",
-     "url": "https://www.bloter.net/news/articleView.html?idxno=680366",
-     "published": "2026-12-03T14:54:33+00:00"
-    },
-    {
-     "n": 2,
-     "outlet": "연합뉴스",
-     "title": "SK브로드밴드, AX추진실 신설…AI 전환에 속도",
-     "url": "https://www.yna.co.kr/view/AKR20261203131700017",
-     "published": "2026-12-03T05:50:29+00:00"
-    }
-   ],
-   "factcheck": null,
-   "score": 50,
-   "rank": 14,
-   "slug": "14"
-  },
-  {
-   "headline": "트럼프, 국방장관 교체 보도 부인…\"헤그세스에 매우 만족\"",
-   "dek": "",
-   "key_points": [],
-   "body": [],
-   "tags": [],
-   "section": "people",
-   "importance": 4,
-   "outlets": [
-    "뉴시스",
-    "연합뉴스"
-   ],
-   "official": false,
-   "draft": true,
-   "sources": [
-    {
-     "n": 1,
-     "outlet": "뉴시스",
-     "title": "트럼프, 국방장관 교체 보도 부인…\"헤그세스에 매우 만족\"",
-     "url": "https://www.newsis.com/view/NISX20261203_0003895220",
-     "published": "2026-12-03T14:13:31+00:00"
-    },
-    {
-     "n": 2,
-     "outlet": "연합뉴스",
-     "title": "트럼프, 국방장관 교체설 일축…\"업무 수행에 매우 만족\"",
-     "url": "https://www.yna.co.kr/view/AKR20261203197500071",
-     "published": "2026-12-03T13:50:44+00:00"
-    }
-   ],
-   "factcheck": null,
-   "score": 50,
-   "rank": 15,
-   "slug": "15"
-  },
-  {
-   "headline": "SK하이닉스, 미국 빅테크 전담조직 신설…맞춤형 AI메모리 공략(종합)",
-   "dek": "",
-   "key_points": [],
-   "body": [],
-   "tags": [],
-   "section": "ai",
-   "importance": 4,
-   "outlets": [
-    "경향신문",
-    "연합뉴스"
-   ],
-   "official": false,
-   "draft": true,
-   "sources": [
-    {
-     "n": 1,
-     "outlet": "경향신문",
-     "title": "SK하이닉스, 미·일·대만에 ‘AI 메모리 대응’ R&D 거점 마련",
-     "url": "https://www.khan.co.kr/article/202612032013025/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
-     "published": "2026-12-03T11:13:02+00:00"
-    },
-    {
-     "n": 2,
-     "outlet": "경향신문",
-     "title": "SK하이닉스, ‘AI 메모리 대응 강화’ 미국·일본·대만에 거점 조직 신설",
-     "url": "https://www.khan.co.kr/article/202612031552001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
-     "published": "2026-12-03T06:52:00+00:00"
-    },
-    {
-     "n": 3,
-     "outlet": "연합뉴스",
-     "title": "SK하이닉스, 미국 빅테크 전담조직 신설…맞춤형 AI메모리 공략(종합)",
-     "url": "https://www.yna.co.kr/view/AKR20261203119451003",
-     "published": "2026-12-03T06:14:19+00:00"
-    },
-    {
-     "n": 4,
-     "outlet": "연합뉴스",
-     "title": "SK하이닉스, 미국 빅테크 전담조직 신설…AI메모리 전열 정비",
-     "url": "https://www.yna.co.kr/view/AKR20261203119400003",
-     "published": "2026-12-03T04:58:15+00:00"
-    }
-   ],
-   "factcheck": null,
-   "score": 50,
    "rank": 16,
    "slug": "16"
   },
   {
-   "headline": "SK에코플랜트, AI 데이터센터 부문 독립…전략기획 신설",
+   "headline": "트럼프, TSMC 美공장 기공식서 \"반도체 지배해야 미래 지배\"",
    "dek": "",
    "key_points": [],
    "body": [],
@@ -825,25 +960,25 @@
    "section": "ai",
    "importance": 4,
    "outlets": [
-    "뉴시스",
-    "파이낸셜뉴스"
+    "매일경제",
+    "연합뉴스"
    ],
    "official": false,
    "draft": true,
    "sources": [
     {
      "n": 1,
-     "outlet": "파이낸셜뉴스",
-     "title": "SK에코플랜트, AI데이터센터 부문 독립",
-     "url": "https://www.fnnews.com/news/202612031819479866",
-     "published": "2026-12-03T09:19:48+00:00"
+     "outlet": "매일경제",
+     "title": "트럼프 “반도체 지배하는 자가 미래 지배”…TSMC 애리조나 1.4나노 공장 ‘첫 삽’",
+     "url": "https://www.mk.co.kr/news/it/12226799",
+     "published": "2026-12-05T01:08:37+00:00"
     },
     {
      "n": 2,
-     "outlet": "뉴시스",
-     "title": "SK에코플랜트, AI 데이터센터 부문 독립…전략기획 신설",
-     "url": "https://www.newsis.com/view/NISX20261203_0003894531",
-     "published": "2026-12-03T05:54:39+00:00"
+     "outlet": "연합뉴스",
+     "title": "트럼프, TSMC 美공장 기공식서 \"반도체 지배해야 미래 지배\"",
+     "url": "https://www.yna.co.kr/view/AKR20261205010100071",
+     "published": "2026-12-04T21:59:43+00:00"
     }
    ],
    "factcheck": null,
@@ -852,7 +987,7 @@
    "slug": "17"
   },
   {
-   "headline": "젠슨 황이 책임 돌린 엔비디아 법률고문, 美 의회서 황과 엇갈린 증언",
+   "headline": "엔비디아, 젠슨황 파장에 분기보고서 제출연기…\"재무통제 중대결함\"(종합)",
    "dek": "",
    "key_points": [],
    "body": [],
@@ -860,7 +995,7 @@
    "section": "ai",
    "importance": 4,
    "outlets": [
-    "뉴시스",
+    "연합뉴스",
     "파이낸셜뉴스"
    ],
    "official": false,
@@ -869,16 +1004,16 @@
     {
      "n": 1,
      "outlet": "파이낸셜뉴스",
-     "title": "젠슨 황·엔비디아 간부 '엇갈린 증언'",
-     "url": "https://www.fnnews.com/news/202612031811046541",
-     "published": "2026-12-03T09:11:05+00:00"
+     "title": "엔비디아 덮친 젠슨 황 리스크…내부통제 '중대 결함'에 분기보고서 제출 연기",
+     "url": "https://www.fnnews.com/news/202612050909416839",
+     "published": "2026-12-05T00:32:39+00:00"
     },
     {
      "n": 2,
-     "outlet": "뉴시스",
-     "title": "젠슨 황이 책임 돌린 엔비디아 법률고문, 美 의회서 황과 엇갈린 증언",
-     "url": "https://www.newsis.com/view/NISX20261203_0003893795",
-     "published": "2026-12-03T02:05:07+00:00"
+     "outlet": "연합뉴스",
+     "title": "엔비디아, 젠슨황 파장에 분기보고서 제출연기…\"재무통제 중대결함\"(종합)",
+     "url": "https://www.yna.co.kr/view/AKR20261205005651091",
+     "published": "2026-12-04T23:50:42+00:00"
     }
    ],
    "factcheck": null,
@@ -887,15 +1022,15 @@
    "slug": "18"
   },
   {
-   "headline": "민경선 고양시장, 정치자금 수수·허위사실 공표 혐의 기소",
+   "headline": "젠슨황, 美핵기밀 취급 최고수준 인가 수년간 유지…최근 박탈",
    "dek": "",
    "key_points": [],
    "body": [],
    "tags": [],
-   "section": "money",
+   "section": "people",
    "importance": 4,
    "outlets": [
-    "매일경제",
+    "문화일보",
     "연합뉴스"
    ],
    "official": false,
@@ -903,17 +1038,17 @@
    "sources": [
     {
      "n": 1,
-     "outlet": "연합뉴스",
-     "title": "민경선 고양시장, 정치자금 수수·허위사실 공표 혐의 기소",
-     "url": "https://www.yna.co.kr/view/AKR20261203183000060",
-     "published": "2026-12-03T09:00:53+00:00"
+     "outlet": "문화일보",
+     "title": "[속보] 젠슨 황, 핵 기밀 취급 최고 수준 인가 최근에야 박탈",
+     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE40Tk0zY3FTWjZmRzFXSXRIVzIzWGN0Z0FseXRBMFdKTDBLRXZvMzZEU0NNYWhpMHd1WVN4R1A2WUN4QURIOEd3V0F2Q3E4WDJJ?oc=5",
+     "published": "2026-12-04T23:27:02+00:00"
     },
     {
      "n": 2,
-     "outlet": "매일경제",
-     "title": "우상호 강원도지사 허위사실 공표 혐의 기소",
-     "url": "https://www.mk.co.kr/news/society/12225464",
-     "published": "2026-12-03T08:42:36+00:00"
+     "outlet": "연합뉴스",
+     "title": "젠슨황, 美핵기밀 취급 최고수준 인가 수년간 유지…최근 박탈",
+     "url": "https://www.yna.co.kr/view/AKR20261205004300091",
+     "published": "2026-12-04T18:47:36+00:00"
     }
    ],
    "factcheck": null,
@@ -922,33 +1057,33 @@
    "slug": "19"
   },
   {
-   "headline": "\"AI가 일자리 1천900만개 만들고 1천800만개 없앤다\"",
+   "headline": "'200조원 부자' 버핏의 마지막길…조촐한 가족장으로 영면(종합)",
    "dek": "",
    "key_points": [],
    "body": [],
    "tags": [],
-   "section": "ai",
+   "section": "people",
    "importance": 4,
    "outlets": [
-    "매일경제",
-    "연합뉴스"
+    "연합뉴스",
+    "한국경제"
    ],
    "official": false,
    "draft": true,
    "sources": [
     {
      "n": 1,
-     "outlet": "매일경제",
-     "title": "\"AI가 일자리 1900만개 만들고 1800만개 없앨것\"",
-     "url": "https://www.mk.co.kr/news/world/12225479",
-     "published": "2026-12-03T08:42:57+00:00"
+     "outlet": "연합뉴스",
+     "title": "'200조원 부자' 버핏의 마지막길…조촐한 가족장으로 영면(종합)",
+     "url": "https://www.yna.co.kr/view/AKR20261205005851072",
+     "published": "2026-12-04T23:13:09+00:00"
     },
     {
      "n": 2,
-     "outlet": "연합뉴스",
-     "title": "\"AI가 일자리 1천900만개 만들고 1천800만개 없앤다\"",
-     "url": "https://www.yna.co.kr/view/AKR20261203094000009",
-     "published": "2026-12-03T02:50:01+00:00"
+     "outlet": "한국경제",
+     "title": "200조원 부자 버핏의 마지막 길…고향 오마하에 안장",
+     "url": "https://www.hankyung.com/article/2026120510017",
+     "published": "2026-12-04T22:34:24+00:00"
     }
    ],
    "factcheck": null,
@@ -958,164 +1093,164 @@
   }
  ],
  "market": {
-  "fetched_at": "2026-12-04T05:05:33.719657+09:00",
+  "fetched_at": "2026-12-05T10:35:56.243451+09:00",
   "groups": {
    "지수": [
     {
      "ticker": "^KS11",
      "name": "코스피",
-     "value": 5348.85986328125,
-     "change": 64.27978515625,
-     "pct": 1.216365050883228,
-     "date": "2026-12-02"
+     "value": 5518.27001953125,
+     "change": 169.41015625,
+     "pct": 3.1672199418228075,
+     "date": "2026-12-03"
     },
     {
      "ticker": "^KQ11",
      "name": "코스닥",
-     "value": 732.2000122070312,
-     "change": 0.48004150390625,
-     "pct": 0.0656045376819403,
-     "date": "2026-12-02"
+     "value": 756.1300048828125,
+     "change": 23.92999267578125,
+     "pct": 3.2682316685095802,
+     "date": "2026-12-03"
     },
     {
      "ticker": "^GSPC",
      "name": "S&P 500",
-     "value": 7393.41015625,
-     "change": -7.849609375,
-     "pct": -0.10605774724267159,
-     "date": "2026-12-03"
+     "value": 7297.06982421875,
+     "change": -108.91015625,
+     "pct": -1.4705704921863294,
+     "date": "2026-12-04"
     },
     {
      "ticker": "^IXIC",
      "name": "나스닥",
-     "value": 24721.046875,
-     "change": 32.037109375,
-     "pct": 0.1297626339781699,
-     "date": "2026-12-03"
+     "value": 24186.779296875,
+     "change": -586.240234375,
+     "pct": -2.366446422227564,
+     "date": "2026-12-04"
     },
     {
      "ticker": "^DJI",
      "name": "다우",
-     "value": 51119.21875,
-     "change": -138.1015625,
-     "pct": -0.26942797957060227,
-     "date": "2026-12-03"
+     "value": 50760.7890625,
+     "change": -396.08203125,
+     "pct": -0.7742499155668492,
+     "date": "2026-12-04"
     },
     {
      "ticker": "^SOX",
      "name": "필라델피아 반도체",
-     "value": 9924.548828125,
-     "change": 297.7490234375,
-     "pct": 3.092917994332023,
-     "date": "2026-12-03"
+     "value": 9362.482421875,
+     "change": -639.8076171875,
+     "pct": -6.396611322895296,
+     "date": "2026-12-04"
     },
     {
      "ticker": "^N225",
      "name": "닛케이 225",
-     "value": 60632.73046875,
-     "change": 276.87890625,
-     "pct": 0.45874409702144625,
-     "date": "2026-12-02"
+     "value": 61609.8984375,
+     "change": 977.16796875,
+     "pct": 1.6116179515511586,
+     "date": "2026-12-03"
     },
     {
      "ticker": "000001.SS",
      "name": "상하이종합",
-     "value": 3667.7548828125,
-     "change": 14.532958984375,
-     "pct": 0.39781210360048114,
-     "date": "2026-12-02"
+     "value": 3664.02099609375,
+     "change": -3.73388671875,
+     "pct": -0.10180306040208364,
+     "date": "2026-12-03"
     }
    ],
    "환율·금리": [
     {
      "ticker": "KRW=X",
      "name": "원/달러",
-     "value": 1319.1300048828125,
-     "change": -8.3499755859375,
-     "pct": -0.6290095299960052,
-     "date": "2026-12-03"
+     "value": 1316.3900146484375,
+     "change": -9.18994140625,
+     "pct": -0.6932770342727546,
+     "date": "2026-12-04"
     },
     {
      "ticker": "JPYKRW=X",
      "name": "원/100엔",
-     "value": 818.0999755859375,
-     "change": -7.9235076904296875,
-     "pct": -0.959235161087868,
-     "date": "2026-12-03"
+     "value": 818.0405616760254,
+     "change": -7.210063934326172,
+     "pct": -0.8736817289891396,
+     "date": "2026-12-04"
     },
     {
      "ticker": "EURKRW=X",
      "name": "원/유로",
-     "value": 1425.800048828125,
-     "change": -14.0799560546875,
-     "pct": -0.9778562107217725,
-     "date": "2026-12-03"
+     "value": 1425.7900390625,
+     "change": -10.8199462890625,
+     "pct": -0.7531582266160242,
+     "date": "2026-12-04"
     },
     {
      "ticker": "DX-Y.NYB",
      "name": "달러인덱스",
-     "value": 104.99800109863281,
-     "change": 0.1580047607421875,
-     "pct": 0.1507103836907442,
-     "date": "2026-12-03"
+     "value": 104.94499969482422,
+     "change": -0.095001220703125,
+     "pct": -0.09044289782472736,
+     "date": "2026-12-04"
     },
     {
      "ticker": "^TNX",
      "name": "미 국채 10년(%)",
-     "value": 5.064000129699707,
-     "change": -0.012000083923339844,
-     "pct": -0.23640826277221416,
-     "date": "2026-12-03"
+     "value": 5.022000312805176,
+     "change": -0.053999900817871094,
+     "pct": -1.0638277885202885,
+     "date": "2026-12-04"
     },
     {
      "ticker": "^VIX",
      "name": "VIX 변동성",
-     "value": 19.040000915527344,
-     "change": 0.6600017547607422,
-     "pct": 3.5908693411127235,
-     "date": "2026-12-03"
+     "value": 21.670000076293945,
+     "change": 3.210000991821289,
+     "pct": 17.388955314311637,
+     "date": "2026-12-04"
     }
    ],
    "원자재": [
     {
      "ticker": "CL=F",
      "name": "WTI 원유",
-     "value": 84.19000244140625,
-     "change": -2.7999954223632812,
-     "pct": -3.2187555938881673,
-     "date": "2026-12-03"
+     "value": 83.06999969482422,
+     "change": -1.2900009155273438,
+     "pct": -1.5291618138858265,
+     "date": "2026-12-04"
     },
     {
      "ticker": "BZ=F",
      "name": "브렌트유",
-     "value": 90.0999984741211,
-     "change": -5.230003356933594,
-     "pct": -5.4862092273975644,
-     "date": "2026-12-03"
+     "value": 91.44000244140625,
+     "change": -1.5,
+     "pct": -1.6139444379137724,
+     "date": "2026-12-04"
     },
     {
      "ticker": "GC=F",
      "name": "금",
-     "value": 3789.39990234375,
-     "change": 109.89990234375,
-     "pct": 2.9868162071952753,
-     "date": "2026-12-03"
+     "value": 3820.10009765625,
+     "change": 49.2001953125,
+     "pct": 1.3047335274511074,
+     "date": "2026-12-04"
     },
     {
      "ticker": "SI=F",
      "name": "은",
-     "value": 46.654998779296875,
-     "change": 2.417999267578125,
-     "pct": 5.466011018531169,
-     "date": "2026-12-03"
+     "value": 46.5,
+     "change": 0.5740013122558594,
+     "pct": 1.2498395868504764,
+     "date": "2026-12-04"
     },
     {
      "ticker": "HG=F",
      "name": "구리",
-     "value": 5.701499938964844,
-     "change": 0.11249971389770508,
-     "pct": 2.0128772475823897,
-     "date": "2026-12-03"
+     "value": 5.676499843597412,
+     "change": 0.058499813079833984,
+     "pct": 1.0412925019946062,
+     "date": "2026-12-04"
     }
    ]
   },
@@ -1123,39 +1258,39 @@
    {
     "name": "비트코인",
     "id": "bitcoin",
-    "usd": 51271,
-    "krw": 67647906,
-    "pct": -14.081686182779487
+    "usd": 44015,
+    "krw": 57970034,
+    "pct": -16.323141359783968
    },
    {
     "name": "이더리움",
     "id": "ethereum",
-    "usd": 1568.34,
-    "krw": 2069288,
-    "pct": -6.430843873293263
+    "usd": 1377.76,
+    "krw": 1814559,
+    "pct": -13.970975900586996
    },
    {
     "name": "솔라나",
     "id": "solana",
-    "usd": 66.44,
-    "krw": 87657,
-    "pct": -8.405207726565147
+    "usd": 55.74,
+    "krw": 73411,
+    "pct": -19.035622480535473
    },
    {
     "name": "리플",
     "id": "ripple",
-    "usd": 0.843689,
-    "krw": 1113.18,
-    "pct": -10.1568714899998
+    "usd": 0.717857,
+    "krw": 945.45,
+    "pct": -16.526507513885008
    }
   ],
-  "kimchi_premium": 3.9076797511983674,
+  "kimchi_premium": 5.452268002633365,
   "flows": null
  },
  "stats": {
-  "collected": 2024,
-  "outlets": 69,
-  "verified_stories": 62,
+  "collected": 1812,
+  "outlets": 66,
+  "verified_stories": 66,
   "dropped_by_factcheck": 0,
   "seconds": 8
  }
