@@ -1,5 +1,65 @@
 [
  {
+  "id": "d1f13a78c9",
+  "time": "2026-12-12T11:04:21+00:00",
+  "title": "李대통령, '모두의 AI' 출시에 \"모두의 아이, 함께 키워가야\"",
+  "ko": "李대통령, '모두의 AI' 출시에 \"모두의 아이, 함께 키워가야\"",
+  "lang": "ko",
+  "outlet": "연합뉴스",
+  "url": "https://www.yna.co.kr/view/AKR20261212046400001",
+  "section": "ai",
+  "people": [],
+  "flash": false,
+  "official": false,
+  "also": []
+ },
+ {
+  "id": "f8741d2598",
+  "time": "2026-12-12T10:42:27+00:00",
+  "title": "李대통령 \"다른 나라에 의존 않는 '모두의 AI', 함께 잘 키워가자\"",
+  "ko": "李대통령 \"다른 나라에 의존 않는 '모두의 AI', 함께 잘 키워가자\"",
+  "lang": "ko",
+  "outlet": "뉴시스",
+  "url": "https://www.newsis.com/view/NISX20261212_0003906494",
+  "section": "ai",
+  "people": [],
+  "flash": false,
+  "official": false,
+  "also": []
+ },
+ {
+  "id": "d48bc390da",
+  "time": "2026-12-12T10:17:00+00:00",
+  "title": "Anthropic's Daniela Amodei took Nvidia's $10 billion—and is still fighting Jensen Huang over chips for China",
+  "ko": "Anthropic's Daniela Amodei took Nvidia's $10 billion—and is still fighting Jensen Huang over chips for China",
+  "lang": "en",
+  "outlet": "Fortune",
+  "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxORENjQXRtS2dDNWdHT1Z3eW1DNHJpdUlSSXVGRzlaX2JCWjhTWmtTMU15SWd3aURwXzFPSjFVVmZOUU1aVW9GTDRaM1czRWRNTVJOZFc2bWlqdTdjSHdMZFVNU1JIWkdZNFlkdzBfWmF2WGhOOW9MT2lxR2RKbUp4ZXVXVDdMczlwVDlqMk5oSzZDZw?oc=5",
+  "section": "ai",
+  "people": [
+   "젠슨 황"
+  ],
+  "flash": false,
+  "official": false,
+  "also": []
+ },
+ {
+  "id": "e4902fc021",
+  "time": "2026-12-12T10:15:08+00:00",
+  "title": "Can MAGA Survive After Trump? Sarah Huckabee Sanders Makes the Case.",
+  "ko": "Can MAGA Survive After Trump? Sarah Huckabee Sanders Makes the Case.",
+  "lang": "en",
+  "outlet": "New York Times",
+  "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQRldkZ2FEaE1xLUNIS2syM0xDeUt3LVFnOEstLUJTY3FrOEY2TkREZmQ1T1JKSUlNWmJjWFVsazNab1l5QUhQT2VncUNOTWpXZ0k2dk92Qjh0NG1ZLTlVSzVwZ3hBbkdNQWJxcUs3cUZFSVIwMEx6emt0SG9qb0ZEeWlyM0RGNHcy?oc=5",
+  "section": "people",
+  "people": [
+   "트럼프"
+  ],
+  "flash": false,
+  "official": false,
+  "also": []
+ },
+ {
   "id": "b2c447aa5c",
   "time": "2026-12-12T10:02:00+00:00",
   "title": "Is the world still on the menu for Trump at the G20 after his loss of grip at home?",
@@ -2543,190 +2603,6 @@
   "outlet": "한국경제",
   "url": "https://www.hankyung.com/article/2026121139216",
   "section": "kr",
-  "people": [],
-  "flash": false,
-  "official": false,
-  "also": []
- },
- {
-  "id": "0af718d4ea",
-  "time": "2026-12-10T11:24:57+00:00",
-  "title": "Fed rate hike exposes Trump's dimming influence over US central bank",
-  "ko": "Fed rate hike exposes Trump's dimming influence over US central bank",
-  "lang": "en",
-  "outlet": "Reuters",
-  "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOcFJ1MTFhZ3ZjeS1QbEwtZktRMWRGMWxXdy1BcGtfQ0ZfLVhPRVYydlQxRWhlWUpQQjU5VVVxY1hncnZRcXVzcUdaSHhvdnhBUk8xZ0oxdHhjb1FxYThXWExKRWE3dnJackZTZlpqaDhUeVhfdXYwWTlENGZKb25GNFBZRUdyYkdSTGZibnFIN0RUcGpsS05mVnFIZWo5aFlGd29fNDZ3S01aLWFlcFVINml3?oc=5",
-  "section": "money",
-  "people": [
-   "트럼프"
-  ],
-  "flash": false,
-  "official": false,
-  "also": []
- },
- {
-  "id": "1e55806f70",
-  "time": "2026-12-10T11:24:33+00:00",
-  "title": "Supreme Court again may greenlight a Trump immigration policy, with conditions attached",
-  "ko": "Supreme Court again may greenlight a Trump immigration policy, with conditions attached",
-  "lang": "en",
-  "outlet": "Reuters",
-  "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNV1hhVW9RNkhiRko4RjZ4bDRWV0pnVkR4ZVY5REVtUXJDV2MzVExoQXY4SzlTVUg4WGNUYWVxSThVQ2wyY1c0UnBxakxsYVBkemZ3NXJpSzMyR2VST0hHUmo0X0VSay1EVEd1SzFSNVRLX3dlT2JCOU1BOU5fazNfY0x2a25sU2Ztb1VDV0Jhd3o4c2dmWGcxTm40Y3JhX0FpbUVQaGNJUlhsQWt3LUN2c0xCV3NGdmQ1QlpldUV0NVBNQ2ROTFY4?oc=5",
-  "section": "people",
-  "people": [
-   "트럼프"
-  ],
-  "flash": false,
-  "official": false,
-  "also": []
- },
- {
-  "id": "c2c5edd1d1",
-  "time": "2026-12-10T11:20:36+00:00",
-  "title": "FirstFT: Trump’s fury at the Fed",
-  "ko": "FirstFT: Trump’s fury at the Fed",
-  "lang": "en",
-  "outlet": "Financial Times",
-  "url": "https://www.ft.com/content/2f40b525-18aa-4d88-ac1d-256db114e4f2?syn-25a6b1a6=1",
-  "section": "money",
-  "people": [
-   "트럼프"
-  ],
-  "flash": false,
-  "official": false,
-  "also": []
- },
- {
-  "id": "72130d93b9",
-  "time": "2026-12-10T11:15:32+00:00",
-  "title": "李대통령, 청주 먹자골목 깜짝 방문…SK하이닉스 직원들과 '셀카'",
-  "ko": "李대통령, 청주 먹자골목 깜짝 방문…SK하이닉스 직원들과 '셀카'",
-  "lang": "ko",
-  "outlet": "뉴시스",
-  "url": "https://www.newsis.com/view/NISX20261210_0003904412",
-  "section": "ai",
-  "people": [],
-  "flash": false,
-  "official": false,
-  "also": []
- },
- {
-  "id": "6eb0c8ca70",
-  "time": "2026-12-10T11:15:30+00:00",
-  "title": "Insight: The private company at the center of Trump's strategic minerals plan",
-  "ko": "Insight: The private company at the center of Trump's strategic minerals plan",
-  "lang": "en",
-  "outlet": "Reuters",
-  "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOV2lMaE1jaGliR00ySmY0NG9CWDNkWFYxNkQ0RHZxd2x6TkRFNGhKSi1HN1JpWENrNEVtSFphODJHSHkyUWtqWXRQNTJfRS1zSFJyaEtSMVYwSG9KODhMUjBMTHdPSEJnM2VzckVjSEpxai1sMXY2czZadHB4THBhSDNQcURmS0lEamRsZG01b3VEOHB5cGdxbWVpemFEV3l6amlF?oc=5",
-  "section": "people",
-  "people": [
-   "트럼프"
-  ],
-  "flash": false,
-  "official": false,
-  "also": []
- },
- {
-  "id": "9af6679c85",
-  "time": "2026-12-10T11:06:00+00:00",
-  "title": "A $44.6 billion AI deal with Anthropic is on the line as Nvidia-backed Nscale pauses data-center construction",
-  "ko": "A $44.6 billion AI deal with Anthropic is on the line as Nvidia-backed Nscale pauses data-center construction",
-  "lang": "en",
-  "outlet": "MarketWatch",
-  "url": "https://www.marketwatch.com/story/a-44-6-billion-ai-deal-with-anthropic-is-on-the-line-as-nvidia-backed-nscale-pauses-data-center-construction-b6d114e1?mod=mw_rss_topstories",
-  "section": "ai",
-  "people": [],
-  "flash": false,
-  "official": false,
-  "also": []
- },
- {
-  "id": "065f51ba37",
-  "time": "2026-12-10T11:02:28+00:00",
-  "title": "추미애, 이재명 대통령에게 재정분권·국비 지원 확대 건의",
-  "ko": "추미애, 이재명 대통령에게 재정분권·국비 지원 확대 건의",
-  "lang": "ko",
-  "outlet": "뉴시스",
-  "url": "https://www.newsis.com/view/NISX20261210_0003904450",
-  "section": "people",
-  "people": [
-   "이재명"
-  ],
-  "flash": false,
-  "official": false,
-  "also": []
- },
- {
-  "id": "ad8d4b9c4c",
-  "time": "2026-12-10T11:00:15+00:00",
-  "title": "Nvidia's Jensen Huang to face House Intelligence Committee in classified hearing",
-  "ko": "Nvidia's Jensen Huang to face House Intelligence Committee in classified hearing",
-  "lang": "en",
-  "outlet": "CBS News",
-  "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNU3ZSTXB1STJXUmUwZWVaRXlKTkx6Zmh0eE5tTHBmMW5FbUJaMndhTU96eVlOWlJPS280Y2hoSE1xR0xzSVBZSTZxeFl5VldZdU00Rk9PRWNuZ1RpbVVmUEdfVi1KS0xSdkp1VzBqQ1dlbERscVNlb1VZRHE3WFlTWlZ5SmFjVVZIVDlvQ3g2QVFTaUdFSmhRY2FoRHdzUQ?oc=5",
-  "section": "ai",
-  "people": [
-   "젠슨 황"
-  ],
-  "flash": false,
-  "official": false,
-  "also": []
- },
- {
-  "id": "c2d90cfa84",
-  "time": "2026-12-10T11:00:00+00:00",
-  "title": "Why lawmakers aren’t done grilling Jensen Huang",
-  "ko": "Why lawmakers aren’t done grilling Jensen Huang",
-  "lang": "en",
-  "outlet": "The Hill",
-  "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQb0VWVm9uUGhqaFEyQzBXSmlWZHc0aHJJQ1k4c05tRC1PbGt2Q1UzQUQ3bWQ1Smc0cTdhRTVucUc5anl1VER2QXl0TXpoWktVVGVIOC1fU2hLX2Y3cWlzUTdKQXlhWjdDeElRSkRJbFc0ZWM4aGxvUWYyelVPc0g3X2FoZFhOOFMyTmNoMjhObXdWT3dYMHBkQWV5cjg?oc=5",
-  "section": "people",
-  "people": [
-   "젠슨 황"
-  ],
-  "flash": false,
-  "official": false,
-  "also": []
- },
- {
-  "id": "b381e410ba",
-  "time": "2026-12-10T10:42:00+00:00",
-  "title": "Gold has plunged a third from its record high. Why Morgan Stanley and the World Gold Council still see potential for a rebound.",
-  "ko": "Gold has plunged a third from its record high. Why Morgan Stanley and the World Gold Council still see potential for a rebound.",
-  "lang": "en",
-  "outlet": "MarketWatch",
-  "url": "https://www.marketwatch.com/story/gold-has-plunged-a-third-from-its-record-high-why-morgan-stanley-and-the-world-gold-council-still-see-potential-for-a-rebound-d8cd1536?mod=mw_rss_topstories",
-  "section": "money",
-  "people": [],
-  "flash": false,
-  "official": false,
-  "also": []
- },
- {
-  "id": "caa0a963cb",
-  "time": "2026-12-10T10:41:15+00:00",
-  "title": "Nvidia cuts Jensen Huang’s salary to $1: How will he get by?",
-  "ko": "Nvidia cuts Jensen Huang’s salary to $1: How will he get by?",
-  "lang": "en",
-  "outlet": "Al Jazeera",
-  "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPRkthZURpWnoxdzgtX0YyLWwtS29nQlFHYzlZdDczajloQk5ac3Awa1JJck9ZUURqb1YwUG9lMUZzbHJUUGFPeHVSSDJ0TWNYRXNPRno3aEZiRWJ2QU9ZZl9qNFVIaEJ4LXB6M2pCNWZjNmJJekY2ZjZlUVNsR3lGU3lDRGJhSXJXS0xrTE12aDRwbmc4SDhYcW1hdGpla3PSAaQBQVVfeXFMTnNxdGg4T1BkSW81N3BneFlEY19yemVTNjN4ZXRJajlEaFNLbEk5eTNETjZzbzJPaHV1SDRtek1lNk94eWJDRHFtSWJVRTlKRHFMVGVDaDZvMHF2UHNpcHRwMzMyN3plN3AzaUF5d2d2bDV0M2RycU5zTkdwV2k4NWJhQXpHUlRhOXpINWE3cmoxcHUxc0hUTkxQdkNWQkQ3Mk9oaFc?oc=5",
-  "section": "ai",
-  "people": [
-   "젠슨 황"
-  ],
-  "flash": false,
-  "official": false,
-  "also": []
- },
- {
-  "id": "bfe030f65f",
-  "time": "2026-12-10T10:23:45+00:00",
-  "title": "'AI 커닝' 세무사 수석 경찰 출석…범행 시연 절차 협의",
-  "ko": "'AI 커닝' 세무사 수석 경찰 출석…범행 시연 절차 협의",
-  "lang": "ko",
-  "outlet": "뉴시스",
-  "url": "https://www.newsis.com/view/NISX20261210_0003904441",
-  "section": "ai",
   "people": [],
   "flash": false,
   "official": false,
