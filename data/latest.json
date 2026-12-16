@@ -1,71 +1,70 @@
 {
- "date": "2026-12-15",
- "generated_at": "2026-12-15T23:35:02.143437+09:00",
+ "date": "2026-12-16",
+ "generated_at": "2026-12-16T17:54:03.719159+09:00",
  "mode": "draft",
  "articles": [
   {
-   "headline": "코스피, 외국인 매도에 급락…5,000선 턱걸이",
+   "headline": "삼성전자, DX부문 임원 전원 내년 연봉 동결…흑자 전환 총력",
    "dek": "",
    "key_points": [],
    "body": [],
    "tags": [],
-   "section": "kr",
+   "section": "ai",
    "importance": 10,
    "outlets": [
-    "매일경제",
-    "서울경제",
+    "경향신문",
+    "블로터",
+    "서울신문",
     "연합뉴스",
-    "이데일리",
+    "전자신문",
     "조선일보",
-    "중앙일보",
     "파이낸셜뉴스",
-    "한국경제",
-    "한국일보"
+    "한겨레"
    ],
    "official": false,
    "draft": true,
    "sources": [
     {
      "n": 1,
-     "outlet": "연합뉴스",
-     "title": "외국인 2조 매도 폭탄…코스피 5,000선 턱걸이",
-     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9LdHZMMGg5SlRER0dBdmdGU05VZGZualFBQTZucTBvZ2RhUDFWT3lmWkJhaE5IV3NKZEhkQzR4V281YUl1dndERmdpRC1sZXZaSFVDUXhSMDV3V0tnS2ZhSTJXSk5rcEk?oc=5",
-     "published": "2026-12-15T13:09:00+00:00"
+     "outlet": "블로터",
+     "title": "삼성, DX 임원 600여명 연봉 동결…위기극복 총대 멘다",
+     "url": "https://www.bloter.net/news/articleView.html?idxno=681536",
+     "published": "2026-12-16T14:03:51+00:00"
     },
     {
      "n": 2,
-     "outlet": "매일경제",
-     "title": "외국인 8거래일째 '매도 폭탄' … 코스피, 5000 내줬다 겨우 지켜",
-     "url": "https://www.mk.co.kr/news/stock/12234917",
-     "published": "2026-12-15T08:42:52+00:00"
+     "outlet": "한겨레",
+     "title": "삼성전자, ‘반도체 초호황’ 속 DX 부문 임원 600여명 연봉 동결",
+     "url": "https://www.hani.co.kr/arti/economy/marketing/1292282.html",
+     "published": "2026-12-16T08:53:56.266861+00:00"
     },
     {
      "n": 3,
-     "outlet": "연합뉴스",
-     "title": "코스피, 외국인 매도에 급락…5,000선 턱걸이",
-     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE45c2RTX1Q0NVVxMm53WlV6eHdDaVJzSVc3SUN3V3p1S05ySDhBUTd4X2F5clBEQ2dTTTNLejhMX1VLbVQtdUJSM0ZSTEt2V3VMbDJER0gzQ1dCR0VqZkVuT1c5OTFMeFk?oc=5",
-     "published": "2026-12-15T07:54:00+00:00"
+     "outlet": "경향신문",
+     "title": "삼성전자 DX부문 임원 600명 전원 내년 연봉 동결…“실적 부진 책임 통감”",
+     "url": "https://www.khan.co.kr/article/202612161612011/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
+     "published": "2026-12-16T07:12:01+00:00"
     },
     {
      "n": 4,
-     "outlet": "서울경제",
-     "title": "코스피 5000선 턱걸이 마감…삼전닉스 2~3% 뚝 [마켓시그널]",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9uY2FQb2s3RDB1TEtTdDlSWUl1bzhFRVh3VURqSzNaWkdNbDhSUkVDdG93aVNwYzdfUTVlRDlEaXJscGNJYmlab2JlOXBYaXMtRmdEWGpNLXNOZFlKVGNvUmVWZ3Jnc25zVUE?oc=5",
-     "published": "2026-12-15T07:48:05+00:00"
+     "outlet": "조선일보",
+     "title": "연속 적자 난 삼성전자 완제품 임원 600명, 내년 연봉 동결",
+     "url": "https://www.chosun.com/economy/tech_it/2026/12/16/SS32JQS6VNCULA7LIVEFHCBHNM/",
+     "published": "2026-12-16T06:40:25+00:00"
     },
     {
      "n": 5,
-     "outlet": "한국일보",
-     "title": "장중 4900선 내준 코스피… 가까스로 '5000피 턱걸이'",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB0c2psNW82NHM2b1hBMzV5eGU0VjVBNTNNLXdQQzU4OGUybWY2alhwR0RVSC1MN1pzNVBLQ25PVkVaTzZpNWpSMTFBbW9FNjZBSWpvT3U3Z0RHY2NUc1J6cTF3ck1OaEpzZXRiaUdR0gFzQVVfeXFMT0stWlpYbVZQX2dnRk5pUVRDSmxGTE1aT01SSGlmdXluQTI1b2Eza0ZVQ3RMX2RWcTFOZ2Flb1VLMUJ5S1NuU29ZWUxhVzR1R3R0TjM4QVctWUVTNl80MTUxSlJkcjJtZ0xIUnVLLWtwbW8xNA?oc=5",
-     "published": "2026-12-15T07:43:00+00:00"
+     "outlet": "전자신문",
+     "title": "삼성전자, DX부문 임원 전원 내년 연봉 동결…흑자 전환 총력",
+     "url": "https://www.etnews.com/20261216000298",
+     "published": "2026-12-16T05:23:01+00:00"
     },
     {
      "n": 6,
-     "outlet": "파이낸셜뉴스",
-     "title": "외국인 3조 매도에 코스피 2.36% 하락…5000선은 지켰다",
-     "url": "https://www.fnnews.com/news/202612151606265065",
-     "published": "2026-12-15T07:13:49+00:00"
+     "outlet": "조선일보",
+     "title": "삼성전자 DX 임원 전원 내년 연봉 동결… 노태문 “시장 탓 말자”",
+     "url": "https://www.chosun.com/economy/tech_it/2026/12/16/G42WMZRXHE3GCOJTGE2GEMBVHE/",
+     "published": "2026-12-16T05:10:23+00:00"
     }
    ],
    "factcheck": null,
@@ -74,87 +73,90 @@
    "slug": "01"
   },
   {
-   "headline": "[속보]LG이노텍, 반도체 기판에 3조원 투자…\"AI 관련 사업 육성\"",
-   "dek": "",
-   "key_points": [],
-   "body": [],
-   "tags": [],
-   "section": "ai",
-   "importance": 9,
-   "outlets": [
-    "뉴시스",
-    "연합뉴스",
-    "전자신문",
-    "조선일보",
-    "파이낸셜뉴스",
-    "한겨레",
-    "한국경제"
-   ],
-   "official": false,
-   "draft": true,
-   "sources": [
-    {
-     "n": 1,
-     "outlet": "한겨레",
-     "title": "LG이노텍, 반도체 기판 3조 투자…“글로벌 고객에 중장기 물량 공급”",
-     "url": "https://www.hani.co.kr/arti/economy/marketing/1292162.html",
-     "published": "2026-12-15T14:34:55.852923+00:00"
-    },
-    {
-     "n": 2,
-     "outlet": "파이낸셜뉴스",
-     "title": "LG이노텍, 반도체 기판 3조 투자… AI 서버용 시장 뚫는다",
-     "url": "https://www.fnnews.com/news/202612151819486250",
-     "published": "2026-12-15T09:19:51+00:00"
-    },
-    {
-     "n": 3,
-     "outlet": "한국경제",
-     "title": "LG이노텍, 반도체기판에 역대 최대 3조 투자",
-     "url": "https://www.hankyung.com/article/2026121519811",
-     "published": "2026-12-15T09:06:37+00:00"
-    },
-    {
-     "n": 4,
-     "outlet": "연합뉴스",
-     "title": "LG이노텍, 반도체 기판 사업에 3조 투자…\"핵심사업으로 육성\"(종합)",
-     "url": "https://www.yna.co.kr/view/AKR20261215164151003",
-     "published": "2026-12-15T08:23:41+00:00"
-    },
-    {
-     "n": 5,
-     "outlet": "전자신문",
-     "title": "LG이노텍, 반도체 기판에 3조원 설비 투자…“AI 하이엔드 시장 공략”",
-     "url": "https://www.etnews.com/20261215000414",
-     "published": "2026-12-15T08:16:26+00:00"
-    },
-    {
-     "n": 6,
-     "outlet": "파이낸셜뉴스",
-     "title": "LG이노텍, 반도체 기판에 3조원 투자…AI 가속기·서버 시장 공략",
-     "url": "https://www.fnnews.com/news/202612151706581243",
-     "published": "2026-12-15T08:12:22+00:00"
-    }
-   ],
-   "factcheck": null,
-   "score": 115,
-   "rank": 2,
-   "slug": "02"
-  },
-  {
-   "headline": "이 대통령 \"G20 다시 위대하게\"…트럼프 \"베리 나이스\"",
+   "headline": "트럼프, G20 정상회의 서둘러 종료‥이 대통령 발언 못해",
    "dek": "",
    "key_points": [],
    "body": [],
    "tags": [],
    "section": "people",
-   "importance": 9,
+   "importance": 10,
    "outlets": [
-    "JTBC",
+    "KBS",
+    "MBC",
+    "SBS",
+    "YTN",
+    "뉴시스",
+    "매일경제",
+    "연합뉴스",
+    "한국일보"
+   ],
+   "official": false,
+   "draft": true,
+   "sources": [
+    {
+     "n": 1,
+     "outlet": "매일경제",
+     "title": "李 발언 못했는데 … 갑자기 회의 끝낸 트럼프",
+     "url": "https://www.mk.co.kr/news/world/12235889",
+     "published": "2026-12-16T08:35:40+00:00"
+    },
+    {
+     "n": 2,
+     "outlet": "한국일보",
+     "title": "갑자기 회의 끝낸 트럼프… 이 대통령, G20 정상회의 발언 불발",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9OQWt6SGJOclJwYXBuVHpBN2Q3dHc2Q3Y3Ql9IMVhZdWV0MUZVMjdKa0p3eHhXeEhGREdMWVpnT19LSll2NGE3UGtrUWlWdTFoMmxvVmpLY1pLblpxUG9ZMUdDUkNXVUNBYXdkRUpCVnU1OTTSAXNBVV95cUxPTkFrekhiTnJScGFwblR6QTdkN3R3NkN2N0JfSDFYWXVldDFGVTI3SmtKd3h4V3hIRkRHTFlaZ09fS0pZdjRhN1Bra1FpVnUxaDJsb1ZqS2NaS25acVBvWTFHQ1JDV1VDQWF3ZEVKQlZ1NTk0?oc=5",
+     "published": "2026-12-15T23:12:00+00:00"
+    },
+    {
+     "n": 3,
+     "outlet": "MBC",
+     "title": "트럼프, G20 정상회의 서둘러 종료‥이 대통령 발언 못해",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBKNTRGUmYwdXF6T2dFNElKQklUYzRuTGMza09oVmxVNlBSa29Od01IU2VHSmNsa1ZGV3pfbmhlZUZNN0JmV0h6a3U0U3RJVHhUbUhFMWtrUWQ3ZlFqVnZoLW11QlUtaDZFZ19Sc2pZeEYwWlRVOGfSAXZBVV95cUxQYnVYbTNBejQzVGpBd3FCdTZtVy04YWdPVmdIUFl2YU8wUGxENFRsaVVYNFo0Mkl5QzZpckQxdERQdGFEMDR0UG9jTmxuTFgzdllVX2lqdVlvRGZJUnpvbUYtb0lmTVh6bXJsMlg2S2tRTGYyZkRR?oc=5",
+     "published": "2026-12-15T22:55:59+00:00"
+    },
+    {
+     "n": 4,
+     "outlet": "뉴시스",
+     "title": "트럼프, G20 2일차 회의 서둘러 종료…이 대통령 발언 못 해",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9laFBEQ0RGTXNNYWowdS1jekIyZndWVnpIV2xidGJ4MEMwRDRScEdrR3hHSnJMUXFXeXZvcUVqdUFyMm9lVnNUTWNkdHZnTF9TeElQek9rc045anFEdUEwV9IBeEFVX3lxTE1XODEtbVpaaE5kU192T3Q2ZFZqU2szVDRBbHM1VHBhNVQyR1I5RV90N0dBNGJKVENtaHRweWpVTExIVTdLV1gyQU1sTmFjOU5aS0dvQTZjVFR2RFg4ZmgtSDQzNXlZQXU5WW9kcmIzMy1QWFVINFJ0Vw?oc=5",
+     "published": "2026-12-15T22:51:07+00:00"
+    },
+    {
+     "n": 5,
+     "outlet": "YTN",
+     "title": "이 대통령 발언 못 했는데…트럼프, 돌연 회의 종료 선언 [지금이뉴스]",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5nYkwya0hTRE8wMllLOGRuSWJac1A3UG41cWEyaGlxV0ZsQTk4UVh4UmMxNUJOYmxMR2hacHR0THVtZHFOd1ZkcHp2dl9XVjFBTHNxU1VuTjZPYXJQb2hrbTRDckJyWXBxM3I4Y2h3VlpoZmgxakE?oc=5",
+     "published": "2026-12-15T22:50:00+00:00"
+    },
+    {
+     "n": 6,
+     "outlet": "SBS",
+     "title": "트럼프, G20 정상회의 서둘러 종료…李대통령 발언 못해",
+     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9QUDFPZU50WGtfTTIxV3pjTGpqX09rdHhPejMtdTgtWTVKcmtydy1YalFScmw5TEFpNFBiSnNyUnVKZjlwb0lSMzc0dEg3b1NlV0E40gFYQVVfeXFMT2FaTkZxRXFkNTFvN2FZYW5EeTlmZ1ZuVC13R0lLcVRBWUtJWVJoODRtRXNobjk1RFRxNGFFY1JSRnU4cXg0alY3OGdJbzh1NndZWFVrMjFLYg?oc=5",
+     "published": "2026-12-15T22:25:00+00:00"
+    }
+   ],
+   "factcheck": null,
+   "score": 128,
+   "rank": 2,
+   "slug": "02"
+  },
+  {
+   "headline": "코스피, 장중 강보합 전환‥5,000선 회복",
+   "dek": "",
+   "key_points": [],
+   "body": [],
+   "tags": [],
+   "section": "kr",
+   "importance": 10,
+   "outlets": [
+    "MBC",
     "머니투데이",
-    "문화일보",
-    "비즈니스포스트",
-    "중앙일보",
+    "서울경제",
+    "연합뉴스",
+    "이데일리",
+    "이투데이",
+    "조선일보",
     "파이낸셜뉴스",
     "한국경제"
    ],
@@ -163,54 +165,180 @@
    "sources": [
     {
      "n": 1,
-     "outlet": "JTBC",
-     "title": "이 대통령 \"G20 다시 위대하게\"…트럼프 \"베리 나이스\"",
-     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBQOHRBU0huckNkaFRDXzF4bHQteGs0WHp0S0w5RUUxV3cyOFE1UHZoTlRaVnVTV3VoekFOelFHcnZoanQ0UXhpS2V4RHY1dzRmUlE?oc=5",
-     "published": "2026-12-15T10:40:58+00:00"
+     "outlet": "파이낸셜뉴스",
+     "title": "코스피, 반도체 반등에 5000선 회복…외국인 9일째 '팔자' [fn마감시황]",
+     "url": "https://www.fnnews.com/news/202612161614203528",
+     "published": "2026-12-16T07:25:35+00:00"
     },
     {
      "n": 2,
-     "outlet": "파이낸셜뉴스",
-     "title": "李 대통령 \"G20 다시 위대하게 만들 것\" [G20 정상회의]",
-     "url": "https://www.fnnews.com/news/202612151830135039",
-     "published": "2026-12-15T09:30:13+00:00"
+     "outlet": "서울경제",
+     "title": "코스피, 저가매수에 반등…장중 무너졌던 5000선 회복",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1tRHBuVjRPdjNYZVhEQlVGeExkZlB1TjRWYmhTd3lndlJPeGlHa0RWS0txRmtTTTg4TF83Q0N1OGE4bGpiWFNYdTNlSkl2Nng3YnpLTzJuOGl2ekQwNnFQMUsteUg?oc=5",
+     "published": "2026-12-16T07:01:04+00:00"
     },
     {
      "n": 3,
-     "outlet": "파이낸셜뉴스",
-     "title": "李대통령, 金여사와 트럼프 주최 만찬 참석…\"G20 다시 위대하게\"",
-     "url": "https://www.fnnews.com/news/202612151146196997",
-     "published": "2026-12-15T02:55:41+00:00"
+     "outlet": "머니투데이",
+     "title": "코스피, 저가매수에 5000선 지켰다…변동성 장세는 지속",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5XUlQwbS1WOExTRmZneXEyMjl3clI2OXh3VWxVWjhtNGlkWXJOa3NOMU9GSkVNNS1oZFVfeWlmMDI0ZW1RWVZVQ3BPTVA5X1g5QzhUSTk2RWVnU3NlYXBpV1pVazJIUm1x0gFuQVVfeXFMTnNtVkROckZxTEZibko2NDVSYS1NSXlWN0VfeWdIVFVGZDBBZHJLSDNhWDFwWGxiUkZVQzZYWnRfREpkRTZsWTNNaC05cXZ5VU5scXZZazFUMGxuczJnNFp0aW9jdDY0TVlDQUFqS2c?oc=5",
+     "published": "2026-12-16T06:53:24+00:00"
     },
     {
      "n": 4,
-     "outlet": "문화일보",
-     "title": "李대통령 “G20을 다시 위대하게”하자 트럼프의 반응이…MAGA 빗댄 발언에 “베리 나이스”",
-     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5HNHJPd0didFd2ZzFHSjlFdVRQakh4ZkRyQzZTcy1yN1lEQWdXNFFxaXJmWDdzMHdUWXA0QXJ0T1c1OXdNV0xMM3kxSHNSQ2tS?oc=5",
-     "published": "2026-12-15T02:29:52+00:00"
+     "outlet": "한국경제",
+     "title": "코스피, AI반도체 저가매수 유입에 5000선 회복 마감",
+     "url": "https://www.hankyung.com/article/2026121640796",
+     "published": "2026-12-16T06:38:39+00:00"
     },
     {
      "n": 5,
-     "outlet": "비즈니스포스트",
-     "title": "이재명 \"G20 다시 위대하게\", 트럼프 규제개혁 띄우며 경제협력 모색",
-     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1OVkgxTFc1MmQwSXpTSXliNzctUG5LcHVMaGxmdXBQNTJXVUdfdXhhYVAwNzZicE1qQnJ4V2JaTTEzOEZ4anl2VjZfNHV1ZHd3TVpSaW85S05CYjlVMVkzczBrbU1VTVJBQzd5VkdWSDdJelU?oc=5",
-     "published": "2026-12-15T01:23:20+00:00"
+     "outlet": "연합뉴스",
+     "title": "10년 국채선물 약세 전환…코스피 반등·5,000선 회복",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1xY0oxcHdFVkhhQ0RLUFZKNGV0Um5YT1B0a3NUaGlYeGpDZHFYeDhWMXlmd29YbTRuXzZEbjRuV3Nmd290aGdnTWpGaXJyLWRiNEhYY05Da01SaTA5RVNfNEMxR0JiSHJWaWRpOFhRT0E?oc=5",
+     "published": "2026-12-16T06:32:10+00:00"
     },
     {
      "n": 6,
-     "outlet": "한국경제",
-     "title": "\"G20 다시 위대하게\"…李 대통령 발언에 트럼프 화답",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5qOVZCbGU4bS1ZdGd4c2Jocy05ZnpkLWlkMElXd0tDSDRVR3VMenpRNXRhRFk2d00weEZqNmRpZnA3QW11dTBjV2k5cVJqcVdiZXZhNTNuNUJ1QQ?oc=5",
-     "published": "2026-12-14T21:25:06+00:00"
+     "outlet": "파이낸셜뉴스",
+     "title": "반도체주 반등에 코스피 5000선 탈환…1%대 상승 [fn오후시황]",
+     "url": "https://www.fnnews.com/news/202612161418409362",
+     "published": "2026-12-16T05:26:37+00:00"
     }
    ],
    "factcheck": null,
-   "score": 113,
+   "score": 128,
    "rank": 3,
    "slug": "03"
   },
   {
-   "headline": "자본시장대전환위, 재경부와 '주가 누르기' 방지 실효성 강화 논의",
+   "headline": "한은 총재 \"한은 지방 이전 시 대외신인도에 부정적\"",
+   "dek": "",
+   "key_points": [],
+   "body": [],
+   "tags": [],
+   "section": "money",
+   "importance": 8,
+   "outlets": [
+    "SBS",
+    "매일경제",
+    "연합뉴스",
+    "조선일보",
+    "중앙일보",
+    "한국경제"
+   ],
+   "official": false,
+   "draft": true,
+   "sources": [
+    {
+     "n": 1,
+     "outlet": "SBS",
+     "title": "한은 총재 \"한은 지방 이전 시 대외신인도에 부정적\"",
+     "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008896010",
+     "published": "2026-12-16T07:30:00+00:00"
+    },
+    {
+     "n": 2,
+     "outlet": "한국경제",
+     "title": "[속보] 신현송 \"한은, 행정기관 아냐…지방 이전시 대외신인도에 부정적\"",
+     "url": "https://www.hankyung.com/article/2026121641317",
+     "published": "2026-12-16T06:49:35+00:00"
+    },
+    {
+     "n": 3,
+     "outlet": "연합뉴스",
+     "title": "한은 총재, 지방 이전 움직임에 반발…\"대외신인도에 부정적\"(종합)",
+     "url": "https://www.yna.co.kr/view/AKR20261216138451002",
+     "published": "2026-12-16T06:48:48+00:00"
+    },
+    {
+     "n": 4,
+     "outlet": "연합뉴스",
+     "title": "한은 총재 \"한은 지방 이전 시 대외신인도에 부정적\"",
+     "url": "https://www.yna.co.kr/view/AKR20261216138400002",
+     "published": "2026-12-16T06:33:47+00:00"
+    },
+    {
+     "n": 5,
+     "outlet": "중앙일보",
+     "title": "[속보] 한은 총재 “한은 지방 이전 시 대외신인도에 부정적”",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBRQU4zeXNMbGdwbjVUdVNVSkZJU2JUQ1RCZWc0WnBWMFdHUE5zM1N5S1FOcUY2NU15TGlLeUVtb3RwVEFWN2t1eG11ZktGYlFkcy1UcTRn?oc=5",
+     "published": "2026-12-16T06:33:42+00:00"
+    },
+    {
+     "n": 6,
+     "outlet": "조선일보",
+     "title": "신현송 총재 “한은 지방 이전하면 대외 신인도에 부정적 영향”",
+     "url": "https://www.chosun.com/economy/economy_general/2026/12/16/GJSGMZDGMY2TSMBUGQZTENLFMQ/",
+     "published": "2026-12-16T06:32:25+00:00"
+    }
+   ],
+   "factcheck": null,
+   "score": 102,
+   "rank": 4,
+   "slug": "04"
+  },
+  {
+   "headline": "2040년 석탄발전 60기 폐지…최대 9기는 비상전원으로 남긴다",
+   "dek": "",
+   "key_points": [],
+   "body": [],
+   "tags": [],
+   "section": "ai",
+   "importance": 7,
+   "outlets": [
+    "뉴시스",
+    "연합뉴스",
+    "조선일보",
+    "파이낸셜뉴스",
+    "헤럴드경제"
+   ],
+   "official": false,
+   "draft": true,
+   "sources": [
+    {
+     "n": 1,
+     "outlet": "헤럴드경제",
+     "title": "2040년 탈석탄에도 석탄발전 최대9기 유지…안보 전원 차원",
+     "url": "https://biz.heraldcorp.com/article/10971396",
+     "published": "2026-12-16T14:08:37+00:00"
+    },
+    {
+     "n": 2,
+     "outlet": "파이낸셜뉴스",
+     "title": "2040년 석탄발전 60기 폐지…최대 9기는 비상전원으로 남긴다",
+     "url": "https://www.fnnews.com/news/202612161410310085",
+     "published": "2026-12-16T05:13:01+00:00"
+    },
+    {
+     "n": 3,
+     "outlet": "조선일보",
+     "title": "정부, 2040년 석탄발전 60기 전면 폐지…전력 수급·고용 대책은 미흡",
+     "url": "https://www.chosun.com/economy/economy_general/2026/12/16/MI4DINRZMYYDOODGMVRWMOJXGQ/",
+     "published": "2026-12-16T05:02:11+00:00"
+    },
+    {
+     "n": 4,
+     "outlet": "연합뉴스",
+     "title": "2040년 탈석탄에도 석탄발전 최대9기 남긴다…4∼6기는 LNG 전환",
+     "url": "https://www.yna.co.kr/view/AKR20261216095700530",
+     "published": "2026-12-16T05:00:01+00:00"
+    },
+    {
+     "n": 5,
+     "outlet": "뉴시스",
+     "title": "석탄발전 60기, 2040년까지 폐지…폐지지역엔 데이터센터·해상풍력 육성",
+     "url": "https://www.newsis.com/view/NISX20261216_0003911102",
+     "published": "2026-12-16T05:00:00+00:00"
+    }
+   ],
+   "factcheck": null,
+   "score": 89,
+   "rank": 5,
+   "slug": "05"
+  },
+  {
+   "headline": "코스피, 장초반 2%대 하락 4,800대로 밀려…코스닥 1%대↓",
    "dek": "",
    "key_points": [],
    "body": [],
@@ -218,67 +346,68 @@
    "section": "kr",
    "importance": 7,
    "outlets": [
-    "뉴시스",
-    "연합뉴스",
-    "이데일리",
-    "조선일보",
-    "파이낸셜뉴스"
+    "KBS",
+    "MBC",
+    "SBS",
+    "매일경제",
+    "연합뉴스"
    ],
    "official": false,
    "draft": true,
    "sources": [
     {
      "n": 1,
-     "outlet": "이데일리",
-     "title": "자본시장위, 재경부와 회동…'주가 누르기 방지' 실효성 논의",
-     "url": "http://www.edaily.co.kr/news/newspath.asp?newsid=04529686645678848",
-     "published": "2026-12-15T09:36:39+00:00"
+     "outlet": "SBS",
+     "title": "코스피 장초반 2%대 하락 4천800대로 밀려…코스닥 1%대↓",
+     "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008895084",
+     "published": "2026-12-16T00:34:00+00:00"
     },
     {
      "n": 2,
-     "outlet": "파이낸셜뉴스",
-     "title": "자본시장 대전환위, 2호 과제는 '주가 누르기' 방지…재경부와 제도 보완 논의",
-     "url": "https://www.fnnews.com/news/202612151451465836",
-     "published": "2026-12-15T05:57:55+00:00"
+     "outlet": "KBS",
+     "title": "코스피 장초반 2%대 하락…4,800선으로 밀려",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBmU0hITmZSVGlURWp1YThCODQ4TnlRTkRJSFJkOE1YUWJXY0lUTXBncWFVX1dPU2w0WjF0aG10YVp4NkNkWmRSdjhVdUQ5QzZ1ejFWT3htQl9CMlk?oc=5",
+     "published": "2026-12-16T00:21:00+00:00"
     },
     {
      "n": 3,
-     "outlet": "연합뉴스",
-     "title": "자본시장대전환위, 두 번째 과제는 '주가 누르기 방지'",
-     "url": "https://www.yna.co.kr/view/AKR20261215117400002",
-     "published": "2026-12-15T05:34:13+00:00"
+     "outlet": "매일경제",
+     "title": "코스피, 2%대 하락 출발해 4800대로 밀려…코스닥도 1%대 하락",
+     "url": "https://www.mk.co.kr/news/stock/12235304",
+     "published": "2026-12-16T00:18:36+00:00"
     },
     {
      "n": 4,
-     "outlet": "뉴시스",
-     "title": "자본시장대전환위, 재경부와 '주가 누르기' 방지 실효성 강화 논의",
-     "url": "https://www.newsis.com/view/NISX20261215_0003909699",
-     "published": "2026-12-15T05:16:13+00:00"
+     "outlet": "MBC",
+     "title": "코스피 장 초반 2%대 하락‥4,800대로 밀려",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9LeVUtQlZJWXJOOFg0dlR5WFJsdG5ra3YtTFZxenRHck9NYk0xTzAyVnBUUmxXODBsR3lKemJVVmNQcUd0cmRJU05GZ2J1dnNaSkg5cGtBTzZBbDNFeFFPb1QxcVRQM216MHdTSGFpb0dHT0J3cmfSAXZBVV95cUxOTmtTUGpxYXVMeVFVRUh1TWg2c3c4SGpvTjJ1bjBiZFBkTVBBbFFfVEZuRlRZUXlTckc0VDdUQjl3b2ZPSlRUVWpfNmV1bHVodVFNckN6dmwwS2lRTVE1V0huOUI1VXVKWFhuaUdEQjRJaXZ4alFB?oc=5",
+     "published": "2026-12-16T00:14:20+00:00"
     },
     {
      "n": 5,
-     "outlet": "조선일보",
-     "title": "자본시장대전환위, 재경부와 ‘주가 누르기 방지’ 실효성 확보 방안 논의",
-     "url": "https://www.chosun.com/economy/stock-finance/2026/12/15/MVQTAZLFGZSDIZJXGJTGENDGME/",
-     "published": "2026-12-15T05:10:49+00:00"
+     "outlet": "연합뉴스",
+     "title": "코스피, 장초반 2%대 하락 4,800대로 밀려…코스닥 1%대↓",
+     "url": "https://www.yna.co.kr/view/AKR20261216040700008",
+     "published": "2026-12-16T00:04:07+00:00"
     }
    ],
    "factcheck": null,
    "score": 89,
-   "rank": 4,
-   "slug": "04"
+   "rank": 6,
+   "slug": "06"
   },
   {
-   "headline": "내년 서울 단독주택 공시가 5.45% 오른다…성동구 9% 급등",
+   "headline": "신현송 총재, 한은 ‘세종 이전설’에 “심장을 몸에서 분리하는 것”",
    "dek": "",
    "key_points": [],
    "body": [],
    "tags": [],
-   "section": "kr",
-   "importance": 6,
+   "section": "money",
+   "importance": 7,
    "outlets": [
-    "뉴시스",
-    "매일경제",
+    "경향신문",
+    "서울신문",
+    "조선일보",
     "파이낸셜뉴스",
     "한겨레"
    ],
@@ -288,109 +417,60 @@
     {
      "n": 1,
      "outlet": "한겨레",
-     "title": "내년 서울 단독주택 공시가 5.45% 오른다…성동구 9% 급등",
-     "url": "https://www.hani.co.kr/arti/economy/property/1292061.html",
-     "published": "2026-12-15T14:34:55.853228+00:00"
+     "title": "신현송 총재, 한은 ‘세종 이전설’에 “심장을 몸에서 분리하는 것”",
+     "url": "https://www.hani.co.kr/arti/economy/economy_general/1292292.html",
+     "published": "2026-12-16T08:53:56.266751+00:00"
     },
     {
      "n": 2,
-     "outlet": "파이낸셜뉴스",
-     "title": "서울 표준주택 공시가 5.45% 올라…성동구 9.36%·용산구 8.79% 급등",
-     "url": "https://www.fnnews.com/news/202612152121552186",
-     "published": "2026-12-15T12:22:00+00:00"
+     "outlet": "경향신문",
+     "title": "신현송, “한은 지방 이전, 심장을 몸에서 분리하는 것”···공개적 반대 목소리",
+     "url": "https://www.khan.co.kr/article/202612161626011/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
+     "published": "2026-12-16T07:26:01+00:00"
     },
     {
      "n": 3,
      "outlet": "파이낸셜뉴스",
-     "title": "서울 표준주택 공시가 5.45% 올라…20억 넘는 단독 보유세 최대 47%↑",
-     "url": "https://www.fnnews.com/news/202612151843413999",
-     "published": "2026-12-15T09:43:45+00:00"
+     "title": "\"심장을 몸에서 떼어내는 충격\".. 신현송 총재, 한은 이전 공개 반대",
+     "url": "https://www.fnnews.com/news/202612161601189487",
+     "published": "2026-12-16T07:04:47+00:00"
     },
     {
      "n": 4,
-     "outlet": "매일경제",
-     "title": "서울 단독주택 공시가 5.4%↑ … 내년 보유세 최대 50% 뛴다",
-     "url": "https://www.mk.co.kr/news/economy/12234951",
-     "published": "2026-12-15T08:49:00+00:00"
+     "outlet": "서울신문",
+     "title": "신현송, 한은 지방이전설에 “심장을 몸에서 분리하는 것” 반대",
+     "url": "https://www.seoul.co.kr/news/newsView.php?id=20261216500225",
+     "published": "2026-12-16T06:57:20+00:00"
     },
     {
      "n": 5,
-     "outlet": "뉴시스",
-     "title": "내년 표준 단독주택 공시가격 2.83% 상승…서울 5.45%↑",
-     "url": "https://www.newsis.com/view/NISX20261215_0003909070",
-     "published": "2026-12-15T02:00:00+00:00"
-    }
-   ],
-   "factcheck": null,
-   "score": 76,
-   "rank": 5,
-   "slug": "05"
-  },
-  {
-   "headline": "AI칩 '1년 외상'…엔비디아, 아마존에 대금 지급 유예",
-   "dek": "",
-   "key_points": [],
-   "body": [],
-   "tags": [],
-   "section": "ai",
-   "importance": 6,
-   "outlets": [
-    "뉴시스",
-    "연합뉴스",
-    "조선일보",
-    "파이낸셜뉴스"
-   ],
-   "official": false,
-   "draft": true,
-   "sources": [
-    {
-     "n": 1,
      "outlet": "조선일보",
-     "title": "엔비디아, 아마존에 AI 칩 1년 외상 줬다",
-     "url": "https://www.chosun.com/economy/tech_it/2026/12/15/CUNFCVSSPZHSNFKL7O6KKEUADA/",
-     "published": "2026-12-15T08:17:58+00:00"
-    },
-    {
-     "n": 2,
-     "outlet": "파이낸셜뉴스",
-     "title": "엔비디아, 아마존에 AI 칩 대금 결제 최대 1년 유예",
-     "url": "https://www.fnnews.com/news/202612151630423910",
-     "published": "2026-12-15T08:07:37+00:00"
-    },
-    {
-     "n": 3,
-     "outlet": "연합뉴스",
-     "title": "\"엔비디아, 아마존·메타에 수백억달러 AI 칩 '외상 공급'\"",
-     "url": "https://www.yna.co.kr/view/AKR20261215158500009",
-     "published": "2026-12-15T07:46:07+00:00"
-    },
-    {
-     "n": 4,
-     "outlet": "뉴시스",
-     "title": "AI칩 '1년 외상'…엔비디아, 아마존에 대금 지급 유예",
-     "url": "https://www.newsis.com/view/NISX20261215_0003909741",
-     "published": "2026-12-15T07:20:16+00:00"
+     "title": "한은 세종 이전설에…신현송 총재 “경제 엄중한 상황, 타당치 않아”",
+     "url": "https://www.chosun.com/economy/economy_general/2026/12/16/BEPL6UV7IFHLTH27I6P45H4B24/",
+     "published": "2026-12-16T06:30:59+00:00"
     }
    ],
    "factcheck": null,
-   "score": 76,
-   "rank": 6,
-   "slug": "06"
+   "score": 87,
+   "rank": 7,
+   "slug": "07"
   },
   {
-   "headline": "Western leaders denounce Putin over Ukraine at Trump's G20",
+   "headline": "Trump says Putin wants to end Ukraine war and Zelensky doesn’t",
    "dek": "",
    "key_points": [],
    "body": [],
    "tags": [],
    "section": "people",
-   "importance": 4,
+   "importance": 5,
    "outlets": [
     "ABC News",
     "AP",
-    "CNN",
-    "NBC News",
-    "Reuters",
+    "BBC",
+    "CBS News",
+    "CNBC",
+    "New York Times",
+    "Politico",
     "The Hill",
     "Washington Post"
    ],
@@ -399,265 +479,62 @@
    "sources": [
     {
      "n": 1,
-     "outlet": "The Hill",
-     "title": "Watch live: Trump joins world leaders for signing ceremony amid G20 summit",
-     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPbnJFbVZLRG9YRzVzQ3BOTlc2WklUNG1PQXhrejNpNlVveUlpNVRkMjM1UEFFVF81Z0RtSUFpdFgweTlwOG5nQW0xN3R0MkhvVDd6dlVPN1JOSUw1b1VuUmZwUmU5RWE1WDBtcE8zLVd5ZXFFMng3bnE2T0ZVR3N4OUM0S2dlWUpxa0Z0Y2drX2hvQ2k0TEs3dFZwWkpvbjF6WmxPa2F4U2ZKOEZEemtnUFJOZ9IBuAFBVV95cUxQU3cxalRvNUV3VG1VUzNfRFZ4NnNkaHE3T3VlYkt5bW9zMGNtLV95OU9ZRmc0cHhTb1BZUXI3a0hDV3djeXlfMUpTSWRoTHBPNi01SmhleVc4OHk0ZjcteFBmdk84RXpBT2kxSmR6aHd5YXpMZ0tCdFpiUzBDSVg1elAyUXZpQ2hhVDRiRlpNTzNCcWFaT2xJQXFCSVRwdWQ4YzV0Q0hsR0dMU0cwaWlqYng4a19WWmJj?oc=5",
-     "published": "2026-12-15T13:23:00+00:00"
+     "outlet": "BBC",
+     "title": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5nTC1PU25yN0xMUXF3cHR5eUFfbEhxQ1lVdHo5REtZdkFqdTN6dkRQTkpNZEJUS1JuSHJOcmhMM3p3eDFvT09nUFpPNzV6aGZSWmJ6WEZDN3l3bTg?oc=5",
+     "published": "2026-12-16T05:53:15+00:00"
     },
     {
      "n": 2,
-     "outlet": "NBC News",
-     "title": "Trump chides world leaders at G20 dinner and 2 planes collide at JFK: Morning Rundown",
-     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNMzF3YkZITFVOc0ZScWRzODFLSThxdU5YVUo5cDVWNEpvWjZ3dWtrQjhGMmY3WTRQYVlBV0dfQkNSZHZpLWhQVERwdVJCWWFPNHNXT3BManVrem41dXYwazExWDdEOE4zclBGaEFpTWl3aEpOU1dIaTBlX3pFQ2R5bGQtcnFRWXFqYU9Qd0t6RDN0VFp5X0xIWXdWbjZ0d0pmaVRRVjdaR0toLTh3eWdRdU1YRm1Vand4Vmc?oc=5",
-     "published": "2026-12-15T12:12:24+00:00"
-    },
-    {
-     "n": 3,
-     "outlet": "AP",
-     "title": "G20 summit opens with leaders split on AI governance, trade and Ukraine",
-     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQUkV6QVI0N1hVaVhGeGE3dlFtTjF1TVZUZjNobDNSWGsxVm5DeUNyWC0wMGJhOXhHZ3ZzcFI0TEZYTXVFY0k1QmFrYUoxWTd0dFRiczM1ekVjQld4eUFfNUs3YTZZUE5Db0pFUmdQRzh2SHBmMjdHZ2Vaa3FrSEg1S2paZExkbnBoR3FOZnBfbm1nMGFGbFBBbFNrQjdFNkw0bUE?oc=5",
-     "published": "2026-12-15T07:59:00+00:00"
-    },
-    {
-     "n": 4,
-     "outlet": "Washington Post",
-     "title": "Disagreements on Ukraine on display as world leaders meet at Trump resort",
-     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOMEs2U19jQXlCQmc0RnEyNEE2MGxvaUpieHJkejFhS0VJbFpTbVZlV3J6WW0ySGNzVVhqRC03QTdpaTNETWdmWTE4MnY2elVubjlDT3RCcVJFN2dZUXBNbVRuRDdBMUtiRzZaU1VLanAxY1A2eFA1cW8tclhGaVlWdVBsSXFGNlF1a0ZwVUtrNWV5YXdEVjZTRG1UWGlQNGVqc3RpQkhFSVBQLWZk?oc=5",
-     "published": "2026-12-15T07:43:26+00:00"
-    },
-    {
-     "n": 5,
-     "outlet": "Reuters",
-     "title": "Western leaders denounce Putin over Ukraine at Trump's G20",
-     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNX2pLRHgxbTJoN2h4STdIMDJwWmdwcC1yXzN3OWU2cjliVzNXMG8tSWtsaEZSRU9aNDJDRzN4eUtFeDF2NW4zMlVWd05jWnRkREVtYlVxeG1pQnFXMUdsM1FTUXB3YVFBcFJwTHpjTUd6YjBMODJ5TEhmQXo0WnRzNUtCaTJMWGZuNkEwSU5wRDFabGh1M3FZQjhaT3RQUQ?oc=5",
-     "published": "2026-12-15T07:13:01+00:00"
-    },
-    {
-     "n": 6,
-     "outlet": "Washington Post",
-     "title": "Trump hosts world leaders for lavish G-20 dinner, snarling Florida traffic",
-     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPTEtoMWVRamJ3QUtPTXZ6UG1IbEtkOTRkS1owQU5qZUdqZzVFZ2dUamFvRzVzYnNtMEZLTGtoYVBNRVg1dDJpUHBQcF9vWlhIeGRYelI5a3N4amYwOUJWaVNVbEdiazhMUnZKTW5iODRDbjRhNHAwMTVEN0t2TE1EWkRMWFZPazJpNi1KMTJCbHN2RXNCZ0lqVFAzcXdFNk1MZUFOX0hpWXN6YkhXdDlBWA?oc=5",
-     "published": "2026-12-15T06:56:00+00:00"
-    }
-   ],
-   "factcheck": null,
-   "score": 65,
-   "rank": 7,
-   "slug": "07"
-  },
-  {
-   "headline": "Jensen Huang Won’t Attend Trump’s G20 Dinner",
-   "dek": "",
-   "key_points": [],
-   "body": [],
-   "tags": [],
-   "section": "people",
-   "importance": 4,
-   "outlets": [
-    "CNBC",
-    "Forbes",
-    "New York Times",
-    "Politico",
-    "Reuters",
-    "South China Morning Post",
-    "The Hill"
-   ],
-   "official": false,
-   "draft": true,
-   "sources": [
-    {
-     "n": 1,
-     "outlet": "New York Times",
-     "title": "Jensen Huang, Nvidia’s C.E.O., Wasn’t Among the Billionaires at the G20 Dinner Hosted by Trump",
-     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOLXpGV183dmNYZlVvUlhCREIyWW1TWHlhNENTY0VwYWdTS3RGTFlhRHJmYjJUVnhKcVVFQ01MSDVNdnpGVjFoRzMwRVB0Qlp6MjJnbG5qZ0txWGJkVlphbk1fcU1iaUh6YVlkbEU3SzZMQjVoU052VEV1X2JjaGxSSEl6TldTM2tDUDUxTWlqZ3BZZw?oc=5",
-     "published": "2026-12-15T11:00:29+00:00"
-    },
-    {
-     "n": 2,
-     "outlet": "Forbes",
-     "title": "Elon Musk, Sam Altman And Other Tech Billionaires Attend Trump’s G20 Dinner At Mar-a-Lago",
-     "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOekJGblEyYnNxME0wWDZlSlJEMjR4Ymx5dk1WZmNYcERRTWM1VTRsVEVnbFhZU2JmU0s1UndXbkVqRjVaUDdMRi1VT0FBNFZZNF9vaU9hWWM4UEJuT1prVDBLLWlrNzZpZWZyLW1DVi13SWVhcVI2dmEtWTRVZFRCeU0zNTdnUlA2TmxKU3VHamNwV0pZTXdvOHVJdXFPUEdnVnpCS3lyYzIydFFxV1Z2Ui1tdUcyRlc4UjhodU5WalRFSWhIZ0tnWVpEci1qenY3RGlUMHVuWEkyS1JXNWQ1azhB?oc=5",
-     "published": "2026-12-15T06:01:20+00:00"
-    },
-    {
-     "n": 3,
      "outlet": "CNBC",
-     "title": "Nvidia shares erase all gains since Jensen Huang returned as CEO",
-     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5RNnpEMmd5RHpzNTFsRDVoZHg4ZEJDRjJ0MWhNX0cxSlBUQkVJOEJnYUNHNVFLRDB2WU13NVQ2bXZ1MlJjaGZCREZsMWRlTDVKUmZvektXNkFySkhoYWNYYmpPOWNaWm9hRHZQN1Z0MFVnNGxvMlhyTtIBfkFVX3lxTE5jQ2hGa0tvdFU0ek9oa1RIWUdKQ2RSbEVwUy1UTFlLRVRHNVpjSmtQaXgtSWdTQm9HWndwc0d1VDlNWXpxTEF0X3c0cVVlS3pkX0dNc3NKUmgxNWRrX05qSVFqaWEtdGRWMTRaRTN6YjFzUmJ3TFZQU1g0R3Fqdw?oc=5",
-     "published": "2026-12-15T04:29:00+00:00"
+     "title": "‘Putin wants to make a deal,’ Trump says, but Zelenskyy likely does not",
+     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5GaTktVWZUVzFYdlpsWEdad01TWjFsOWxJdlJEcjV3YU1HZ201LTNTeU1OUVRqdTQzU2Ytd0ltZXRDYXJ1OVMtbll2dDFSa3ZCM3BIMWVjcVhsYzdsamNOakJ0QWc0NkRUUTRiOWlMWVZUMTZxdWthadIBfkFVX3lxTE1YZnplVkQ4T1Izb0xOajlFQmh6d2dUb1ViY3lTdjY2QlhMQUtUYTlrbjAxTi1NSlk0ZGNqbDVMcVFJUnd3TGVSVm9wMWJSeWJJbHNjZkdNQzRrdHQtSEktQ0FZLVdnNm9RU1RWQ0JEWFNPOV9hUzNQNllNZE9hUQ?oc=5",
+     "published": "2026-12-16T05:00:22+00:00"
+    },
+    {
+     "n": 3,
+     "outlet": "Washington Post",
+     "title": "Trump says Putin wants to end Ukraine war and Zelensky doesn’t",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOODVNWkRMeUsyQnk1cl8zYWc0TDBuRE5sTUhzX0ttcDVKOG5vaTVuaFg2VTdOMXR1U1hYS3lpc180Rk5xVG45UkZyVERlQVRiYjhWX1Z0RG11QnpxeTVtc05iSVhFeTBBN09uczBMeHZZTEFuY3daMEluS3ZVRElDMTdqLVQxb3d3UVdyNlRNRjRHYWdfVEZfM2NPMmNOeF9H?oc=5",
+     "published": "2026-12-16T04:19:00+00:00"
     },
     {
      "n": 4,
-     "outlet": "Reuters",
-     "title": "US tech CEOs attend Trump G20 dinner but Jensen Huang not attending",
-     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNT0phSVo1QjhfaS1qTWF6c1JyU3Rldzc2OVg5T0dmbTJfUXBpVmNDei1wRmlkbFBBYXdaQm1EYVhCMUd5bE1GVjJLOFotNkEtUjV0VXNJQlZkcTVOZUp5Z3kxdW1EOFpoX0NHRGF4djM4bGc5TVltcVRXdEt4SHhHQkZzYldVVlh0My12dXN6T3Y2U3NxZ05FeUZ2QWVlMEMwZ3BmYkJIN3MyUmF2UnVqOWdnQURkaVRvOFJLVUp5WQ?oc=5",
-     "published": "2026-12-15T03:30:45+00:00"
+     "outlet": "ABC News",
+     "title": "Trump claims Putin wants to end Ukraine war but Zelenskyy doesn't",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQY0JOa1N3OUcyOFFreDBhZ1ZSZGVLNEwxaXhZZWwtVmhLME1EZ0s1djlnNFc1b1QxR216dFR1V2RpdjRzSWl3Y2d0MG1tZTkxeXFTNmUtSmZxdjNrc3RnWnBPWkI2OVlOWktGN0hmOWJDNFBTNzRNYkdleGtFdU5jQklMQzQ5OGkxRlVHR1BpamJ1VDdiU2FJNdIBngFBVV95cUxPdjJoajBJVnNPZUR0TjZ5dTZKSFFtaGRVY0ZEVG12ZmpldXFOajNBNWRwbTFXWDhvejJfbXFnRnk4VU1xazVBRmVjdnBUZTdfd29ELXp3eHV0NG5xUkUza1hyOWFFakJqdXJvODBQb1F6b1lET3lpN3RyQWlpeWd2LUwyRjU1b2d3b25uT3pzM1FoUkJNSjFXZUNZd3RWQQ?oc=5",
+     "published": "2026-12-16T03:58:14+00:00"
     },
     {
      "n": 5,
-     "outlet": "South China Morning Post",
-     "title": "Jensen Huang skips Trump’s Mar-a-Lago G20 dinner amid China export scrutiny",
-     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOejJLell5b1AwajZuTzJPd3BMR2pac2VpdG5vUHNwSU0tV1htZ2c3ZHJmRkJfZWpoVFN5cUpQVVB3R1RaME1VQWVXLVc2YWp3dnREbzJWcWdkYjA4dWpFWndDSmtQS0JuMXlvSjdmN25JZmd2dnlRX1JLWXJEWk1YRUtsN3dja0h4dnh2Qlh0T3NVWS1jcTlNUmxIYmFLN0Jub2Vka2Qxc0VJcjQyZ1p5LU9BT1hISTdyQ3FYTzRYOXdldDVlcm5oRG5lMmVFUG_SAc8BQVVfeXFMT1p0eVhUcV8xN0JiMzBpZzJGVGhWYm9IS3Y2blRIbTZDTDBYY1JFVkR4V0JjS1Z6MDRiSm9kdVRvQ1FTSVM4XzhsbHdwZkJSaThWeXRXUHB2c2I4V2RNNlBheWF0U21LV1gxdUJKdzBLb1ppUWU3S0dBVHZFZHZ1ZVVLZE5qaUpIQW5JTGRKbFVtQUtBWERkTmNvNmtaUVk0Qkl6V2FwY1pfUF9TRi1meHRIRUowSTM2VUQ0WVVCV2lKa2RZQldKTGpsZ2xUVTRV?oc=5",
-     "published": "2026-12-15T02:39:52+00:00"
+     "outlet": "AP",
+     "title": "Trump says his ‘gut’ tells him Zelenskyy doesn’t want a deal to end the war but Putin does",
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOcTZGTXIwYmZDUTJJcjUzU3ZBMEttT2UtUVd3bGpBYlNVbVhkOXBHeGFnV1lncG9yZjZBbzR6LUcwVHRYMGZCMDR4Z292UG1Yd1BJNV9nT3RoRnkwdG9iX213Wm5GbF81YVhVMDZYbjU1X0pOQjZzU3lIYWNNRG5FSzlXYmZyU1F2VGlMRy1BY1lpTF9tLXFCTlJOQlc?oc=5",
+     "published": "2026-12-16T02:13:00+00:00"
     },
     {
      "n": 6,
-     "outlet": "The Hill",
-     "title": "Watch: Trump hosts G20 banquet dinner at Mar-a-Lago",
-     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNSVZxOUxhWjBBNjdhaXN6ZkhneTlYUWQ3TDNWTXVIeUlYSlFGdWtWQTN3dTkwcUhIUWFDcDNzRWNJNlZVSmtmQWkxZzVBWjhMaVp3dVBZaFJBUHR5T1NadnNyRml0eXZCWUNEVzV0eGdCTGc5NV9lZk16d2VBWjVCREludXAyd1Bqb1Jtd1pKNjRhODBiV1A5RWxIWW5DNU9TRi1meTdqcm5KRm410gGyAUFVX3lxTFBXeHNfenRiWWdiRlBsX2lQRmNXZWh0UUFwWjZ5cExxY2U1NEdvREt0MFVMbmY2QlRvTWRGRlRQWFdLMjg3aDVkZmhtdEM0RGNqaHBCa1lHczZ2WVhENlgwOVlkQWU2eGF3SnBpUUpvbFpKYS1mTEJDeHVzYkduTW9KT0ZIeFlERkVOZVR5NkMxdFYwdVQyalpPUFhBQnRPOGZFSkdiaGpZbTdaVjl3ZkQ4dXc?oc=5",
-     "published": "2026-12-15T01:06:00+00:00"
+     "outlet": "New York Times",
+     "title": "As G20 Summit Ends, Trump Blames Zelensky for Ukraine War",
+     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOVDJOa1dEZU5lSWxrOUQ2bGVWcGgteURtN2JJd1VIemZVVG9MYlZ0Q21mTW1Cd0hOTlhLME5ZZVFXek1SaUtLV0F1QU1vZEVxNk9wX053Y2luYU1QVXN4alFvQ3JBZjBQNXR1UTI1Q3JvRDUwZlI3aEU1SVUyMGkyVkxKcENNaE0?oc=5",
+     "published": "2026-12-16T02:12:45+00:00"
     }
    ],
    "factcheck": null,
-   "score": 65,
+   "score": 78,
    "rank": 8,
    "slug": "08"
   },
   {
-   "headline": "용량·가격 경쟁 넘는다…SK하이닉스, '통합 AI 메모리 플랫폼' 시대 연다",
+   "headline": "배경훈 부총리 \"모두의 AI에 피클 연동 검토\"",
    "dek": "",
    "key_points": [],
    "body": [],
    "tags": [],
    "section": "ai",
-   "importance": 5,
+   "importance": 6,
    "outlets": [
-    "연합뉴스",
-    "조선일보",
-    "파이낸셜뉴스"
-   ],
-   "official": false,
-   "draft": true,
-   "sources": [
-    {
-     "n": 1,
-     "outlet": "파이낸셜뉴스",
-     "title": "용량·가격 경쟁 넘는다…SK하이닉스, '통합 AI 메모리 플랫폼' 시대 연다",
-     "url": "https://www.fnnews.com/news/202612151838392732",
-     "published": "2026-12-15T09:52:28+00:00"
-    },
-    {
-     "n": 2,
-     "outlet": "연합뉴스",
-     "title": "SK하이닉스 \"AI시대 메모리 경쟁, 용량·가격서 고객맞춤으로\"",
-     "url": "https://www.yna.co.kr/view/AKR20261215171700003",
-     "published": "2026-12-15T08:40:13+00:00"
-    },
-    {
-     "n": 3,
-     "outlet": "조선일보",
-     "title": "SK하이닉스, IEDM서 ‘통합 AI 메모리 플랫폼’ 제시…“메모리 성능이 곧 AI 성능”",
-     "url": "https://www.chosun.com/economy/tech_it/2026/12/15/HA2WGYTEGQ3TOYRYGZQTKMDCME/",
-     "published": "2026-12-15T05:34:48+00:00"
-    }
-   ],
-   "factcheck": null,
-   "score": 63,
-   "rank": 9,
-   "slug": "09"
-  },
-  {
-   "headline": "호남권 반도체 국가산단 438만평 규모로 조성…예타 면제 추진",
-   "dek": "",
-   "key_points": [],
-   "body": [],
-   "tags": [],
-   "section": "ai",
-   "importance": 5,
-   "outlets": [
-    "연합뉴스",
-    "조선일보",
-    "파이낸셜뉴스"
-   ],
-   "official": false,
-   "draft": true,
-   "sources": [
-    {
-     "n": 1,
-     "outlet": "파이낸셜뉴스",
-     "title": "호남 반도체 국가산단 1447만㎡로 1.7배 확장… 예타 면제도 추진",
-     "url": "https://www.fnnews.com/news/202612151836519528",
-     "published": "2026-12-15T09:36:54+00:00"
-    },
-    {
-     "n": 2,
-     "outlet": "조선일보",
-     "title": "호남 반도체 국가산단 438만평으로 확대… 정부, 예타 면제 추진",
-     "url": "https://www.chosun.com/economy/economy_general/2026/12/15/MQ2WGNLDMY2DGZTDMVRTSYZTGY/",
-     "published": "2026-12-15T06:30:16+00:00"
-    },
-    {
-     "n": 3,
-     "outlet": "연합뉴스",
-     "title": "호남권 반도체 국가산단 438만평 규모로 조성…예타 면제 추진",
-     "url": "https://www.yna.co.kr/view/AKR20261215102800003",
-     "published": "2026-12-15T05:03:21+00:00"
-    },
-    {
-     "n": 4,
-     "outlet": "파이낸셜뉴스",
-     "title": "호남 반도체 국가산단 공공기관 예타 면제…438만평 조성 속도낸다",
-     "url": "https://www.fnnews.com/news/202612151335471040",
-     "published": "2026-12-15T04:59:20+00:00"
-    }
-   ],
-   "factcheck": null,
-   "score": 63,
-   "rank": 10,
-   "slug": "10"
-  },
-  {
-   "headline": "트럼프, G20 정상들 앞에서 “몇몇은 안 좋아해”…파격 발언",
-   "dek": "",
-   "key_points": [],
-   "body": [],
-   "tags": [],
-   "section": "people",
-   "importance": 5,
-   "outlets": [
-    "MBC",
-    "연합뉴스",
-    "헤럴드경제"
-   ],
-   "official": false,
-   "draft": true,
-   "sources": [
-    {
-     "n": 1,
-     "outlet": "헤럴드경제",
-     "title": "트럼프, G20 정상들 앞에서 “몇몇은 안 좋아해”…파격 발언",
-     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE90VG9lRHV5NjMySFRxS2hYRWdDRjM2RFQ1b3ZRejVsck00YmFleDMzTTNKd0VqNkEtM0c4Tm5zSnh4cU9KdmRiNTBjZC1lczBxalZ2VVFLTQ?oc=5",
-     "published": "2026-12-15T09:30:00+00:00"
-    },
-    {
-     "n": 2,
-     "outlet": "MBC",
-     "title": "트럼프, G20 정상들 앞에서 \"몇몇은 좋아하지 않아\" 파격 발언",
-     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9xUllnZHZVMkt4R1BFQnlvYlZiSEYtZWpfZGNTVnA2dnNfZFhMMmFWUkxjNEJTQU1aYmJCYTJ5dE9aU0dWUXpmVzJyQVJSanNhMWltdGpkS0tXU2hBQlZHaTQ0X3VDZGtiVHFJNkhqbUFpX3lGcmfSAXZBVV95cUxNMl9sS1ZqYjhCTGNOejE2MXNsbDJZOWdPWTF1azFsSlBrZXNBbDZfZ3lpZDJROWpVM05uaURiQ25xUWtPVzFtMnp0eUwtSE5LczBtZFctRW1sZE9lOW9aOHRQVzJpSl9FRy16c0JOaDNrbk93alhB?oc=5",
-     "published": "2026-12-15T05:12:00+00:00"
-    },
-    {
-     "n": 3,
-     "outlet": "연합뉴스",
-     "title": "트럼프, G20 참석 정상들에 \"솔직히 몇몇은 내가 안 좋아해\"",
-     "url": "https://www.yna.co.kr/view/AKR20261215100500071",
-     "published": "2026-12-15T04:32:03+00:00"
-    }
-   ],
-   "factcheck": null,
-   "score": 63,
-   "rank": 11,
-   "slug": "11"
-  },
-  {
-   "headline": "주담대 금리 또 오른다…11월 코픽스 2년 11개월 만에 최고",
-   "dek": "",
-   "key_points": [],
-   "body": [],
-   "tags": [],
-   "section": "money",
-   "importance": 5,
-   "outlets": [
+    "AI타임스",
     "연합뉴스",
     "조선일보",
     "한국경제"
@@ -667,24 +544,204 @@
    "sources": [
     {
      "n": 1,
-     "outlet": "한국경제",
-     "title": "코픽스 2년 11개월 만에 최고치",
-     "url": "https://www.hankyung.com/article/2026121519371",
-     "published": "2026-12-15T08:39:47+00:00"
+     "outlet": "AI타임스",
+     "title": "배경훈 부총리 \"모두의 AI, 피클과 연동 고민…미팅 요청 중\"",
+     "url": "https://www.aitimes.com/news/articleView.html?idxno=218527",
+     "published": "2026-12-16T17:06:40+00:00"
     },
     {
      "n": 2,
-     "outlet": "연합뉴스",
-     "title": "주담대 금리 또 오른다…11월 코픽스 2년 11개월 만에 최고",
-     "url": "https://www.yna.co.kr/view/AKR20261215144300002",
-     "published": "2026-12-15T07:02:17+00:00"
+     "outlet": "한국경제",
+     "title": "배경훈 부총리 \"모두의 AI에 피클 연동 검토\"",
+     "url": "https://www.hankyung.com/article/202612164144i",
+     "published": "2026-12-16T06:57:39+00:00"
     },
     {
      "n": 3,
      "outlet": "조선일보",
-     "title": "주담대 변동금리 또 오른다… 코픽스 2년 11개월 만에 최고",
-     "url": "https://www.chosun.com/economy/stock-finance/2026/12/15/GBSTCYJQG43GINBVG43TONLDMI/",
-     "published": "2026-12-15T06:30:53+00:00"
+     "title": "배경훈 부총리 “모두의 AI, 피클과 연동 검토”",
+     "url": "https://www.chosun.com/economy/tech_it/2026/12/16/HE2TANBZMM4WEZBQGA3TONBTMI/",
+     "published": "2026-12-16T06:29:01+00:00"
+    },
+    {
+     "n": 4,
+     "outlet": "연합뉴스",
+     "title": "배경훈 \"모두의 AI에 피클 연동 검토…양자내성암호 앞당길 것\"",
+     "url": "https://www.yna.co.kr/view/AKR20261216104300017",
+     "published": "2026-12-16T05:02:19+00:00"
+    }
+   ],
+   "factcheck": null,
+   "score": 76,
+   "rank": 9,
+   "slug": "09"
+  },
+  {
+   "headline": "코스피, 0.59% 오른 5,039.69에 마감…코스닥은 1%대 하락",
+   "dek": "",
+   "key_points": [],
+   "body": [],
+   "tags": [],
+   "section": "kr",
+   "importance": 6,
+   "outlets": [
+    "뉴스1",
+    "매일경제",
+    "서울경제",
+    "연합뉴스"
+   ],
+   "official": false,
+   "draft": true,
+   "sources": [
+    {
+     "n": 1,
+     "outlet": "연합뉴스",
+     "title": "코스피, 0.59% 오른 5,039…소폭 상승 마감",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5MZ3dtM2NUMGZYVWQ3RGNYNm5QMlRGQTdENURjT2xiMDJmcUl4enRJU1RuTU0ydGp1X0N1NEY4SHJYdW1QU3dMWnlVRjBETUhUMTFKR19JOHp0UnJVUlJjNzdLM0czemc?oc=5",
+     "published": "2026-12-16T07:56:00+00:00"
+    },
+    {
+     "n": 2,
+     "outlet": "서울경제",
+     "title": "코스피, 0.59% 오른 5030선 마감",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE4yNFY0WWtFZ3Z0VW8zdnY1Uy03NVdHYVBRWU1hZ3FNcjNRQXZpcXFza09sN3BkRkI5UDQ0NVNROFI3VHdJbWJ4YlN5QkQ3TUMxNnlyaHd2SWFuZk13dFdHUlhzQ3Q?oc=5",
+     "published": "2026-12-16T06:48:47+00:00"
+    },
+    {
+     "n": 3,
+     "outlet": "뉴스1",
+     "title": "코스피, 0.59% 상승한 5039.69 마감…코스닥 1.08%↓(2보)",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1YMFN0b2dESTZ0MWw3anFoeXVyNDFDSWhuMTQ3X0dFNmNsMmdUNTVGUjZxcWtMczNFcmItQi1feXVqSlRYRmtpV2dmdVlKY0M3cTVIeGQ3VVdhNEU?oc=5",
+     "published": "2026-12-16T06:36:17+00:00"
+    },
+    {
+     "n": 4,
+     "outlet": "연합뉴스",
+     "title": "코스피, 0.59% 오른 5,039.69에 마감…코스닥은 1%대 하락",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE0xcWNiSTNYa1NBRF90NWNjLUhUZ2NsZEVXWUFiTGpJckhua0Etc0dDZzBncGRJRU05NE1CUnlvNVVFb0dUeDRUZVgzUmZlS1ZpelNXRmpDMEIwRldPUnA1VVViMERMeVE?oc=5",
+     "published": "2026-12-16T06:36:00+00:00"
+    },
+    {
+     "n": 5,
+     "outlet": "연합뉴스",
+     "title": "코스피, 0.59% 상승한 5,039.69에 마감…삼전닉스 1%대 상승",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5wdHdpTDNTU25laEE4MExVdU1LVXRIMWNGMGtHLS11Ym9ackIxVXQ5c0FFSldYT2tUNktSZEZuMFBIMDBMRkxxYk1TOXhSNnNPUS1tQXlZemRQcW9UUTRhekVndmRpVjN6aTJNd0Z2bULSAXRBVV95cUxPMzllaTVtdTRpc1NJTDMyM2dtUVcxV3VMR0pZX0V0cmJNa0Q2WmdCSE05UnNUbTNobkQzRC1vWVpTaW1yWE84Z3ducHdHSUdEUG5pWEVwSGk3M1ZDZUwzMkZ0MG9lRFU5cHN3eGR6Nk5mdUdOSg?oc=5",
+     "published": "2026-12-16T06:34:48+00:00"
+    },
+    {
+     "n": 6,
+     "outlet": "연합뉴스",
+     "title": "[코스피] 29.65p(0.59%) 오른 5,039.69(장종료)",
+     "url": "https://www.yna.co.kr/view/AKR20261216137800008",
+     "published": "2026-12-16T06:31:03+00:00"
+    }
+   ],
+   "factcheck": null,
+   "score": 76,
+   "rank": 10,
+   "slug": "10"
+  },
+  {
+   "headline": "[속보] 이 대통령, 19일 마이애미서 트럼프와 한미 정상회담",
+   "dek": "",
+   "key_points": [],
+   "body": [],
+   "tags": [],
+   "section": "people",
+   "importance": 6,
+   "outlets": [
+    "KBS",
+    "연합뉴스",
+    "중앙일보",
+    "파이낸셜뉴스"
+   ],
+   "official": false,
+   "draft": true,
+   "sources": [
+    {
+     "n": 1,
+     "outlet": "파이낸셜뉴스",
+     "title": "李대통령 19일 한미 정상회담…트럼프 초청에 순방 연장",
+     "url": "https://www.fnnews.com/news/202612161501015350",
+     "published": "2026-12-16T07:09:02+00:00"
+    },
+    {
+     "n": 2,
+     "outlet": "연합뉴스",
+     "title": "[속보] 이 대통령, 19일 마이애미서 트럼프와 한미 정상회담",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1tX1Z0aUtLbzM3VS1SZTZZZmo3eTZHU2FaV0xia1FYTEhoOUpQeTJhX2sweXV3WUh3X2pfUmRtRG5NUHlVQ29fT0toOUNXSGdjNENRV1VpN2c1cVVyNXNMaFFWaVlzUUk?oc=5",
+     "published": "2026-12-16T00:52:00+00:00"
+    },
+    {
+     "n": 3,
+     "outlet": "중앙일보",
+     "title": "[속보] 李대통령, 19일 마이애미서 트럼프와 한미 정상회담",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB1VmhYRm4wemJRbTdRTk1MVUxRUWpzeV90eUc1U1c1czlQeGxUOHRkRjY5RnZOQkdNNkFUTHpub3g4R2d4V0h5NVRfLVFmUG9UUHd3QnVB?oc=5",
+     "published": "2026-12-16T00:44:11+00:00"
+    },
+    {
+     "n": 4,
+     "outlet": "KBS",
+     "title": "[속보] 이 대통령, 우리시간 19일 마이애미서 트럼프 대통령과 정상회담",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE50cFluWHE2QUxyUl9XVXlYLUI0cmFScVhFNVhLZnFfRXBJUlozS3FqaW5TdzlPU1hNS3ZQdnVUWEJQcHBGZ2ItcGFaR2NPdkZsMEtVMnlVU01GTzQ?oc=5",
+     "published": "2026-12-16T00:43:00+00:00"
+    },
+    {
+     "n": 5,
+     "outlet": "연합뉴스",
+     "title": "[속보] 李대통령, 19일 마이애미서 트럼프와 韓美정상회담",
+     "url": "https://www.yna.co.kr/view/AKR20261216022300001",
+     "published": "2026-12-16T00:42:49+00:00"
+    },
+    {
+     "n": 6,
+     "outlet": "파이낸셜뉴스",
+     "title": "[속보]李대통령, 19일 트럼프와 한미 정상회담…美마러라고 초청",
+     "url": "https://www.fnnews.com/news/202612160738356610",
+     "published": "2026-12-16T00:40:54+00:00"
+    }
+   ],
+   "factcheck": null,
+   "score": 76,
+   "rank": 11,
+   "slug": "11"
+  },
+  {
+   "headline": "원화 약세에 정부 공사 국제입찰 기준 상향... 88억→97억원",
+   "dek": "",
+   "key_points": [],
+   "body": [],
+   "tags": [],
+   "section": "money",
+   "importance": 5,
+   "outlets": [
+    "뉴시스",
+    "파이낸셜뉴스",
+    "헤럴드경제"
+   ],
+   "official": false,
+   "draft": true,
+   "sources": [
+    {
+     "n": 1,
+     "outlet": "헤럴드경제",
+     "title": "원화 약세에 공공조달 국제입찰 문턱 높아진다…정부 공사 88억→97억원",
+     "url": "https://biz.heraldcorp.com/article/10971048",
+     "published": "2026-12-16T10:53:17+00:00"
+    },
+    {
+     "n": 2,
+     "outlet": "파이낸셜뉴스",
+     "title": "원화 약세에 정부 공사 국제입찰 기준 상향... 88억→97억원",
+     "url": "https://www.fnnews.com/news/202612161141084983",
+     "published": "2026-12-16T02:44:49+00:00"
+    },
+    {
+     "n": 3,
+     "outlet": "뉴시스",
+     "title": "국제입찰 대상 공사 기준 88억→97억원 상향…내년부터 적용",
+     "url": "https://www.newsis.com/view/NISX20261216_0003910963",
+     "published": "2026-12-16T01:04:18+00:00"
     }
    ],
    "factcheck": null,
@@ -693,7 +750,7 @@
    "slug": "12"
   },
   {
-   "headline": "[속보] 한은 총재 \"소비자물가 상승률 2% 목표제 유지하기로\"",
+   "headline": "[외환] 원/달러 환율 5.6원 오른 1,350.0원(15:30 기준가)",
    "dek": "",
    "key_points": [],
    "body": [],
@@ -701,40 +758,40 @@
    "section": "money",
    "importance": 5,
    "outlets": [
-    "SBS",
     "연합뉴스",
-    "파이낸셜뉴스"
+    "조선일보",
+    "한겨레"
    ],
    "official": false,
    "draft": true,
    "sources": [
     {
      "n": 1,
-     "outlet": "SBS",
-     "title": "한은 총재 \"소비자물가 상승률 2% 목표제 유지하기로\"",
-     "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008893866",
-     "published": "2026-12-15T06:01:00+00:00"
+     "outlet": "한겨레",
+     "title": "원-달러 환율 1350원으로 ‘껑충’…코스피는 간신히 5천선",
+     "url": "https://www.hani.co.kr/arti/economy/finance/1292317.html",
+     "published": "2026-12-16T08:53:56.266651+00:00"
     },
     {
      "n": 2,
-     "outlet": "연합뉴스",
-     "title": "한은 총재 \"소비자물가 상승률 2% 목표 유지하기로\"",
-     "url": "https://www.yna.co.kr/view/AKR20261215118400002",
-     "published": "2026-12-15T05:21:45+00:00"
+     "outlet": "조선일보",
+     "title": "원·달러 환율, 5.6원 오른 1350원… 한 달 만에 최고",
+     "url": "https://www.chosun.com/economy/economy_general/2026/12/16/MZSTAMRYMU3TQZDCGUZGGNLBGE/",
+     "published": "2026-12-16T07:05:21+00:00"
     },
     {
      "n": 3,
-     "outlet": "파이낸셜뉴스",
-     "title": "[속보] 한은 총재 \"소비자물가 상승률 2% 목표제 유지\"",
-     "url": "https://www.fnnews.com/news/202612151408020495",
-     "published": "2026-12-15T05:10:37+00:00"
+     "outlet": "연합뉴스",
+     "title": "원/달러 환율 이틀새 30원 가까이 상승…1,350원선 올라",
+     "url": "https://www.yna.co.kr/view/AKR20261216140500002",
+     "published": "2026-12-16T06:44:09+00:00"
     },
     {
      "n": 4,
      "outlet": "연합뉴스",
-     "title": "[속보] 한은 총재 \"소비자물가 상승률 2% 목표제 유지하기로\"",
-     "url": "https://www.yna.co.kr/view/AKR20261215114600002",
-     "published": "2026-12-15T05:07:34+00:00"
+     "title": "[외환] 원/달러 환율 5.6원 오른 1,350.0원(15:30 기준가)",
+     "url": "https://www.yna.co.kr/view/AKR20261216137700002",
+     "published": "2026-12-16T06:31:28+00:00"
     }
    ],
    "factcheck": null,
@@ -743,7 +800,222 @@
    "slug": "13"
   },
   {
-   "headline": "G20 정상회의 공식세션 발언하는 트럼프 대통령",
+   "headline": "다비오, 코스닥 신규 상장…18일 거래 개시",
+   "dek": "",
+   "key_points": [],
+   "body": [],
+   "tags": [],
+   "section": "kr",
+   "importance": 5,
+   "outlets": [
+    "매일경제",
+    "연합뉴스",
+    "이데일리"
+   ],
+   "official": false,
+   "draft": true,
+   "sources": [
+    {
+     "n": 1,
+     "outlet": "이데일리",
+     "title": "다비오, 코스닥 신규 상장…18일부터 매매거래",
+     "url": "http://www.edaily.co.kr/news/newspath.asp?newsid=04470646645679176",
+     "published": "2026-12-16T08:41:15+00:00"
+    },
+    {
+     "n": 2,
+     "outlet": "연합뉴스",
+     "title": "다비오, 코스닥 신규 상장…18일 거래 개시",
+     "url": "https://www.yna.co.kr/view/AKR20261216163200008",
+     "published": "2026-12-16T08:25:44+00:00"
+    },
+    {
+     "n": 3,
+     "outlet": "매일경제",
+     "title": "다비오, 코스닥 신규 상장…18일 거래 개시",
+     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5XNHRZYlM2SUZRVGxtY29MZU5kZXRKbFBYa1VUeHJ1QmYzVDk1VHc5TFZtOFlsTnBzREtCc0lvN0lYalZDYVZ4ems5UVN0cVhpTHc?oc=5",
+     "published": "2026-12-16T08:25:44+00:00"
+    }
+   ],
+   "factcheck": null,
+   "score": 63,
+   "rank": 14,
+   "slug": "14"
+  },
+  {
+   "headline": "한국피아이엠, 주당 2.0주 무상증자 결정",
+   "dek": "",
+   "key_points": [],
+   "body": [],
+   "tags": [],
+   "section": "kr",
+   "importance": 5,
+   "outlets": [
+    "연합뉴스",
+    "이데일리",
+    "한국경제"
+   ],
+   "official": false,
+   "draft": true,
+   "sources": [
+    {
+     "n": 1,
+     "outlet": "한국경제",
+     "title": "한국피아이엠 \"주당 2주 무상증자…내년 1월29일 신주 상장\"",
+     "url": "https://www.hankyung.com/article/2026121642496",
+     "published": "2026-12-16T07:16:41+00:00"
+    },
+    {
+     "n": 2,
+     "outlet": "이데일리",
+     "title": "한국피아이엠, 주당 2주 무상증자…\"주주가치 제고\"",
+     "url": "http://www.edaily.co.kr/news/newspath.asp?newsid=03486646645679176",
+     "published": "2026-12-16T05:36:17+00:00"
+    },
+    {
+     "n": 3,
+     "outlet": "연합뉴스",
+     "title": "한국피아이엠, 주당 2.0주 무상증자 결정",
+     "url": "https://www.yna.co.kr/view/AKR20261216120100008",
+     "published": "2026-12-16T05:21:50+00:00"
+    }
+   ],
+   "factcheck": null,
+   "score": 63,
+   "rank": 15,
+   "slug": "15"
+  },
+  {
+   "headline": "하이퍼스케일부터 엣지까지… 한화 건설부문, 데이터센터 사업 확대",
+   "dek": "",
+   "key_points": [],
+   "body": [],
+   "tags": [],
+   "section": "ai",
+   "importance": 5,
+   "outlets": [
+    "뉴시스",
+    "서울신문",
+    "파이낸셜뉴스"
+   ],
+   "official": false,
+   "draft": true,
+   "sources": [
+    {
+     "n": 1,
+     "outlet": "서울신문",
+     "title": "하이퍼스케일부터 엣지까지… 한화 건설부문, 데이터센터 사업 확대",
+     "url": "https://www.seoul.co.kr/news/newsView.php?id=20261216500211",
+     "published": "2026-12-16T06:34:44+00:00"
+    },
+    {
+     "n": 2,
+     "outlet": "뉴시스",
+     "title": "하이퍼스케일부터 도심형까지…한화, 데이터센터 공략 강화",
+     "url": "https://www.newsis.com/view/NISX20261216_0003910836",
+     "published": "2026-12-16T00:36:14+00:00"
+    },
+    {
+     "n": 3,
+     "outlet": "파이낸셜뉴스",
+     "title": "한화 건설부문, 데이터센터 사업 확대...시공 역량 앞세워 시장 공략",
+     "url": "https://www.fnnews.com/news/202612160845314917",
+     "published": "2026-12-16T00:05:16+00:00"
+    }
+   ],
+   "factcheck": null,
+   "score": 63,
+   "rank": 16,
+   "slug": "16"
+  },
+  {
+   "headline": "경찰청 ‘AI 윤리준칙’ 제정…“AI는 보조 수단, 최종 판단은 사람이”",
+   "dek": "",
+   "key_points": [],
+   "body": [],
+   "tags": [],
+   "section": "ai",
+   "importance": 5,
+   "outlets": [
+    "연합뉴스",
+    "파이낸셜뉴스",
+    "한겨레"
+   ],
+   "official": false,
+   "draft": true,
+   "sources": [
+    {
+     "n": 1,
+     "outlet": "한겨레",
+     "title": "경찰청 ‘AI 윤리준칙’ 제정…“AI는 보조 수단, 최종 판단은 사람이”",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFA2X0dLbHdTRlVmTklqVTJzQUtqRmI2b2xwU2xKZTZydWx1dzE4YjgxS2dVUy1QTU5nUVotMzE2clZzWWd2dnUwdHVqTUdPTVlzRVJzel9QZUwtdHpVRTk2QmFKSUNFQzZvQnAtM3VGQ2J1UQ?oc=5",
+     "published": "2026-12-16T05:56:00+00:00"
+    },
+    {
+     "n": 2,
+     "outlet": "연합뉴스",
+     "title": "경찰청, ’인공지능 윤리준칙’ 제정…“최종 판단·책임은 사람이“",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1Yc0oxNEpVRTFBd0JCYWRnaXRQNjVidkhNYzBOdzlwX1RRSnhvTE5tZFRIby1kYl9XbDlTaHh1dUdhcHpraDB4eENMN2d4dERqRV9sb0doN3RuMnZtRVl2TEhkdU5yMDQ?oc=5",
+     "published": "2026-12-16T05:23:00+00:00"
+    },
+    {
+     "n": 3,
+     "outlet": "파이낸셜뉴스",
+     "title": "AI가 용의자 분석해도 최종 판단은 경찰관이…경찰, AI 윤리준칙 제정",
+     "url": "https://www.fnnews.com/news/202612152211261802",
+     "published": "2026-12-16T03:00:00+00:00"
+    }
+   ],
+   "factcheck": null,
+   "score": 63,
+   "rank": 17,
+   "slug": "17"
+  },
+  {
+   "headline": "[속보] \"미중, 반도체 분야 협력과 호혜·윈윈 실현에 동의\"",
+   "dek": "",
+   "key_points": [],
+   "body": [],
+   "tags": [],
+   "section": "ai",
+   "importance": 5,
+   "outlets": [
+    "SBS",
+    "연합뉴스",
+    "한국경제"
+   ],
+   "official": false,
+   "draft": true,
+   "sources": [
+    {
+     "n": 1,
+     "outlet": "한국경제",
+     "title": "[속보] \"미중, 반도체 분야 협력과 호혜·윈윈 실현 동의\"",
+     "url": "https://www.hankyung.com/article/2026121636207",
+     "published": "2026-12-16T04:36:09+00:00"
+    },
+    {
+     "n": 2,
+     "outlet": "SBS",
+     "title": "[속보] \"미중, 반도체 분야 협력과 호혜·윈윈 실현에 동의\"",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA5eWEyNVJXLXFkLTNxOGxFM2Z0T2tQcGlCSkUyU0Y2MlVSeVQ0c0YzRk9NUzFlWjVFaHlqNzJRV1pfXzYyeGtlamdUakNLUnpUUHBTTUVSdGJiWDBuYm0zM20xWTNndXcxeGc?oc=5",
+     "published": "2026-12-16T04:26:38+00:00"
+    },
+    {
+     "n": 3,
+     "outlet": "연합뉴스",
+     "title": "[속보] \"미중, 반도체 분야 협력과 호혜·윈윈 실현에 동의\"",
+     "url": "https://www.yna.co.kr/view/AKR20261216101900083",
+     "published": "2026-12-16T04:13:44+00:00"
+    }
+   ],
+   "factcheck": null,
+   "score": 63,
+   "rank": 18,
+   "slug": "18"
+  },
+  {
+   "headline": "트럼프 대통령 발언 듣는 이재명 대통령",
    "dek": "",
    "key_points": [],
    "body": [],
@@ -753,61 +1025,40 @@
    "outlets": [
     "뉴스1",
     "뉴시스",
-    "조선일보"
+    "연합뉴스"
    ],
    "official": false,
    "draft": true,
    "sources": [
     {
      "n": 1,
-     "outlet": "뉴시스",
-     "title": "G20 정상회의 만찬 기념 촬영 중 발언하는 트럼프",
-     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5wdWxDdUthTmpQSWpvMUhUT2lHZ3J2Nlk3RENTWEczTXFSUVNtWERCRTVIMzZVcFIteVJLaDlPdXJRX3FiMkNXS0RaZGE5NHNlQ2ZGRUVHOVZ0U1gxRG5RRnBqeDZJZw?oc=5",
-     "published": "2026-12-15T03:47:48+00:00"
+     "outlet": "연합뉴스",
+     "title": "트럼프 발언 듣는 이재명 대통령과 다카이치 일본 총리",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBxbFc5RHhxcktJbUVFWDhhUXJLU2g3OTdKRmFfV3hUTGloX2l1NHhTNWxOdE83RDE0d292XzYwOHVONnhyU0FuNVp1VUZuZUN3ZGNqbU5XNWRyNkXSAWBBVV95cUxOMmdMM3pBZnJrMHNjNGNoSk5qNDVzUnVsUzdTRzRvUUx6WS0wY3lTdEU5cjRZd1h2Z21LTG5taVhQSzB6VnlyMF9wTmJJekNZYi03ajBBQktiMnV0eDB2dk8?oc=5",
+     "published": "2026-12-15T23:59:08+00:00"
     },
     {
      "n": 2,
      "outlet": "뉴스1",
-     "title": "G20 정상회의 발언하는 시진핑 주석",
-     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9yLTVaaUJZM25XdjNfYXYzSTZGbktxSVZRSUREWVhiLVJ3U19wdHNEN0dEcms1RTJJN1R5QldncF9tdVlZVWNYQmg3MA?oc=5",
-     "published": "2026-12-14T16:44:28+00:00"
+     "title": "트럼프 대통령 발언 듣는 이재명 대통령",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9mOFZoOFFWM2VJMEU0elhGN2RYeUtGT0xkWlZ2aXpxYU9CTG1SSHJmamUtY2dmdXRxRVlodUF3V2Z0RVZDQUV4MHVaaw?oc=5",
+     "published": "2026-12-15T22:59:27+00:00"
     },
     {
      "n": 3,
-     "outlet": "뉴스1",
-     "title": "G20 정상회의 공식세션 발언하는 트럼프 대통령",
-     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1qR29tSkdFZEJpZXh3SUhxbTRGNzVZUVY0TEtQWFMzbnd3UFNmS3U0dVhJNlhZaDljRzByNURhUXJNSS1NZDJScTl4cw?oc=5",
-     "published": "2026-12-14T16:31:18+00:00"
-    },
-    {
-     "n": 4,
      "outlet": "뉴시스",
-     "title": "이 대통령, 美 마이애미서 G20 정상회의 공식 일정 돌입(종합)",
-     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9tV08zaEgxZHdCVklPakc3RGFRSWs4Sm9GYm5GQWlZZklaVkFGTFdTQks3U09FTzFNckdYY0p5eTVSNjZPWHp6ZV9OYUY1Qkg0d0l5bURkWVYzQzAxQ3plbdIBeEFVX3lxTFA0dm4xaEFEVG54X0FFQnBBUzhfOTlUMEptcDZzV29ZamVYTnk1RllSYVJTN19qRThTdmVsU0N3aW14TnBiX3VnUmREYVFlWDJzQXNOdGVCb3RjWG51ck03ZHFWdWR0MVNoTHliaE1Mak96eGJET1JqSA?oc=5",
-     "published": "2026-12-14T16:20:40+00:00"
-    },
-    {
-     "n": 5,
-     "outlet": "뉴시스",
-     "title": "이 대통령, G20 정상회의 공식일정 돌입…트럼프 도랄리조트 도착",
-     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1xQlhqemxDUjQtajRpUkI5OFpWNTR1N2FCZkVXMm0xMXdVVFNYLVY0M0FUZWFVeXFYXzZYTVlkT2pvT1JuRW1MMWNFYi1waVlHVkQxUzNRUjVIVDRiMVVUUNIBeEFVX3lxTFBCVlpjRVh4WVlJRUx5aFpzNUJoWk1pcmJTN3pUaEtOZGZ4eHlFMlFlb0ZnN0F2ZWNuNFp2NzNFemJ4MFBra1lOZnB2UmNKSVZqRnluWXFJYjQzZS0zRng5cVlMbjFUVzQyZDA2b0x4SWFaVjR1X1kwVw?oc=5",
-     "published": "2026-12-14T15:07:38+00:00"
-    },
-    {
-     "n": 6,
-     "outlet": "조선일보",
-     "title": "李대통령, G20 정상회의 공식 일정 시작… 성장·규제 완화 발언 예정",
-     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQejhtY0xmcWlncFpiTkhSQjVxUEwxR3RwcDkwb0lucEhQa0ZZOFY5cFNIXzJ2bUZKZlhoQzhlZFNSM0k1SVBNZXV1RFJHbkVSR3RKZE0xR0p5MHJ0UVpFeURIRlF1aW00UVBzdWs4S1Fna1RYRF8zel9kMjBEQ1M0emVrUdIBlwFBVV95cUxPcTFIczlGeFpNVTh0dHVFMWEtVWxabG9YVG5mdWtYVENqS1RjWVN5QmRaQXVFRXNPLVBsZ3NkaHlxVFdCeDhiakpRVFNZaVJLOXNZRlN1eFRMWVZyZmJoa2VBNk0yRlNDTFV2aFZhMmNmUzZSd2YyRDJ2ZTF5VDItb3hJTVF3ZzlHTVRHU0pUNEZNVXN4T040?oc=5",
-     "published": "2026-12-14T15:00:00+00:00"
+     "title": "트럼프 미 대통령 발언 듣는 이재명 대통령",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE12RDM1aEwwZUlNWEN4ZmlDWkhFbGpzb3ZzVkJNYzlVWnEyV1lrR245TTdXNnRpS2w0OTc0dXM1YlhCTDh2RlBCQkoybWdzTkhnZFRQWUxXVkRfLUpfdWxydQ?oc=5",
+     "published": "2026-12-15T22:32:11+00:00"
     }
    ],
    "factcheck": null,
    "score": 63,
-   "rank": 14,
-   "slug": "14"
+   "rank": 19,
+   "slug": "19"
   },
   {
-   "headline": "李대통령 \"모두의 AI 첫걸음…인공지능 강국 중요한 이정표\"",
+   "headline": "플랜티넷, 성착취·도박 사이트 AI 추적…9억 규모 정부 과제 참여",
    "dek": "",
    "key_points": [],
    "body": [],
@@ -815,375 +1066,200 @@
    "section": "ai",
    "importance": 5,
    "outlets": [
+    "AI타임스",
     "매일경제",
-    "서울신문",
-    "연합뉴스"
+    "이데일리"
    ],
    "official": false,
    "draft": true,
    "sources": [
     {
      "n": 1,
-     "outlet": "매일경제",
-     "title": "李대통령 “모두의 AI 오늘 첫걸음…인공지능 강국 대한민국 이정표 될 것”",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5FMlNhbzVHOWFnRGh4LUdMTXdxSGo2VnE0aWZrOWJXMzFlWFdnVU9oUW5lM2VFVmFjbTNZNUhGZHl3UUU0SG9pcHRwUl9WaHpsbVVDWjRn?oc=5",
-     "published": "2026-12-15T01:04:20+00:00"
+     "outlet": "AI타임스",
+     "title": "플랜티넷, 성착취·도박 불법사이트 추적 AI 개발 사업 참여",
+     "url": "https://www.aitimes.com/news/articleView.html?idxno=218522",
+     "published": "2026-12-16T16:26:23+00:00"
     },
     {
      "n": 2,
-     "outlet": "서울신문",
-     "title": "李대통령 “모두의 AI 첫걸음…인공지능 강국 향한 여정에 중요한 이정표”",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1zUXI5aW9hVnJrM2VBNTNSNVBydDNQSklDbUdzUndXa1RGenJBUW9LX2FVbDdRS3NMY1Q3dkJYSS12OXpnMlNuZmN6eWVtV2NoQXNpTmxyWjJWeXBsQ3JLNk42ZmtEaWdFQU1NVURrUzQ?oc=5",
-     "published": "2026-12-15T00:52:52+00:00"
+     "outlet": "매일경제",
+     "title": "플랜티넷, 성착취·도박 사이트 AI 추적…9억 규모 정부 과제 참여",
+     "url": "https://www.mk.co.kr/news/stock/12235349",
+     "published": "2026-12-16T01:07:12+00:00"
     },
     {
      "n": 3,
-     "outlet": "연합뉴스",
-     "title": "李대통령 \"모두의 AI 첫걸음…인공지능 강국 중요한 이정표\"",
-     "url": "https://www.yna.co.kr/view/AKR20261215052200001",
-     "published": "2026-12-15T00:45:18+00:00"
+     "outlet": "이데일리",
+     "title": "플랜티넷, 성착취·도박 사이트 AI로 시스템 추적한다",
+     "url": "http://www.edaily.co.kr/news/newspath.asp?newsid=02440326645679176",
+     "published": "2026-12-16T01:06:46+00:00"
     }
    ],
    "factcheck": null,
-   "score": 63,
-   "rank": 15,
-   "slug": "15"
-  },
-  {
-   "headline": "금통위원들 \"AI 불확실성·내수 고려해 추가 인상 속도 정해야\"",
-   "dek": "",
-   "key_points": [],
-   "body": [],
-   "tags": [],
-   "section": "ai",
-   "importance": 4,
-   "outlets": [
-    "연합뉴스",
-    "헤럴드경제"
-   ],
-   "official": false,
-   "draft": true,
-   "sources": [
-    {
-     "n": 1,
-     "outlet": "헤럴드경제",
-     "title": "금통위원들 “AI 투자·내수 변수”…추가 인상 속도 조절론",
-     "url": "https://biz.heraldcorp.com/article/10970388",
-     "published": "2026-12-15T17:20:55+00:00"
-    },
-    {
-     "n": 2,
-     "outlet": "연합뉴스",
-     "title": "금통위원들 \"AI 불확실성·내수 고려해 추가 인상 속도 정해야\"",
-     "url": "https://www.yna.co.kr/view/AKR20261215161400002",
-     "published": "2026-12-15T07:57:14+00:00"
-    }
-   ],
-   "factcheck": null,
-   "score": 50,
-   "rank": 16,
-   "slug": "16"
-  },
-  {
-   "headline": "\"SK하이닉스, 日미야기현에 반도체 후공정 공장 신설계획\" (종합)",
-   "dek": "",
-   "key_points": [],
-   "body": [],
-   "tags": [],
-   "section": "ai",
-   "importance": 4,
-   "outlets": [
-    "연합뉴스",
-    "한겨레"
-   ],
-   "official": false,
-   "draft": true,
-   "sources": [
-    {
-     "n": 1,
-     "outlet": "한겨레",
-     "title": "하이닉스, 일본에 반도체 후공정 공장 추진…정부 승인이 관건",
-     "url": "https://www.hani.co.kr/arti/economy/marketing/1292123.html",
-     "published": "2026-12-15T14:34:55.852956+00:00"
-    },
-    {
-     "n": 2,
-     "outlet": "연합뉴스",
-     "title": "\"SK하이닉스, 日미야기현에 반도체 후공정 공장 신설계획\" (종합)",
-     "url": "https://www.yna.co.kr/view/AKR20261215014951073",
-     "published": "2026-12-14T23:54:46+00:00"
-    }
-   ],
-   "factcheck": null,
-   "score": 50,
-   "rank": 17,
-   "slug": "17"
-  },
-  {
-   "headline": "교황, AI 군사적 활용 경고…\"핵무기와 통합시 예측불허 결과\"",
-   "dek": "",
-   "key_points": [],
-   "body": [],
-   "tags": [],
-   "section": "ai",
-   "importance": 4,
-   "outlets": [
-    "뉴시스",
-    "파이낸셜뉴스"
-   ],
-   "official": false,
-   "draft": true,
-   "sources": [
-    {
-     "n": 1,
-     "outlet": "파이낸셜뉴스",
-     "title": "레오 14세 교황, AI 군사적 활용 경고…\"핵무기 통합 시 예측 불가 연쇄반응\"",
-     "url": "https://www.fnnews.com/news/202612152316440398",
-     "published": "2026-12-15T14:20:08+00:00"
-    },
-    {
-     "n": 2,
-     "outlet": "뉴시스",
-     "title": "교황, AI 군사적 활용 경고…\"핵무기와 통합시 예측불허 결과\"",
-     "url": "https://www.newsis.com/view/NISX20261215_0003910436",
-     "published": "2026-12-15T14:03:23+00:00"
-    }
-   ],
-   "factcheck": null,
-   "score": 50,
-   "rank": 18,
-   "slug": "18"
-  },
-  {
-   "headline": "국힘 \"모두의 AI, 李 관련 질문 답변 거부…정치적 중립성 재검증해야\"",
-   "dek": "",
-   "key_points": [],
-   "body": [],
-   "tags": [],
-   "section": "ai",
-   "importance": 4,
-   "outlets": [
-    "뉴시스",
-    "연합뉴스"
-   ],
-   "official": false,
-   "draft": true,
-   "sources": [
-    {
-     "n": 1,
-     "outlet": "뉴시스",
-     "title": "국힘 \"모두의 AI, 李 관련 질문 답변 거부…정치적 중립성 재검증해야\"",
-     "url": "https://www.newsis.com/view/NISX20261215_0003910389",
-     "published": "2026-12-15T11:14:45+00:00"
-    },
-    {
-     "n": 2,
-     "outlet": "연합뉴스",
-     "title": "국힘 \"모두의AI, 李대통령 관련질문 답변 거부…온라인 입틀막\"",
-     "url": "https://www.yna.co.kr/view/AKR20261215159900001",
-     "published": "2026-12-15T07:56:42+00:00"
-    }
-   ],
-   "factcheck": null,
-   "score": 50,
-   "rank": 19,
-   "slug": "19"
-  },
-  {
-   "headline": "트럼프, 다카이치에 마이애미 집무실 깜짝 소개",
-   "dek": "",
-   "key_points": [],
-   "body": [],
-   "tags": [],
-   "section": "people",
-   "importance": 4,
-   "outlets": [
-    "뉴시스",
-    "연합뉴스"
-   ],
-   "official": false,
-   "draft": true,
-   "sources": [
-    {
-     "n": 1,
-     "outlet": "뉴시스",
-     "title": "[마이애미 G20] 트럼프, 다카이치 총리에 직접 집무실 소개…\"특별대우\"",
-     "url": "https://www.newsis.com/view/NISX20261215_0003910345",
-     "published": "2026-12-15T09:52:05+00:00"
-    },
-    {
-     "n": 2,
-     "outlet": "연합뉴스",
-     "title": "트럼프, 다카이치에 마이애미 집무실 깜짝 소개",
-     "url": "https://www.yna.co.kr/view/AKR20261215152000073",
-     "published": "2026-12-15T07:38:57+00:00"
-    }
-   ],
-   "factcheck": null,
-   "score": 50,
+   "score": 61,
    "rank": 20,
    "slug": "20"
   }
  ],
  "market": {
-  "fetched_at": "2026-12-15T23:35:06.361858+09:00",
+  "fetched_at": "2026-12-16T17:54:05.298434+09:00",
   "groups": {
    "지수": [
     {
      "ticker": "^KS11",
      "name": "코스피",
-     "value": 5010.0400390625,
-     "change": -121.2001953125,
-     "pct": -2.3620058655714593,
-     "date": "2026-12-15"
+     "value": 5039.68994140625,
+     "change": -91.55029296875,
+     "pct": -1.7841747567272304,
+     "date": "2026-12-16"
     },
     {
      "ticker": "^KQ11",
      "name": "코스닥",
-     "value": 740.52001953125,
-     "change": 6.35003662109375,
-     "pct": 0.8649273014299741,
-     "date": "2026-12-15"
+     "value": 732.52001953125,
+     "change": -1.64996337890625,
+     "pct": -0.2247386051342004,
+     "date": "2026-12-16"
     },
     {
      "ticker": "^GSPC",
      "name": "S&P 500",
-     "value": 7016.91015625,
-     "change": 32.330078125,
-     "pct": 0.46287790766770254,
-     "date": "2026-12-15"
+     "value": 6984.580078125,
+     "change": -81.58984375,
+     "pct": -1.1546544259772085,
+     "date": "2026-12-14"
     },
     {
      "ticker": "^IXIC",
      "name": "나스닥",
-     "value": 23485.86328125,
-     "change": 177.11328125,
-     "pct": 0.7598574837775596,
-     "date": "2026-12-15"
+     "value": 23308.75,
+     "change": -279.2109375,
+     "pct": -1.1837010339291854,
+     "date": "2026-12-14"
     },
     {
      "ticker": "^DJI",
      "name": "다우",
-     "value": 48566.75,
-     "change": 67.19921875,
-     "pct": 0.1385563735488926,
-     "date": "2026-12-15"
+     "value": 48499.55078125,
+     "change": -494.328125,
+     "pct": -1.0089589475981264,
+     "date": "2026-12-14"
     },
     {
      "ticker": "^SOX",
      "name": "필라델피아 반도체",
-     "value": 9094.0419921875,
-     "change": 207.9619140625,
-     "pct": 2.3403110509260694,
-     "date": "2026-12-15"
+     "value": 8886.080078125,
+     "change": -281.759765625,
+     "pct": -3.0733495613700534,
+     "date": "2026-12-14"
     },
     {
      "ticker": "^N225",
      "name": "닛케이 225",
-     "value": 58198.2109375,
-     "change": -485.34765625,
-     "pct": -0.8270590057599003,
-     "date": "2026-12-15"
+     "value": 58033.109375,
+     "change": -650.44921875,
+     "pct": -1.1084011166617835,
+     "date": "2026-12-16"
     },
     {
      "ticker": "000001.SS",
      "name": "상하이종합",
-     "value": 3627.564208984375,
-     "change": -5.020751953125,
-     "pct": -0.13821430213236674,
-     "date": "2026-12-15"
+     "value": 3622.138916015625,
+     "change": -10.446044921875,
+     "pct": -0.2875650544778785,
+     "date": "2026-12-16"
     }
    ],
    "환율·금리": [
     {
      "ticker": "KRW=X",
      "name": "원/달러",
-     "value": 1339.3800048828125,
-     "change": 16.06005859375,
-     "pct": 1.2136187200069593,
-     "date": "2026-12-15"
+     "value": 1353.9300537109375,
+     "change": 30.6900634765625,
+     "pct": 2.319311969337212,
+     "date": "2026-12-16"
     },
     {
      "ticker": "JPYKRW=X",
      "name": "원/100엔",
-     "value": 825.3000259399414,
-     "change": 5.472850799560547,
-     "pct": 0.6675615258329826,
-     "date": "2026-12-15"
+     "value": 832.4999809265137,
+     "change": 14.563465118408203,
+     "pct": 1.7805128927420144,
+     "date": "2026-12-16"
     },
     {
      "ticker": "EURKRW=X",
      "name": "원/유로",
-     "value": 1440.5,
-     "change": 58.2099609375,
-     "pct": 4.211124966000579,
-     "date": "2026-12-15"
+     "value": 1450.300048828125,
+     "change": 28.340087890625,
+     "pct": 1.9930299494467008,
+     "date": "2026-12-16"
     },
     {
      "ticker": "DX-Y.NYB",
      "name": "달러인덱스",
-     "value": 105.97599792480469,
-     "change": 0.055999755859375,
-     "pct": 0.052869861053106426,
-     "date": "2026-12-15"
+     "value": 106.23400115966797,
+     "change": 0.31400299072265625,
+     "pct": 0.2964529797496951,
+     "date": "2026-12-16"
     },
     {
      "ticker": "^TNX",
      "name": "미 국채 10년(%)",
-     "value": 4.870999813079834,
-     "change": 0.01199960708618164,
-     "pct": 0.24695629918640716,
-     "date": "2026-12-15"
+     "value": 4.859000205993652,
+     "change": -0.023999691009521484,
+     "pct": -0.4914948088418081,
+     "date": "2026-12-14"
     },
     {
      "ticker": "^VIX",
      "name": "VIX 변동성",
-     "value": 23.40999984741211,
-     "change": -1.2000007629394531,
-     "pct": -4.876069618765888,
-     "date": "2026-12-15"
+     "value": 24.40999984741211,
+     "change": -0.20000076293945312,
+     "pct": -0.8126808532273211,
+     "date": "2026-12-16"
     }
    ],
    "원자재": [
     {
      "ticker": "CL=F",
      "name": "WTI 원유",
-     "value": 76.58000183105469,
-     "change": -0.9399948120117188,
-     "pct": -1.2125836593361083,
-     "date": "2026-12-15"
+     "value": 76.54000091552734,
+     "change": 0.45999908447265625,
+     "pct": 0.6046254908013138,
+     "date": "2026-12-16"
     },
     {
      "ticker": "BZ=F",
      "name": "브렌트유",
-     "value": 82.36000061035156,
-     "change": -2.4199981689453125,
-     "pct": -2.8544446848190685,
-     "date": "2026-12-15"
+     "value": 82.43000030517578,
+     "change": -0.7399978637695312,
+     "pct": -0.8897413491176898,
+     "date": "2026-12-16"
     },
     {
      "ticker": "GC=F",
      "name": "금",
-     "value": 3703.60009765625,
-     "change": 14.0,
-     "pct": 0.37944491623613796,
-     "date": "2026-12-15"
+     "value": 3685.199951171875,
+     "change": -52.900146484375,
+     "pct": -1.4151613146352826,
+     "date": "2026-12-16"
     },
     {
      "ticker": "SI=F",
      "name": "은",
-     "value": 42.685001373291016,
-     "change": 0.9550018310546875,
-     "pct": 2.2885258603659864,
-     "date": "2026-12-15"
+     "value": 42.23500061035156,
+     "change": -0.7029991149902344,
+     "pct": -1.6372423482394538,
+     "date": "2026-12-16"
     },
     {
      "ticker": "HG=F",
      "name": "구리",
-     "value": 5.272500038146973,
-     "change": 0.03749990463256836,
-     "pct": 0.7163305382266172,
-     "date": "2026-12-15"
+     "value": 5.320499897003174,
+     "change": 0.07699966430664062,
+     "pct": 1.4684783234393484,
+     "date": "2026-12-16"
     }
    ]
   },
@@ -1191,40 +1267,40 @@
    {
     "name": "비트코인",
     "id": "bitcoin",
-    "usd": 45014,
-    "krw": 60385368,
-    "pct": -3.8401356469441774
+    "usd": 44373,
+    "krw": 60080220,
+    "pct": -0.4812164856492285
    },
    {
     "name": "이더리움",
     "id": "ethereum",
-    "usd": 1385.44,
-    "krw": 1858543,
-    "pct": -4.900939678239674
+    "usd": 1383.82,
+    "krw": 1873651,
+    "pct": 0.9221224578879892
    },
    {
     "name": "솔라나",
     "id": "solana",
-    "usd": 55.79,
-    "krw": 74836,
-    "pct": -3.014541646080107
+    "usd": 55.57,
+    "krw": 75238,
+    "pct": 0.17993272660316814
    },
    {
     "name": "리플",
     "id": "ripple",
-    "usd": 0.74933,
-    "krw": 1005.21,
-    "pct": -3.2053213008345223
+    "usd": 0.741449,
+    "krw": 1003.9,
+    "pct": 0.4586312411838785
    }
   ],
-  "kimchi_premium": 1.4034442018895366,
+  "kimchi_premium": 0.908922214008645,
   "flows": null
  },
  "stats": {
-  "collected": 2278,
-  "outlets": 66,
-  "verified_stories": 82,
+  "collected": 2472,
+  "outlets": 64,
+  "verified_stories": 96,
   "dropped_by_factcheck": 0,
-  "seconds": 12
+  "seconds": 11
  }
 }
