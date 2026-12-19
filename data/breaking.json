@@ -1,5 +1,469 @@
 [
  {
+  "id": "097409293f",
+  "time": "2026-12-19T07:28:44+00:00",
+  "title": "한은 노조, 정부·여당에 \"지방 이전 공개 토론 촉구\"",
+  "ko": "한은 노조, 정부·여당에 \"지방 이전 공개 토론 촉구\"",
+  "lang": "ko",
+  "outlet": "연합뉴스",
+  "url": "https://www.yna.co.kr/view/AKR20261219050600002",
+  "section": "money",
+  "people": [],
+  "flash": false,
+  "official": false,
+  "also": []
+ },
+ {
+  "id": "13fedc970a",
+  "time": "2026-12-19T07:27:21+00:00",
+  "title": "李 대통령 \"핵잠 협력·북미대화 역할 당부\"…트럼프, 무역적자·주한미군 비용 거론(종합)",
+  "ko": "李 대통령 \"핵잠 협력·북미대화 역할 당부\"…트럼프, 무역적자·주한미군 비용 거론(종합)",
+  "lang": "ko",
+  "outlet": "뉴시스",
+  "url": "https://www.newsis.com/view/NISX20261219_0003916012",
+  "section": "people",
+  "people": [
+   "트럼프"
+  ],
+  "flash": false,
+  "official": false,
+  "also": []
+ },
+ {
+  "id": "7e0931c65b",
+  "time": "2026-12-19T07:02:54+00:00",
+  "title": "李·트럼프, '라이브러리 바'에서 소통…트럼프, 골프 스윙 모션 뒤 \"비즈니스 얘기\"[한미 정상회담]",
+  "ko": "李·트럼프, '라이브러리 바'에서 소통…트럼프, 골프 스윙 모션 뒤 \"비즈니스 얘기\"[한미 정상회담]",
+  "lang": "ko",
+  "outlet": "뉴시스",
+  "url": "https://www.newsis.com/view/NISX20261219_0003916007",
+  "section": "people",
+  "people": [
+   "트럼프"
+  ],
+  "flash": false,
+  "official": false,
+  "also": []
+ },
+ {
+  "id": "3a09fffaab",
+  "time": "2026-12-19T06:58:12+00:00",
+  "title": "[한미정상회담] \"편안한 곳으로\"…'라이브러리 바'로 李대통령 안내한 트럼프",
+  "ko": "[한미정상회담] \"편안한 곳으로\"…'라이브러리 바'로 李대통령 안내한 트럼프",
+  "lang": "ko",
+  "outlet": "연합뉴스",
+  "url": "https://www.yna.co.kr/view/AKR20261219048300001",
+  "section": "people",
+  "people": [
+   "트럼프"
+  ],
+  "flash": false,
+  "official": false,
+  "also": []
+ },
+ {
+  "id": "d9a592e305",
+  "time": "2026-12-19T06:56:14+00:00",
+  "title": "Trump says he will meet with North Korean leader Kim Jong Un in 2027",
+  "ko": "Trump says he will meet with North Korean leader Kim Jong Un in 2027",
+  "lang": "en",
+  "outlet": "Washington Post",
+  "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQY2x1QWs2Mm12c2tya2ZqcVZmX3VBMzZxWGxBMjlqSnJZT0dWWllyMkZDT1FmcXBMQVFmaW5IVXotdUhXQm1xT1NOenNGSzMzLWN3Q1N5SU10dzFiaUd1QmxuZmxlMUs4bV9vUnJTM3RoSHA0QzVkbk5GS2JOLVRBYzJuT0pDX05HQnJvR2Y2T3JqX3dLN2lhX3AteUdmS0FpaEZaYmdpeXV4dzk2TEE?oc=5",
+  "section": "people",
+  "people": [
+   "트럼프"
+  ],
+  "flash": false,
+  "official": false,
+  "also": []
+ },
+ {
+  "id": "02e05d8685",
+  "time": "2026-12-19T06:51:35+00:00",
+  "title": "트럼프, 전작권 질문에 주한미군 철수 거론…환수 목표연도 도출 부담(종합)[한미 정상회담]",
+  "ko": "트럼프, 전작권 질문에 주한미군 철수 거론…환수 목표연도 도출 부담(종합)[한미 정상회담]",
+  "lang": "ko",
+  "outlet": "뉴시스",
+  "url": "https://www.newsis.com/view/NISX20261219_0003916001",
+  "section": "people",
+  "people": [
+   "트럼프"
+  ],
+  "flash": false,
+  "official": false,
+  "also": []
+ },
+ {
+  "id": "f32777101b",
+  "time": "2026-12-19T06:45:10+00:00",
+  "title": "Pentagon task force called for war colleges to study Trump’s political foes",
+  "ko": "Pentagon task force called for war colleges to study Trump’s political foes",
+  "lang": "en",
+  "outlet": "Washington Post",
+  "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPRmY3T21PRTBQd3hzTUo3SHVRWGE2bEdHcHRYLTBEc1h4eFUwZDFTTlNZNktRQ203VjJTallmRjNORUZkZEVZZTh5OUYwZzRGSmNZcThnWThGUHJOWHBnbEg1U2hkcmxNclg5dXlHN0RyYm1wMTN6Q1EyTG9PS195WllBTEg0cnV0WEhrZ1E0NUItaXF1V0xGc0NXTlZQUVhFYlJiUzlaQ2syd0d2VjdJQVBIdFNJSEoxSkdPN2ZMTEEyOFBVdkQw?oc=5",
+  "section": "people",
+  "people": [
+   "트럼프"
+  ],
+  "flash": false,
+  "official": false,
+  "also": []
+ },
+ {
+  "id": "b5686d4631",
+  "time": "2026-12-19T06:27:36+00:00",
+  "title": "[속보] 靑 “트럼프 주한미군 철수 갑자기 나온 말…과도한 해석 삼가해야”",
+  "ko": "[속보] 靑 “트럼프 주한미군 철수 갑자기 나온 말…과도한 해석 삼가해야”",
+  "lang": "ko",
+  "outlet": "헤럴드경제",
+  "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE52VUJDZDBtV29PY0VfdVEtaXpYSjBsX1hZb3hSdFRuWkg4aUJZdUlBT2hDamNvY2l1RmJBSHRtT3RMVUtsR1U1TExRX241SnBPbjI3amxn?oc=5",
+  "section": "people",
+  "people": [
+   "트럼프"
+  ],
+  "flash": true,
+  "official": false,
+  "also": []
+ },
+ {
+  "id": "81c0aefe41",
+  "time": "2026-12-19T06:25:55+00:00",
+  "title": "민주노총 총파업 30주년 기념식…\"이제는 AI와 싸워야할 때\"",
+  "ko": "민주노총 총파업 30주년 기념식…\"이제는 AI와 싸워야할 때\"",
+  "lang": "ko",
+  "outlet": "연합뉴스",
+  "url": "https://www.yna.co.kr/view/AKR20261219046400004",
+  "section": "ai",
+  "people": [],
+  "flash": false,
+  "official": false,
+  "also": []
+ },
+ {
+  "id": "df52c8c066",
+  "time": "2026-12-19T06:10:25+00:00",
+  "title": "[한미정상회담] 트럼프 '주한미군 철수' 발언에도…전작권 전환 논의는 계속(종합)",
+  "ko": "[한미정상회담] 트럼프 '주한미군 철수' 발언에도…전작권 전환 논의는 계속(종합)",
+  "lang": "ko",
+  "outlet": "연합뉴스",
+  "url": "https://www.yna.co.kr/view/AKR20261219032651504",
+  "section": "people",
+  "people": [
+   "트럼프"
+  ],
+  "flash": false,
+  "official": false,
+  "also": []
+ },
+ {
+  "id": "33c4bf0c61",
+  "time": "2026-12-19T06:04:07+00:00",
+  "title": "\"AI 체르노빌 터질수도\"…구글 핵심 연구원의 섬뜩한 경고",
+  "ko": "\"AI 체르노빌 터질수도\"…구글 핵심 연구원의 섬뜩한 경고",
+  "lang": "ko",
+  "outlet": "한국경제",
+  "url": "https://www.hankyung.com/article/2026121902957",
+  "section": "ai",
+  "people": [],
+  "flash": false,
+  "official": false,
+  "also": []
+ },
+ {
+  "id": "3720c47819",
+  "time": "2026-12-19T06:00:52+00:00",
+  "title": "靑, 트럼프 주한미군 철수 언급에 \"무역적자 관련 갑자기 나온 발언…과도한 해석 삼가야\"",
+  "ko": "靑, 트럼프 주한미군 철수 언급에 \"무역적자 관련 갑자기 나온 발언…과도한 해석 삼가야\"",
+  "lang": "ko",
+  "outlet": "뉴시스",
+  "url": "https://www.newsis.com/view/NISX20261219_0003915981",
+  "section": "people",
+  "people": [
+   "트럼프"
+  ],
+  "flash": false,
+  "official": false,
+  "also": []
+ },
+ {
+  "id": "a98ab5d831",
+  "time": "2026-12-19T06:00:03+00:00",
+  "title": "하이닉스에 꽂혔던 개미 변심…5조 넘게 몰린 '새 투자처' [이수의 ETF줌인]",
+  "ko": "하이닉스에 꽂혔던 개미 변심…5조 넘게 몰린 '새 투자처' [이수의 ETF줌인]",
+  "lang": "ko",
+  "outlet": "한국경제",
+  "url": "https://www.hankyung.com/article/2026121883486",
+  "section": "money",
+  "people": [],
+  "flash": false,
+  "official": false,
+  "also": []
+ },
+ {
+  "id": "ef0c4c5a84",
+  "time": "2026-12-19T06:00:00+00:00",
+  "title": "진에어·에어부산·에어서울도 '한 지붕'…2차 재편 앞둔 항공시장[통합 대한항공 이륙②]",
+  "ko": "진에어·에어부산·에어서울도 '한 지붕'…2차 재편 앞둔 항공시장[통합 대한항공 이륙②]",
+  "lang": "ko",
+  "outlet": "뉴시스",
+  "url": "https://www.newsis.com/view/NISX20261217_0003913406",
+  "section": "kr",
+  "people": [],
+  "flash": false,
+  "official": false,
+  "also": []
+ },
+ {
+  "id": "6cb93fafa4",
+  "time": "2026-12-19T06:00:00+00:00",
+  "title": "내 지갑·일정 맡긴 AI 비서…'권한 다이어트' 안 하면 낭패[AI대리인④]",
+  "ko": "내 지갑·일정 맡긴 AI 비서…'권한 다이어트' 안 하면 낭패[AI대리인④]",
+  "lang": "ko",
+  "outlet": "뉴시스",
+  "url": "https://www.newsis.com/view/NISX20261218_0003915316",
+  "section": "ai",
+  "people": [],
+  "flash": false,
+  "official": false,
+  "also": []
+ },
+ {
+  "id": "b52a709cce",
+  "time": "2026-12-19T06:00:00+00:00",
+  "title": "With every new misstep, Trump is handing the White House to the Democrats. Is anyone ready to take it?",
+  "ko": "With every new misstep, Trump is handing the White House to the Democrats. Is anyone ready to take it?",
+  "lang": "en",
+  "outlet": "The Guardian",
+  "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPLUhtdDRuZ2tSQU82dFNNbVV0ZXhwbmJ2ZXlnRmtfZ0NYck9JeU94OC02dVVQMmVncXE4VHY1TEdmODAyU0E1dWZCSTNDSUlYYl9iNTduaUwyVXZXeG5vMmJ1VE1pREozVFRpdkM0WFI0Mi1SR29RZmd2WVJtQWVXZ3VwNzZacEZHcFVBV0ZORm56dGVaRjJVM0JIZUpCcUFK?oc=5",
+  "section": "people",
+  "people": [
+   "트럼프"
+  ],
+  "flash": false,
+  "official": false,
+  "also": []
+ },
+ {
+  "id": "4fdf7f1b60",
+  "time": "2026-12-19T05:58:00+00:00",
+  "title": "Trump Refers to China as Top Chipmaker in Slight to Taiwan",
+  "ko": "Trump Refers to China as Top Chipmaker in Slight to Taiwan",
+  "lang": "en",
+  "outlet": "Bloomberg",
+  "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPOGkyUzExa1VITmYxUThhemZ5aVFSeExjekFIelppUVBRM3I2VDdNaHBhdU5pSzA5aE5wOVRWUXp1azcwaG1tSExocnFOSEJZRm4ycmd1MDB3TjFZeU1iWUUya2dDSWZxM2YzRVBSOXUxRHpqVWV3dnZTWDhLMHozVXo2V0U3SkxPekRLaXNtbmtlTDdrV3V4dDN3X0E0Z1lHNEdXbk8wN2k1TVV3a1E?oc=5",
+  "section": "people",
+  "people": [
+   "트럼프"
+  ],
+  "flash": false,
+  "official": false,
+  "also": []
+ },
+ {
+  "id": "cf2fe48a3d",
+  "time": "2026-12-19T05:45:30+00:00",
+  "title": "BIS, 한은 이전 논란에 \"중앙은행 독립성이 통화정책 보호\"",
+  "ko": "BIS, 한은 이전 논란에 \"중앙은행 독립성이 통화정책 보호\"",
+  "lang": "ko",
+  "outlet": "연합뉴스",
+  "url": "https://www.yna.co.kr/view/AKR20261219044600002",
+  "section": "money",
+  "people": [],
+  "flash": false,
+  "official": false,
+  "also": []
+ },
+ {
+  "id": "deb0ae722f",
+  "time": "2026-12-19T05:37:00+00:00",
+  "title": "트럼프 \"이란 문제 마무리하려면 국방수권법 필요\"…의회 압박",
+  "ko": "트럼프 \"이란 문제 마무리하려면 국방수권법 필요\"…의회 압박",
+  "lang": "ko",
+  "outlet": "뉴시스",
+  "url": "https://www.newsis.com/view/NISX20261219_0003915960",
+  "section": "people",
+  "people": [
+   "트럼프"
+  ],
+  "flash": false,
+  "official": false,
+  "also": []
+ },
+ {
+  "id": "a82bb85614",
+  "time": "2026-12-19T05:31:35+00:00",
+  "title": "李대통령, 트럼프에 맞춤형 국산 골프용품… '황금빛 드라이버' 선물",
+  "ko": "李대통령, 트럼프에 맞춤형 국산 골프용품… '황금빛 드라이버' 선물",
+  "lang": "ko",
+  "outlet": "파이낸셜뉴스",
+  "url": "https://www.fnnews.com/news/202612191423403976",
+  "section": "people",
+  "people": [
+   "트럼프"
+  ],
+  "flash": false,
+  "official": false,
+  "also": [
+   "연합뉴스"
+  ]
+ },
+ {
+  "id": "76dff048c6",
+  "time": "2026-12-19T05:26:16+00:00",
+  "title": "Judge Orders Trump Administration to Restore Billions in Grants to Blue States",
+  "ko": "Judge Orders Trump Administration to Restore Billions in Grants to Blue States",
+  "lang": "en",
+  "outlet": "New York Times",
+  "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOS2M0UmtEcmgtaHYtRk1COUVBZHFUZXViUEI3dWFCZ05yeWVXY1E1Q2JKWlJyNHJuT3BVRWdMMUY4MDJQSFVEeFVtRTh3Z0pVbGpPalhjNzd3XzNYc0RnWWdURGFBSHQ4SWxSbVJrUllzTXZTaWhTZFR4N21VRzRETnZ3MA?oc=5",
+  "section": "people",
+  "people": [
+   "트럼프"
+  ],
+  "flash": false,
+  "official": false,
+  "also": [
+   "NBC News"
+  ]
+ },
+ {
+  "id": "93b15825aa",
+  "time": "2026-12-19T05:21:37+00:00",
+  "title": "[한미정상회담] 李대통령, 트럼프에 '황금빛 드라이버' 등 국산 골프용품 선물",
+  "ko": "[한미정상회담] 李대통령, 트럼프에 '황금빛 드라이버' 등 국산 골프용품 선물",
+  "lang": "ko",
+  "outlet": "연합뉴스",
+  "url": "https://www.yna.co.kr/view/AKR20261219043100001",
+  "section": "people",
+  "people": [
+   "트럼프"
+  ],
+  "flash": false,
+  "official": false,
+  "also": [
+   "파이낸셜뉴스"
+  ]
+ },
+ {
+  "id": "9eac5c26f8",
+  "time": "2026-12-19T05:16:32+00:00",
+  "title": "How Trump voters and low-propensity voters turned out for Democrats in deep red states",
+  "ko": "How Trump voters and low-propensity voters turned out for Democrats in deep red states",
+  "lang": "en",
+  "outlet": "NBC News",
+  "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNQnFESVpMMTVvNVZBOENIbGE4cWRYOXY1YUQ4UUVaUjl5VkRSNnFWR25qdkRXVUkxamFQR1FMaXJEMlg3Z0pkeGUwbnJZSmZVNFFwUzZ6VmZKYklwanhHVkpCb0NZZllWQVJzSUVldUtZbVY3eHkzTWh0TmtCZWFZT0k3eWlORHVnLWtBR1VaeG9GNEVnNWF0bXBFcmdNQ1E4UHVscGhjUkVLR2NWUTFvQkxMdjV1VV84WjhCR0dNZkE2SUY0LUdqLXg3TVpTd2J2ZURGSXFlaUZFbW1m?oc=5",
+  "section": "people",
+  "people": [
+   "트럼프"
+  ],
+  "flash": false,
+  "official": false,
+  "also": []
+ },
+ {
+  "id": "c416de0a7f",
+  "time": "2026-12-19T05:11:03+00:00",
+  "title": "[속보] 李대통령, 트럼프 만나 “핵잠 등 안보현안 진전 가속화”",
+  "ko": "[속보] 李대통령, 트럼프 만나 “핵잠 등 안보현안 진전 가속화”",
+  "lang": "ko",
+  "outlet": "문화일보",
+  "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1hMWhwallabWlzc1IzcTVjMTQ5ZTFKNkV1WVlzN2s2OExmck1lTnF0SS03Sm43cnJiblJwU2s0TVBBUGJkbXlLSzBjOU04aGZl?oc=5",
+  "section": "people",
+  "people": [
+   "트럼프"
+  ],
+  "flash": true,
+  "official": false,
+  "also": []
+ },
+ {
+  "id": "2a0903b7e7",
+  "time": "2026-12-19T05:04:14+00:00",
+  "title": "이 대통령, 트럼프에 금빛 드라이버·골프공·모자 선물…'45·47대 대통령' 각인",
+  "ko": "이 대통령, 트럼프에 금빛 드라이버·골프공·모자 선물…'45·47대 대통령' 각인",
+  "lang": "ko",
+  "outlet": "뉴시스",
+  "url": "https://www.newsis.com/view/NISX20261219_0003915963",
+  "section": "people",
+  "people": [
+   "트럼프"
+  ],
+  "flash": false,
+  "official": false,
+  "also": []
+ },
+ {
+  "id": "06d95d525a",
+  "time": "2026-12-19T05:00:41+00:00",
+  "title": "Tidings from ‘A Christmas Carol’ for the IPO market",
+  "ko": "Tidings from ‘A Christmas Carol’ for the IPO market",
+  "lang": "en",
+  "outlet": "Financial Times",
+  "url": "https://www.ft.com/content/f7cf3827-5dce-4575-892d-7e7de22b889b",
+  "section": "global",
+  "people": [],
+  "flash": false,
+  "official": false,
+  "also": []
+ },
+ {
+  "id": "1b06ab3891",
+  "time": "2026-12-19T05:00:30+00:00",
+  "title": "Anthropic analysts take many paths to non-enlightenment",
+  "ko": "Anthropic analysts take many paths to non-enlightenment",
+  "lang": "en",
+  "outlet": "Financial Times",
+  "url": "https://www.ft.com/content/238a4ffc-f479-4e30-ad72-9981c53b6369?syn-25a6b1a6=1",
+  "section": "ai",
+  "people": [],
+  "flash": false,
+  "official": false,
+  "also": []
+ },
+ {
+  "id": "1a9a910d9d",
+  "time": "2026-12-19T05:00:00+00:00",
+  "title": "눈썰매장부터 AI 교육까지…서울 자치구와 풍성한 겨울방학[구청25]",
+  "ko": "눈썰매장부터 AI 교육까지…서울 자치구와 풍성한 겨울방학[구청25]",
+  "lang": "ko",
+  "outlet": "뉴시스",
+  "url": "https://www.newsis.com/view/NISX20261218_0003915420",
+  "section": "ai",
+  "people": [],
+  "flash": false,
+  "official": false,
+  "also": []
+ },
+ {
+  "id": "e710f228d3",
+  "time": "2026-12-19T05:00:00+00:00",
+  "title": "\"해줘\"도 요령 있게…말 한마디로 달라지는 'AI 비서 100% 활용법'[AI대리인③]",
+  "ko": "\"해줘\"도 요령 있게…말 한마디로 달라지는 'AI 비서 100% 활용법'[AI대리인③]",
+  "lang": "ko",
+  "outlet": "뉴시스",
+  "url": "https://www.newsis.com/view/NISX20261218_0003915346",
+  "section": "ai",
+  "people": [],
+  "flash": false,
+  "official": false,
+  "also": []
+ },
+ {
+  "id": "f6f406b430",
+  "time": "2026-12-19T04:55:30+00:00",
+  "title": "[속보]靑, 트럼프 무역적자 주장에 \"반도체 이미 투자했고 신규 계획도…협의 지속\"",
+  "ko": "[속보]靑, 트럼프 무역적자 주장에 \"반도체 이미 투자했고 신규 계획도…협의 지속\"",
+  "lang": "ko",
+  "outlet": "머니투데이",
+  "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBzUjdHamFJTEJOVFVLTFNKMVlLQVAxT3hEUjQtUnhaV0ZVY3p1WEF3ekQ0YzVYeUFEdW01VjUzUDlOS1QtR05tMnJQeVpQQWNua2VfVGN1MjZiODNPdDQzTWk0WndpSU9Cdll1RtIBckFVX3lxTFB3bVhSTkoxd0pEekZPV1BHTmFHdm5YaVd5bU5HdWljT0JZWGxsdzZxbHV5anpGazVmR2dsbExhaWMzaG9kSVlPc2VzQlBKWTNsNEU5MnUwQVpEaG9NLXB1QjNUWFk1ZXhwLWVHSENqVkdsdw?oc=5",
+  "section": "ai",
+  "people": [
+   "트럼프"
+  ],
+  "flash": true,
+  "official": false,
+  "also": []
+ },
+ {
   "id": "09a9ef6368",
   "time": "2026-12-19T02:10:41+00:00",
   "title": "Trump says he would like to fire Federal Reserve governor Lisa Cook",
@@ -306,7 +770,9 @@
   ],
   "flash": false,
   "official": false,
-  "also": []
+  "also": [
+   "New York Times"
+  ]
  },
  {
   "id": "e0b9f28cc7",
@@ -9055,7 +9521,6 @@
   "flash": false,
   "official": false,
   "also": [
-   "CNBC",
    "NBC News",
    "Washington Post"
   ]
@@ -9075,7 +9540,6 @@
   "flash": false,
   "official": false,
   "also": [
-   "CNBC",
    "NBC News",
    "Washington Post"
   ]
@@ -9158,8 +9622,7 @@
   "also": [
    "Axios",
    "Politico",
-   "Reuters",
-   "Washington Post"
+   "Reuters"
   ]
  },
  {
@@ -9378,1452 +9841,6 @@
   "people": [
    "트럼프"
   ],
-  "flash": false,
-  "official": false,
-  "also": []
- },
- {
-  "id": "60ff7bba2c",
-  "time": "2026-12-17T07:39:12+00:00",
-  "title": "화성시, 아주대와 'K-AI 시티 R&D·기업 AI 전환' 협약",
-  "ko": "화성시, 아주대와 'K-AI 시티 R&D·기업 AI 전환' 협약",
-  "lang": "ko",
-  "outlet": "뉴시스",
-  "url": "https://www.newsis.com/view/NISX20261217_0003912353",
-  "section": "ai",
-  "people": [],
-  "flash": false,
-  "official": false,
-  "also": []
- },
- {
-  "id": "00a6744ad9",
-  "time": "2026-12-17T07:35:00+00:00",
-  "title": "'고득점 AI, 믿어도 될까' 고려대 등 4개국 전문가 '신뢰 검증법' 모색",
-  "ko": "'고득점 AI, 믿어도 될까' 고려대 등 4개국 전문가 '신뢰 검증법' 모색",
-  "lang": "ko",
-  "outlet": "파이낸셜뉴스",
-  "url": "https://www.fnnews.com/news/202612171633561355",
-  "section": "ai",
-  "people": [],
-  "flash": false,
-  "official": false,
-  "also": []
- },
- {
-  "id": "2004802e6b",
-  "time": "2026-12-17T07:34:11+00:00",
-  "title": "인건비 줄고 토큰비 늘고…IBM \"AI 중심 조직 재설계해야\"",
-  "ko": "인건비 줄고 토큰비 늘고…IBM \"AI 중심 조직 재설계해야\"",
-  "lang": "ko",
-  "outlet": "파이낸셜뉴스",
-  "url": "https://www.fnnews.com/news/202612171430302556",
-  "section": "ai",
-  "people": [],
-  "flash": false,
-  "official": false,
-  "also": []
- },
- {
-  "id": "4f113f5a8e",
-  "time": "2026-12-17T07:33:57+00:00",
-  "title": "\"AI로 시험부정 탐지 무력화…스마트폰 반입 자체를 막아야\"",
-  "ko": "\"AI로 시험부정 탐지 무력화…스마트폰 반입 자체를 막아야\"",
-  "lang": "ko",
-  "outlet": "연합뉴스",
-  "url": "https://www.yna.co.kr/view/AKR20261217151600017",
-  "section": "ai",
-  "people": [],
-  "flash": false,
-  "official": false,
-  "also": []
- },
- {
-  "id": "34dd59ef44",
-  "time": "2026-12-17T07:33:23+00:00",
-  "title": "대구·제주, 중기 AI 모델 개발·실증 지원…컴퓨팅 자원 공동 활용",
-  "ko": "대구·제주, 중기 AI 모델 개발·실증 지원…컴퓨팅 자원 공동 활용",
-  "lang": "ko",
-  "outlet": "파이낸셜뉴스",
-  "url": "https://www.fnnews.com/news/202612171448212447",
-  "section": "ai",
-  "people": [],
-  "flash": false,
-  "official": false,
-  "also": []
- },
- {
-  "id": "152707a831",
-  "time": "2026-12-17T07:33:00+00:00",
-  "title": "車 설계·판매량 예측 앱 하루 만에 뚝딱…MS, 기업용 AI 정조준",
-  "ko": "車 설계·판매량 예측 앱 하루 만에 뚝딱…MS, 기업용 AI 정조준",
-  "lang": "ko",
-  "outlet": "파이낸셜뉴스",
-  "url": "https://www.fnnews.com/news/202612171556022506",
-  "section": "ai",
-  "people": [],
-  "flash": false,
-  "official": false,
-  "also": []
- },
- {
-  "id": "5ad1816928",
-  "time": "2026-12-17T07:32:41+00:00",
-  "title": "산은, 현대차 AI 인프라에 1.8조 금융주선…국내 첫 GPU 금융",
-  "ko": "산은, 현대차 AI 인프라에 1.8조 금융주선…국내 첫 GPU 금융",
-  "lang": "ko",
-  "outlet": "연합뉴스",
-  "url": "https://www.yna.co.kr/view/AKR20261217155900002",
-  "section": "ai",
-  "people": [],
-  "flash": false,
-  "official": false,
-  "also": [
-   "뉴시스"
-  ]
- },
- {
-  "id": "1ac1ce5a9b",
-  "time": "2026-12-17T07:29:59+00:00",
-  "title": "'한양대 AI 부정행위' 20대 구속기소…\"메디컬·반도체 가고 싶어서\"",
-  "ko": "'한양대 AI 부정행위' 20대 구속기소…\"메디컬·반도체 가고 싶어서\"",
-  "lang": "ko",
-  "outlet": "뉴시스",
-  "url": "https://www.newsis.com/view/NISX20261217_0003913654",
-  "section": "ai",
-  "people": [],
-  "flash": false,
-  "official": false,
-  "also": []
- },
- {
-  "id": "62fba7357e",
-  "time": "2026-12-17T07:29:23+00:00",
-  "title": "Trump vetoes Epstein files bill ahead of midnight deadline, House plans override vote",
-  "ko": "Trump vetoes Epstein files bill ahead of midnight deadline, House plans override vote",
-  "lang": "en",
-  "outlet": "CNBC",
-  "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBUdGxISHhnN3dJeVdzTlJrT2dGS1NkU0xGWUNqUVFjZl9xenRsTERYajlKVF92bVl4THluZFNZTjh1XzhQcXlKTmVSYk1kODRtYmhTVUVvNEUzZkJOZUhUNklmaTRpRkdiMzhwOXU5ZW1KLWY2NEx3?oc=5",
-  "section": "people",
-  "people": [
-   "트럼프"
-  ],
-  "flash": false,
-  "official": false,
-  "also": [
-   "Axios",
-   "BBC",
-   "CBS News",
-   "Politico"
-  ]
- },
- {
-  "id": "9b59573715",
-  "time": "2026-12-17T07:28:47+00:00",
-  "title": "한은 강원본부 \"지난해 강원기업 성장성·수익성 둔화 지속\"",
-  "ko": "한은 강원본부 \"지난해 강원기업 성장성·수익성 둔화 지속\"",
-  "lang": "ko",
-  "outlet": "연합뉴스",
-  "url": "https://www.yna.co.kr/view/AKR20261217153100062",
-  "section": "money",
-  "people": [],
-  "flash": false,
-  "official": false,
-  "also": []
- },
- {
-  "id": "f20523fb9a",
-  "time": "2026-12-17T07:26:37+00:00",
-  "title": "삼전·닉스가 끌고 기관이 밀었다…코스피 5100선 회복(종합)",
-  "ko": "삼전·닉스가 끌고 기관이 밀었다…코스피 5100선 회복(종합)",
-  "lang": "ko",
-  "outlet": "뉴시스",
-  "url": "https://www.newsis.com/view/NISX20261217_0003913700",
-  "section": "kr",
-  "people": [],
-  "flash": false,
-  "official": false,
-  "also": []
- },
- {
-  "id": "d7341192cc",
-  "time": "2026-12-17T07:26:34+00:00",
-  "title": "'한양대 입시 부정행위' 28세 남성 기소…\"AI커닝 앱까지 제작\"",
-  "ko": "'한양대 입시 부정행위' 28세 남성 기소…\"AI커닝 앱까지 제작\"",
-  "lang": "ko",
-  "outlet": "연합뉴스",
-  "url": "https://www.yna.co.kr/view/AKR20261217148600004",
-  "section": "ai",
-  "people": [],
-  "flash": false,
-  "official": false,
-  "also": []
- },
- {
-  "id": "0d43e525e1",
-  "time": "2026-12-17T07:26:02+00:00",
-  "title": "한양대 정진욱 교수팀, 3차원 반도체 깎는 공정 난제 해결",
-  "ko": "한양대 정진욱 교수팀, 3차원 반도체 깎는 공정 난제 해결",
-  "lang": "ko",
-  "outlet": "파이낸셜뉴스",
-  "url": "https://www.fnnews.com/news/202612171624343302",
-  "section": "ai",
-  "people": [],
-  "flash": false,
-  "official": false,
-  "also": []
- },
- {
-  "id": "ac0bcb4dae",
-  "time": "2026-12-17T07:25:44+00:00",
-  "title": "AI 에이전트에 결제 심는 카카오페이···영토 확장 나선다",
-  "ko": "AI 에이전트에 결제 심는 카카오페이···영토 확장 나선다",
-  "lang": "ko",
-  "outlet": "파이낸셜뉴스",
-  "url": "https://www.fnnews.com/news/202612171438026895",
-  "section": "ai",
-  "people": [],
-  "flash": false,
-  "official": false,
-  "also": []
- },
- {
-  "id": "27aed71def",
-  "time": "2026-12-17T07:23:18+00:00",
-  "title": "[경제스냅] 관세청장, K뷰티 수출 현장 방문…\"현지 통관 애로 해소\"",
-  "ko": "[경제스냅] 관세청장, K뷰티 수출 현장 방문…\"현지 통관 애로 해소\"",
-  "lang": "ko",
-  "outlet": "연합뉴스",
-  "url": "https://www.yna.co.kr/view/AKR20261217153900002",
-  "section": "money",
-  "people": [],
-  "flash": false,
-  "official": false,
-  "also": []
- },
- {
-  "id": "3b3ba5804a",
-  "time": "2026-12-17T07:22:58+00:00",
-  "title": "원/달러 환율, 이틀간 30원 급등 후 하락…1,344.8원",
-  "ko": "원/달러 환율, 이틀간 30원 급등 후 하락…1,344.8원",
-  "lang": "ko",
-  "outlet": "연합뉴스",
-  "url": "https://www.yna.co.kr/view/AKR20261217153300002",
-  "section": "money",
-  "people": [],
-  "flash": false,
-  "official": false,
-  "also": []
- },
- {
-  "id": "68ad19acde",
-  "time": "2026-12-17T07:20:47+00:00",
-  "title": "'인스타 성명'에 AI 지도까지…달라진 대학가 시국선언",
-  "ko": "'인스타 성명'에 AI 지도까지…달라진 대학가 시국선언",
-  "lang": "ko",
-  "outlet": "뉴시스",
-  "url": "https://www.newsis.com/view/NISX20261217_0003913669",
-  "section": "ai",
-  "people": [],
-  "flash": false,
-  "official": false,
-  "also": []
- },
- {
-  "id": "3b54e8a7d0",
-  "time": "2026-12-17T07:18:53+00:00",
-  "title": "李대통령 \"멕시코, 韓화장품 관세면제 검토 빠른 공식화 감사\"",
-  "ko": "李대통령 \"멕시코, 韓화장품 관세면제 검토 빠른 공식화 감사\"",
-  "lang": "ko",
-  "outlet": "연합뉴스",
-  "url": "https://www.yna.co.kr/view/AKR20261217152300001",
-  "section": "money",
-  "people": [],
-  "flash": false,
-  "official": false,
-  "also": []
- },
- {
-  "id": "1ff19d7656",
-  "time": "2026-12-17T07:12:02+00:00",
-  "title": "산은, 현대차그룹 AI 인프라에 1.8조 금융주선…국내 첫 GPU 기반 PF",
-  "ko": "산은, 현대차그룹 AI 인프라에 1.8조 금융주선…국내 첫 GPU 기반 PF",
-  "lang": "ko",
-  "outlet": "뉴시스",
-  "url": "https://www.newsis.com/view/NISX20261217_0003913617",
-  "section": "ai",
-  "people": [],
-  "flash": false,
-  "official": false,
-  "also": [
-   "연합뉴스"
-  ]
- },
- {
-  "id": "b3ef0e8731",
-  "time": "2026-12-17T07:12:02+00:00",
-  "title": "외국인 10거래일째 '팔자'에도 코스피 5150선 회복…반도체주 강세 [fn마감시황]",
-  "ko": "외국인 10거래일째 '팔자'에도 코스피 5150선 회복…반도체주 강세 [fn마감시황]",
-  "lang": "ko",
-  "outlet": "파이낸셜뉴스",
-  "url": "https://www.fnnews.com/news/202612171556334713",
-  "section": "ai",
-  "people": [],
-  "flash": false,
-  "official": false,
-  "also": []
- },
- {
-  "id": "9f4a5f9fe4",
-  "time": "2026-12-17T07:10:57+00:00",
-  "title": "\"금리 개입보다 더 심각\"…지방 이전이 촉발한 한국은행 독립성 논란",
-  "ko": "\"금리 개입보다 더 심각\"…지방 이전이 촉발한 한국은행 독립성 논란",
-  "lang": "ko",
-  "outlet": "뉴시스",
-  "url": "https://www.newsis.com/view/NISX20261217_0003913584",
-  "section": "money",
-  "people": [],
-  "flash": false,
-  "official": false,
-  "also": []
- },
- {
-  "id": "61a0b39665",
-  "time": "2026-12-17T07:10:53+00:00",
-  "title": "롤렉스에 금괴까지…스위스 '트럼프 뇌물증여 논란' 재점화",
-  "ko": "롤렉스에 금괴까지…스위스 '트럼프 뇌물증여 논란' 재점화",
-  "lang": "ko",
-  "outlet": "연합뉴스",
-  "url": "https://www.yna.co.kr/view/AKR20261217142000009",
-  "section": "people",
-  "people": [
-   "트럼프"
-  ],
-  "flash": false,
-  "official": false,
-  "also": []
- },
- {
-  "id": "8031e41e42",
-  "time": "2026-12-17T07:10:48+00:00",
-  "title": "삼성증권 \"최근 국고채 강세 2022년 말과 유사…금리 반등 경계\"",
-  "ko": "삼성증권 \"최근 국고채 강세 2022년 말과 유사…금리 반등 경계\"",
-  "lang": "ko",
-  "outlet": "연합뉴스",
-  "url": "https://www.yna.co.kr/view/AKR20261217143200008",
-  "section": "money",
-  "people": [],
-  "flash": false,
-  "official": false,
-  "also": []
- },
- {
-  "id": "ff194c4de0",
-  "time": "2026-12-17T07:06:20+00:00",
-  "title": "중국군, 美기술 의존 가능성 낮다?…中 드론기지, 엔비디아 칩 구매 시도",
-  "ko": "중국군, 美기술 의존 가능성 낮다?…中 드론기지, 엔비디아 칩 구매 시도",
-  "lang": "ko",
-  "outlet": "뉴시스",
-  "url": "https://www.newsis.com/view/NISX20261217_0003913646",
-  "section": "ai",
-  "people": [],
-  "flash": false,
-  "official": false,
-  "also": []
- },
- {
-  "id": "528f2bbd17",
-  "time": "2026-12-17T07:01:09+00:00",
-  "title": "4대 시중은행 모두 개인정보 유출…AI 해킹에 금융권 비상",
-  "ko": "4대 시중은행 모두 개인정보 유출…AI 해킹에 금융권 비상",
-  "lang": "ko",
-  "outlet": "연합뉴스",
-  "url": "https://www.yna.co.kr/view/AKR20261217145400002",
-  "section": "ai",
-  "people": [],
-  "flash": false,
-  "official": false,
-  "also": []
- },
- {
-  "id": "9570b16576",
-  "time": "2026-12-17T07:00:00+00:00",
-  "title": "'쾅' 부르는 2차 사고, 30초 안에 막는다…서울경찰 AI 교통 안전망 구축",
-  "ko": "'쾅' 부르는 2차 사고, 30초 안에 막는다…서울경찰 AI 교통 안전망 구축",
-  "lang": "ko",
-  "outlet": "파이낸셜뉴스",
-  "url": "https://www.fnnews.com/news/202612162349518707",
-  "section": "ai",
-  "people": [],
-  "flash": false,
-  "official": false,
-  "also": []
- },
- {
-  "id": "0c11e15d3f",
-  "time": "2026-12-17T06:59:44+00:00",
-  "title": "[특징주] 실적 개선·주주환원 기대감에 지주사 강세 마감(종합)",
-  "ko": "[특징주] 실적 개선·주주환원 기대감에 지주사 강세 마감(종합)",
-  "lang": "ko",
-  "outlet": "연합뉴스",
-  "url": "https://www.yna.co.kr/view/AKR20261217072451008",
-  "section": "kr",
-  "people": [],
-  "flash": false,
-  "official": false,
-  "also": []
- },
- {
-  "id": "0fbef77bec",
-  "time": "2026-12-17T06:57:31+00:00",
-  "title": "\"뇌기능 사용료 멋대로 올리면?\"…李, 사흘째 '모두의 AI' 옹호",
-  "ko": "\"뇌기능 사용료 멋대로 올리면?\"…李, 사흘째 '모두의 AI' 옹호",
-  "lang": "ko",
-  "outlet": "파이낸셜뉴스",
-  "url": "https://www.fnnews.com/news/202612171551289393",
-  "section": "ai",
-  "people": [],
-  "flash": false,
-  "official": false,
-  "also": []
- },
- {
-  "id": "1b006d696c",
-  "time": "2026-12-17T06:57:18+00:00",
-  "title": "코스피, 2%대 상승 5,100대 회복…코스닥 1.5%↑(종합)",
-  "ko": "코스피, 2%대 상승 5,100대 회복…코스닥 1.5%↑(종합)",
-  "lang": "ko",
-  "outlet": "연합뉴스",
-  "url": "https://www.yna.co.kr/view/AKR20261217141251008",
-  "section": "kr",
-  "people": [],
-  "flash": false,
-  "official": false,
-  "also": []
- },
- {
-  "id": "2f5663e6de",
-  "time": "2026-12-17T06:55:34+00:00",
-  "title": "Trump sends message to House after vetoing Epstein Files Transparency Act II",
-  "ko": "Trump sends message to House after vetoing Epstein Files Transparency Act II",
-  "lang": "en",
-  "outlet": "NBC News",
-  "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNZDFJbTdKUk9wdThMNkFVS1BRVkhiN24wWlZ5WlFaaFdVRGdKS05VQzQyelVsWTRzUjN0Q0psSTVFNkdfRFVRaV96S1doV0lYQkNPM0xJd0hUMnhzRkRKa2JIOXhIMXI4Q3FUQ01jSFNfNXp4MTAyajdWZk5hME9wN2xrZnJDaVRDYS1rSWJIOG1XbFNYeTdQQ2dRYkZIVFNMQUFUbXN2WFQyYmIzOHFqYXNMcVBqMXl4eUNv?oc=5",
-  "section": "people",
-  "people": [
-   "트럼프"
-  ],
-  "flash": false,
-  "official": false,
-  "also": [
-   "ABC News",
-   "New York Times"
-  ]
- },
- {
-  "id": "76acd74315",
-  "time": "2026-12-17T06:55:11+00:00",
-  "title": "SK하이닉스, AI 서버 성능 예측하는 차세대 HBM 연구 공개",
-  "ko": "SK하이닉스, AI 서버 성능 예측하는 차세대 HBM 연구 공개",
-  "lang": "ko",
-  "outlet": "파이낸셜뉴스",
-  "url": "https://www.fnnews.com/news/202612171527452437",
-  "section": "ai",
-  "people": [],
-  "flash": false,
-  "official": false,
-  "also": []
- },
- {
-  "id": "aa13037a7f",
-  "time": "2026-12-17T06:52:40+00:00",
-  "title": "[특징주] 삼전·닉스, 美반도체 강세에 2∼4%대 급등 마감(종합)",
-  "ko": "[특징주] 삼전·닉스, 美반도체 강세에 2∼4%대 급등 마감(종합)",
-  "lang": "ko",
-  "outlet": "연합뉴스",
-  "url": "https://www.yna.co.kr/view/AKR20261217040251008",
-  "section": "ai",
-  "people": [],
-  "flash": false,
-  "official": false,
-  "also": []
- },
- {
-  "id": "e6b02e95e1",
-  "time": "2026-12-17T06:50:50+00:00",
-  "title": "‘이틀 연속 상승’ 코스피, 2.3% 뛴 5153 마감…코스닥도 올라",
-  "ko": "‘이틀 연속 상승’ 코스피, 2.3% 뛴 5153 마감…코스닥도 올라",
-  "lang": "ko",
-  "outlet": "매일경제",
-  "url": "https://www.mk.co.kr/news/stock/12236714",
-  "section": "kr",
-  "people": [],
-  "flash": false,
-  "official": false,
-  "also": [
-   "한국경제"
-  ]
- },
- {
-  "id": "44b3d200e8",
-  "time": "2026-12-17T06:49:09+00:00",
-  "title": "거래소, 31일 연말 휴장…내년 첫 거래일 1월 4일 10시 개장",
-  "ko": "거래소, 31일 연말 휴장…내년 첫 거래일 1월 4일 10시 개장",
-  "lang": "ko",
-  "outlet": "파이낸셜뉴스",
-  "url": "https://www.fnnews.com/news/202612171525022540",
-  "section": "kr",
-  "people": [],
-  "flash": false,
-  "official": false,
-  "also": []
- },
- {
-  "id": "3db3d0c888",
-  "time": "2026-12-17T06:48:08+00:00",
-  "title": "與, 한은 '이전설' 반발에 \"공식화 안됐는데 정치언사…선 넘어\"(종합)",
-  "ko": "與, 한은 '이전설' 반발에 \"공식화 안됐는데 정치언사…선 넘어\"(종합)",
-  "lang": "ko",
-  "outlet": "연합뉴스",
-  "url": "https://www.yna.co.kr/view/AKR20261217062051001",
-  "section": "money",
-  "people": [],
-  "flash": false,
-  "official": false,
-  "also": []
- },
- {
-  "id": "2292bc8554",
-  "time": "2026-12-17T06:47:10+00:00",
-  "title": "CJ, 인공지능전환·인수합병 확대…이재현 \"운명의 3년 시작\"(종합)",
-  "ko": "CJ, 인공지능전환·인수합병 확대…이재현 \"운명의 3년 시작\"(종합)",
-  "lang": "ko",
-  "outlet": "연합뉴스",
-  "url": "https://www.yna.co.kr/view/AKR20261217029651030",
-  "section": "ai",
-  "people": [],
-  "flash": false,
-  "official": false,
-  "also": []
- },
- {
-  "id": "7e46793de2",
-  "time": "2026-12-17T06:43:57+00:00",
-  "title": "초고수, 보안주 엔키화이트햇 추격매수하고 반도체 부품주 미코는 차익 실현 [주식 초고수는 지금]",
-  "ko": "초고수, 보안주 엔키화이트햇 추격매수하고 반도체 부품주 미코는 차익 실현 [주식 초고수는 지금]",
-  "lang": "ko",
-  "outlet": "매일경제",
-  "url": "https://www.mk.co.kr/news/stock/12236704",
-  "section": "ai",
-  "people": [],
-  "flash": false,
-  "official": false,
-  "also": []
- },
- {
-  "id": "078d7e6e71",
-  "time": "2026-12-17T06:43:00+00:00",
-  "title": "[속보] 코스피, 2.26% 오른 5,153선 마감",
-  "ko": "[속보] 코스피, 2.26% 오른 5,153선 마감",
-  "lang": "ko",
-  "outlet": "YTN",
-  "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE44UnNkUU0yaEUwZzBKSnhlRlA0OHRCTWlxWmxaX3RkTlpjWi1KWmI5MTZTQTJPUGpPQnJ4RXNaZnltamFUdnU1Z2FmU2x4TU5xZy01emlFTWFiRFJIRlJ6a05SaEcySDdhdHkyb0hRSQ?oc=5",
-  "section": "kr",
-  "people": [],
-  "flash": true,
-  "official": false,
-  "also": [
-   "뉴시스",
-   "연합뉴스",
-   "한국경제"
-  ]
- },
- {
-  "id": "faf8d8fab8",
-  "time": "2026-12-17T06:42:54+00:00",
-  "title": "[마감시황] \"오늘은 코스피 올랐네\"…반도체·보험·보안주가 이끌어",
-  "ko": "[마감시황] \"오늘은 코스피 올랐네\"…반도체·보험·보안주가 이끌어",
-  "lang": "ko",
-  "outlet": "한국경제",
-  "url": "https://www.hankyung.com/article/202612176743i",
-  "section": "ai",
-  "people": [],
-  "flash": false,
-  "official": false,
-  "also": []
- },
- {
-  "id": "6d3ec16250",
-  "time": "2026-12-17T06:41:09+00:00",
-  "title": "기관 매수·반도체 강세에 코스피 2.26%↑…5150선 마감",
-  "ko": "기관 매수·반도체 강세에 코스피 2.26%↑…5150선 마감",
-  "lang": "ko",
-  "outlet": "한국경제",
-  "url": "https://www.hankyung.com/article/2026121767316",
-  "section": "ai",
-  "people": [],
-  "flash": false,
-  "official": false,
-  "also": []
- },
- {
-  "id": "fc4a93682e",
-  "time": "2026-12-17T06:40:14+00:00",
-  "title": "오픈AI \"'방어자의 시간' 줄어\"…AI 패권 경쟁 사이버보안으로",
-  "ko": "오픈AI \"'방어자의 시간' 줄어\"…AI 패권 경쟁 사이버보안으로",
-  "lang": "ko",
-  "outlet": "파이낸셜뉴스",
-  "url": "https://www.fnnews.com/news/202612171433372565",
-  "section": "ai",
-  "people": [],
-  "flash": false,
-  "official": false,
-  "also": []
- },
- {
-  "id": "a6c800711a",
-  "time": "2026-12-17T06:39:34+00:00",
-  "title": "모기지 금리 7.2%…美주택건설 심리 14년래 최저",
-  "ko": "모기지 금리 7.2%…美주택건설 심리 14년래 최저",
-  "lang": "ko",
-  "outlet": "파이낸셜뉴스",
-  "url": "https://www.fnnews.com/news/202612171350366675",
-  "section": "money",
-  "people": [],
-  "flash": false,
-  "official": false,
-  "also": []
- },
- {
-  "id": "2e67afa756",
-  "time": "2026-12-17T06:38:15+00:00",
-  "title": "Trump’s Veto of Epstein Files Bill Draws Immediate Bipartisan Condemnation",
-  "ko": "Trump’s Veto of Epstein Files Bill Draws Immediate Bipartisan Condemnation",
-  "lang": "en",
-  "outlet": "New York Times",
-  "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNenhnUDVjVnlPYnRPaEZOa1FkdFJTM2swYnBJOXJaZXR4LTVuOGVRSHBtSTdwUmRHQmhWLWtwbENFYVVFcjVUWVlLV3JQRDVINC1oaExSVk9NaEVIQzB0RHZPZzluZzN3NFdZNGJtNEdnck9GRHZ0ODV4WkpOUFhsNHlsdXZrTkJWSTdqd25n?oc=5",
-  "section": "people",
-  "people": [
-   "트럼프"
-  ],
-  "flash": false,
-  "official": false,
-  "also": []
- },
- {
-  "id": "543a0c065b",
-  "time": "2026-12-17T06:36:00+00:00",
-  "title": "AI 사용료 내렸는데 운영비는 증가…추론 효율화 관건",
-  "ko": "AI 사용료 내렸는데 운영비는 증가…추론 효율화 관건",
-  "lang": "ko",
-  "outlet": "파이낸셜뉴스",
-  "url": "https://www.fnnews.com/news/202612171523322135",
-  "section": "ai",
-  "people": [],
-  "flash": false,
-  "official": false,
-  "also": []
- },
- {
-  "id": "204b22e9ce",
-  "time": "2026-12-17T06:34:29+00:00",
-  "title": "[속보] 코스피, 2.3% 오른 5153 마감…이틀 연속 상승",
-  "ko": "[속보] 코스피, 2.3% 오른 5153 마감…이틀 연속 상승",
-  "lang": "ko",
-  "outlet": "한국경제",
-  "url": "https://www.hankyung.com/article/2026121766976",
-  "section": "kr",
-  "people": [],
-  "flash": true,
-  "official": false,
-  "also": [
-   "YTN",
-   "매일경제",
-   "연합뉴스"
-  ]
- },
- {
-  "id": "58ffc30ac1",
-  "time": "2026-12-17T06:34:00+00:00",
-  "title": "[속보]코스피, 113.97포인트(2.26%) 오른 5153.66 마감",
-  "ko": "[속보]코스피, 113.97포인트(2.26%) 오른 5153.66 마감",
-  "lang": "ko",
-  "outlet": "뉴시스",
-  "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFAtOGhLMHlDREdtNEU3ZC02Q291NDAwckN0MlE0WURRc08xY3RIc1pBRUFVUmdlaVU4VmNmWUhxbTMzbFAwRS1lRV9NbVYyUFpQUUdnQ1VkeG90Q2JCQUpYctIBeEFVX3lxTE5sM2dGbXVBV1NZdjZuT24xQUdaakVQRUpoRmVRMmJfa1U3Qmh0VGlGM3pGRy1MUGRTZVpXVVMzSGVlckw1YjgySkNfQWQzSElNc0pZZ2F3SkJ6YjRwcjVYd1BXUVU4bTA5WXRNWDhOSE9aWDhzMkJfdA?oc=5",
-  "section": "kr",
-  "people": [],
-  "flash": true,
-  "official": false,
-  "also": [
-   "YTN"
-  ]
- },
- {
-  "id": "e5c6bb577d",
-  "time": "2026-12-17T06:34:00+00:00",
-  "title": "[속보] 원·달러 환율, 5.2원 내린 1344.8원",
-  "ko": "[속보] 원·달러 환율, 5.2원 내린 1344.8원",
-  "lang": "ko",
-  "outlet": "조선일보",
-  "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQUzFNdW5LbmJKdUFpcjdNNUJWbWRuTmV6dGZEeVc3MGlPTFFsdk1oMEg0bENkVWg5SC1FYlRqeVJtZkNXQ2EwbkNEY3Q0MTlidThnNVhBOU5fU1ZjenJEWEhWOWJPbUI0djkwcWNBN1FXUWNmZ1lvbTNiT3d2eG9qSDZlTkk5UdIBmgFBVV95cUxPZ1BxRUh0Wk5ic3Rwa21qRVl1U2lYVGlBTWE3eHV1Ny1DUWlWT3RsMVpBNkZtV1VRaG1rY0NyMWRfLXExNDlGV0pSS2RtV01lSEtuZmxsUGFiYWdCSWVGWjRyV21ETEgzZTZCX05sRmFBa2ZmaXZpbm1ibl9XNUxoS01XeGZYLU5RWEZoM1BjWklRb0hBSExIbDBR?oc=5",
-  "section": "money",
-  "people": [],
-  "flash": true,
-  "official": false,
-  "also": []
- },
- {
-  "id": "52bdf179ea",
-  "time": "2026-12-17T06:33:56+00:00",
-  "title": "[속보] 코스피, 2.3% 오른 5,153 마감…이틀 연속 상승",
-  "ko": "[속보] 코스피, 2.3% 오른 5,153 마감…이틀 연속 상승",
-  "lang": "ko",
-  "outlet": "연합뉴스",
-  "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFByaWotUXVDU2NfLVg0VWdiWTgzRTFXM3hEbF9VOFB4bEd4UzVVZHJvVG8zSGZWWk5La1ZxT2RCUlBsNFJTLU1aRnNTZ3dPVTZJM2tlZ1lHZDB1N0XSAWBBVV95cUxNdUNOc3RBbl9Xb3R1ZllFeV83TVdNS2pYS1ExeUo0dWlSVHJTazg3VWl1V0tuSWlLQnFqaTkydUFBV0xoOUhETF9KVXVrMmltTmhWdWVzc0RheElKVC1ydXQ?oc=5",
-  "section": "kr",
-  "people": [],
-  "flash": true,
-  "official": false,
-  "also": [
-   "YTN",
-   "한국경제"
-  ]
- },
- {
-  "id": "fb92c7d9c5",
-  "time": "2026-12-17T06:33:30+00:00",
-  "title": "[속보]코스닥, 10.94포인트(1.49%) 오른 743.46 마감",
-  "ko": "[속보]코스닥, 10.94포인트(1.49%) 오른 743.46 마감",
-  "lang": "ko",
-  "outlet": "뉴시스",
-  "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9mX0xkNTh6cUpCN1B6ZHM2YXNudkw1eVd0a2Z4T2R2VlN1LVl5UVduQThBMUVRY0xiRmFUZVBkaUNaY3ZpZlllWUxHQkNmNTViSHNwX0xwMXMwWEEtZmJfQdIBeEFVX3lxTFBlSlpBc28wTHdKX2wtMkxnRWlhNnpjY1dXYk1VTHEwUEluUTBNbzJOWnhuQkdmcXV5TEJkclR5RlRwbVZYRW9SaGZwalJqUEpXeExVOW5hZGxwMXZadjRvVmt6dHZHaFpEd090RDdXVW1NZjFEdzNPTg?oc=5",
-  "section": "kr",
-  "people": [],
-  "flash": true,
-  "official": false,
-  "also": []
- },
- {
-  "id": "3399694da6",
-  "time": "2026-12-17T06:32:47+00:00",
-  "title": "'빅쇼트' 버리도 상승 베팅했지만…불안한 엔비디아",
-  "ko": "'빅쇼트' 버리도 상승 베팅했지만…불안한 엔비디아",
-  "lang": "ko",
-  "outlet": "한국경제",
-  "url": "https://www.hankyung.com/article/202612176381i",
-  "section": "ai",
-  "people": [],
-  "flash": false,
-  "official": false,
-  "also": []
- },
- {
-  "id": "fbf487e665",
-  "time": "2026-12-17T06:31:48+00:00",
-  "title": "레인보우로보틱스 인수 정보로 24억…삼성전자 전 직원 등 12명 기소",
-  "ko": "레인보우로보틱스 인수 정보로 24억…삼성전자 전 직원 등 12명 기소",
-  "lang": "ko",
-  "outlet": "파이낸셜뉴스",
-  "url": "https://www.fnnews.com/news/202612171444218589",
-  "section": "ai",
-  "people": [],
-  "flash": false,
-  "official": false,
-  "also": []
- },
- {
-  "id": "c9acbf58e4",
-  "time": "2026-12-17T06:29:08+00:00",
-  "title": "Trump vetoes new Epstein files measure, risking override by Congress",
-  "ko": "Trump vetoes new Epstein files measure, risking override by Congress",
-  "lang": "en",
-  "outlet": "Washington Post",
-  "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQTlNfQjRjRFE0cDYzX1ZGQU12a2NtZWZ6eVRIMDJDSEZxU01sY0tTV1ZjbFVJb3R2SGY2aFgtV1dwYkhWdzdGZ0daNGtGaEdkWVo1N2tKNHFzU2xCRWdkS284X29HajBnTlljMjRTVEZ3cEtXU05NTFBYRUtiUEI3S0FVeHl4azZLN2RtMFRiVmc1eE5nLVVIblZR?oc=5",
-  "section": "people",
-  "people": [
-   "트럼프"
-  ],
-  "flash": false,
-  "official": false,
-  "also": [
-   "AP",
-   "Politico",
-   "The Hill"
-  ]
- },
- {
-  "id": "421b2b8f81",
-  "time": "2026-12-17T06:28:25+00:00",
-  "title": "충남도, 3년간 3.4조 투입해 'AI수도충남' 도약",
-  "ko": "충남도, 3년간 3.4조 투입해 'AI수도충남' 도약",
-  "lang": "ko",
-  "outlet": "파이낸셜뉴스",
-  "url": "https://www.fnnews.com/news/202612171518531255",
-  "section": "ai",
-  "people": [],
-  "flash": false,
-  "official": false,
-  "also": []
- },
- {
-  "id": "0cb6a273b9",
-  "time": "2026-12-17T06:28:17+00:00",
-  "title": "마이크론 실적 잘 나오면 삼전닉스도 오른다?…지난 성적표 뜯어보니",
-  "ko": "마이크론 실적 잘 나오면 삼전닉스도 오른다?…지난 성적표 뜯어보니",
-  "lang": "ko",
-  "outlet": "매일경제",
-  "url": "https://www.mk.co.kr/news/stock/12236692",
-  "section": "global",
-  "people": [],
-  "flash": false,
-  "official": false,
-  "also": []
- },
- {
-  "id": "6f6d36052d",
-  "time": "2026-12-17T06:26:43+00:00",
-  "title": "Reliance and Repsol join forces to drill Venezuelan oil",
-  "ko": "Reliance and Repsol join forces to drill Venezuelan oil",
-  "lang": "en",
-  "outlet": "Financial Times",
-  "url": "https://www.ft.com/content/efbbbf96-8920-428d-8816-324e23da71a5?syn-25a6b1a6=1",
-  "section": "money",
-  "people": [],
-  "flash": false,
-  "official": false,
-  "also": []
- },
- {
-  "id": "2e2950ab54",
-  "time": "2026-12-17T06:23:02+00:00",
-  "title": "카카오 AI 비서 '하츠', 이달 말 시범 서비스",
-  "ko": "카카오 AI 비서 '하츠', 이달 말 시범 서비스",
-  "lang": "ko",
-  "outlet": "파이낸셜뉴스",
-  "url": "https://www.fnnews.com/news/202612171518154128",
-  "section": "ai",
-  "people": [],
-  "flash": false,
-  "official": false,
-  "also": []
- },
- {
-  "id": "a601ed2488",
-  "time": "2026-12-17T06:22:05+00:00",
-  "title": "India and EU sign 'mother of all deals' as Trump reshapes global trade",
-  "ko": "India and EU sign 'mother of all deals' as Trump reshapes global trade",
-  "lang": "en",
-  "outlet": "BBC",
-  "url": "https://www.bbc.co.uk/news/articles/c61wrrqwve1do?at_medium=RSS&at_campaign=rss",
-  "section": "people",
-  "people": [
-   "트럼프"
-  ],
-  "flash": false,
-  "official": false,
-  "also": []
- },
- {
-  "id": "b43f9e11a8",
-  "time": "2026-12-17T06:21:15+00:00",
-  "title": "성균관대·한양대·가천대서 'AI 부정행위'…28세 대학생 구속기소",
-  "ko": "성균관대·한양대·가천대서 'AI 부정행위'…28세 대학생 구속기소",
-  "lang": "ko",
-  "outlet": "파이낸셜뉴스",
-  "url": "https://www.fnnews.com/news/202612171511599036",
-  "section": "ai",
-  "people": [],
-  "flash": false,
-  "official": false,
-  "also": []
- },
- {
-  "id": "2803dd7547",
-  "time": "2026-12-17T06:20:59+00:00",
-  "title": "기관 8400억 순매수에 코스피 5140선…삼전닉스 강세[fn오후시황]",
-  "ko": "기관 8400억 순매수에 코스피 5140선…삼전닉스 강세[fn오후시황]",
-  "lang": "ko",
-  "outlet": "파이낸셜뉴스",
-  "url": "https://www.fnnews.com/news/202612171508520686",
-  "section": "kr",
-  "people": [],
-  "flash": false,
-  "official": false,
-  "also": []
- },
- {
-  "id": "addb12f37a",
-  "time": "2026-12-17T06:08:52+00:00",
-  "title": "아파트 갑질에 AI 갑질까지…배달기사 보호법 잇따라",
-  "ko": "아파트 갑질에 AI 갑질까지…배달기사 보호법 잇따라",
-  "lang": "ko",
-  "outlet": "파이낸셜뉴스",
-  "url": "https://www.fnnews.com/news/202612171007589462",
-  "section": "ai",
-  "people": [],
-  "flash": false,
-  "official": false,
-  "also": []
- },
- {
-  "id": "51066884f1",
-  "time": "2026-12-17T06:08:48+00:00",
-  "title": "Trump Vetoes Epstein Files Bill",
-  "ko": "Trump Vetoes Epstein Files Bill",
-  "lang": "en",
-  "outlet": "New York Times",
-  "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1oRk9xTmdvbHlZMGV1Q2lIdV9JUDJCWlpWd3RjcXUyQkJ5ZmRsMTBjTjJyLUJmd0dzaGdNbWZGS1BRMnUwM1pfRDdtaVM3RllmTFFRTG80dVd3ZV9JWDB1aXIzZjd1Y05Nc2llbFJHOXNnWURzTFkwUFRn?oc=5",
-  "section": "people",
-  "people": [
-   "트럼프"
-  ],
-  "flash": false,
-  "official": false,
-  "also": [
-   "ABC News",
-   "Al Jazeera",
-   "Forbes",
-   "NBC News"
-  ]
- },
- {
-  "id": "e48682f249",
-  "time": "2026-12-17T06:02:20+00:00",
-  "title": "투자 판단부터 주문까지 AI가 수행…금융사 '투자전략 경쟁' 본격화 [fn마켓워치]",
-  "ko": "투자 판단부터 주문까지 AI가 수행…금융사 '투자전략 경쟁' 본격화 [fn마켓워치]",
-  "lang": "ko",
-  "outlet": "파이낸셜뉴스",
-  "url": "https://www.fnnews.com/news/202612171210248086",
-  "section": "ai",
-  "people": [],
-  "flash": false,
-  "official": false,
-  "also": []
- },
- {
-  "id": "fc92f1be3b",
-  "time": "2026-12-17T05:58:29+00:00",
-  "title": "박세익 \"2027년 코스닥 큰 장 선다…짝수해 사서 홀수해 팔아라\"",
-  "ko": "박세익 \"2027년 코스닥 큰 장 선다…짝수해 사서 홀수해 팔아라\"",
-  "lang": "ko",
-  "outlet": "한국경제",
-  "url": "https://www.hankyung.com/article/202612176512i",
-  "section": "kr",
-  "people": [],
-  "flash": false,
-  "official": false,
-  "also": []
- },
- {
-  "id": "0027d42ebf",
-  "time": "2026-12-17T05:52:57+00:00",
-  "title": "Trump vetoes Epstein files bill minutes before midnight deadline",
-  "ko": "Trump vetoes Epstein files bill minutes before midnight deadline",
-  "lang": "en",
-  "outlet": "CBS News",
-  "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQb3hEUjJvNHpOTjQ2RzhTMnRRMV85el83THAtcng5M3FyUHYzb2xvWTZNU0s5czN6QVNLbmRGemdoazgzZFBNRkNnbmRkdnUzVlpnYmVEdVY2aEVidy1zcEFFY0hKbDFESEtCdFJOQ05MbEROb0VEalFjdnBmUGZfekpMeS1xSEFmOUE?oc=5",
-  "section": "people",
-  "people": [
-   "트럼프"
-  ],
-  "flash": false,
-  "official": false,
-  "also": [
-   "Al Jazeera",
-   "BBC",
-   "CNBC",
-   "Politico"
-  ]
- },
- {
-  "id": "dd455330b0",
-  "time": "2026-12-17T05:50:00+00:00",
-  "title": "Trump vetoes Epstein files bill, rejecting calls for transparency and daring Congress to override",
-  "ko": "Trump vetoes Epstein files bill, rejecting calls for transparency and daring Congress to override",
-  "lang": "en",
-  "outlet": "AP",
-  "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNdTltZ1llUHI3ZkdyQk4tMUpKSWRoWlZYaDNPQ1lXaGFmM21mdEFrcFBqb2NZNTlsTV9oaFpJUkNKZTJyWEpxUkNzZTJVMUgwdzJiSjU2SXF1em1mUDFwYW11aGt1cWNHWHN3VVg2YjVhVTBjZ2dOS25icThaS2RGVWpJNWNlY1NKVkhSY0p6cTdCeFd6RVBkeEJ6aDhGcGM?oc=5",
-  "section": "people",
-  "people": [
-   "트럼프"
-  ],
-  "flash": false,
-  "official": false,
-  "also": [
-   "NPR",
-   "Politico",
-   "Washington Post"
-  ]
- },
- {
-  "id": "f0c1927db9",
-  "time": "2026-12-17T05:47:54+00:00",
-  "title": "'한은 지방이전' 부서장들도 반발... \"논의 즉각 중단해야\"",
-  "ko": "'한은 지방이전' 부서장들도 반발... \"논의 즉각 중단해야\"",
-  "lang": "ko",
-  "outlet": "파이낸셜뉴스",
-  "url": "https://www.fnnews.com/news/202612171434042112",
-  "section": "money",
-  "people": [],
-  "flash": false,
-  "official": false,
-  "also": []
- },
- {
-  "id": "90c22dcd1d",
-  "time": "2026-12-17T05:47:26+00:00",
-  "title": "오세훈 \"'모두의 AI' 정치편향 심각…권력 비호 안돼\"",
-  "ko": "오세훈 \"'모두의 AI' 정치편향 심각…권력 비호 안돼\"",
-  "lang": "ko",
-  "outlet": "파이낸셜뉴스",
-  "url": "https://www.fnnews.com/news/202612171443434929",
-  "section": "ai",
-  "people": [],
-  "flash": false,
-  "official": false,
-  "also": []
- },
- {
-  "id": "228fa60b8d",
-  "time": "2026-12-17T05:41:20+00:00",
-  "title": "트럼프, '엡스타인 파일 투명성법 II' 거부권 행사",
-  "ko": "트럼프, '엡스타인 파일 투명성법 II' 거부권 행사",
-  "lang": "ko",
-  "outlet": "파이낸셜뉴스",
-  "url": "https://www.fnnews.com/news/202612171428387972",
-  "section": "people",
-  "people": [
-   "트럼프"
-  ],
-  "flash": false,
-  "official": false,
-  "also": []
- },
- {
-  "id": "c107203f4a",
-  "time": "2026-12-17T05:38:45+00:00",
-  "title": "美법원, '北구금' 웜비어 유족에 북한 동결 자금 327만달러 지급 판결",
-  "ko": "美법원, '北구금' 웜비어 유족에 북한 동결 자금 327만달러 지급 판결",
-  "lang": "ko",
-  "outlet": "파이낸셜뉴스",
-  "url": "https://www.fnnews.com/news/202612171112336108",
-  "section": "money",
-  "people": [],
-  "flash": false,
-  "official": false,
-  "also": []
- },
- {
-  "id": "a0e30212a0",
-  "time": "2026-12-17T05:38:00+00:00",
-  "title": "Trump Vetoes New Epstein Records Transparency Bill",
-  "ko": "Trump Vetoes New Epstein Records Transparency Bill",
-  "lang": "en",
-  "outlet": "Wall Street Journal",
-  "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1QYlRYNlFjcXlVNTBJaV9EN3J3WjBnOWUycC1fMEt5OEV0TTNsV2F6VHNlbFhuSnZQMDlDTUQ3c0FJT0l6VVMwY2l3TnBlXzdRTTE1Wjh1NF9hTDJ0SHo5UWt0ejhtb190eDIyYktyTEdXeUVkVkNqa2plRUhTQTg?oc=5",
-  "section": "people",
-  "people": [
-   "트럼프"
-  ],
-  "flash": false,
-  "official": false,
-  "also": [
-   "ABC News",
-   "NPR",
-   "New York Times"
-  ]
- },
- {
-  "id": "f938ff2d24",
-  "time": "2026-12-17T05:33:55+00:00",
-  "title": "이선엽 \"반도체 다음은 로봇…美가 중국 막는 곳에 기회 있다\"",
-  "ko": "이선엽 \"반도체 다음은 로봇…美가 중국 막는 곳에 기회 있다\"",
-  "lang": "ko",
-  "outlet": "한국경제",
-  "url": "https://www.hankyung.com/article/202612176426i",
-  "section": "ai",
-  "people": [],
-  "flash": false,
-  "official": false,
-  "also": []
- },
- {
-  "id": "7f1ee08256",
-  "time": "2026-12-17T05:33:00+00:00",
-  "title": "Trump vetoes Epstein files disclosure bill",
-  "ko": "Trump vetoes Epstein files disclosure bill",
-  "lang": "en",
-  "outlet": "Politico",
-  "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNVm16cjFnOG1PTkRhai16TjVuZTR2bjRKeUozTnpaVm01ejhBMTRvcHNibFFfaHg1dXhnRERXZUlSY1l1NFZVd0d1ZzBISXByc3k4YzNfczBXZ1lIUWx4ZF9hdEFDVlhlNGxxcHBSUWY0MUpwNGZJN1M3aHNVNzk4NVBRa0VuQQ?oc=5",
-  "section": "people",
-  "people": [
-   "트럼프"
-  ],
-  "flash": false,
-  "official": false,
-  "also": [
-   "AP",
-   "Axios",
-   "BBC",
-   "CBS News"
-  ]
- },
- {
-  "id": "14e5f9d9b8",
-  "time": "2026-12-17T05:31:03+00:00",
-  "title": "Trump vetoes Epstein bill requiring release of more files",
-  "ko": "Trump vetoes Epstein bill requiring release of more files",
-  "lang": "en",
-  "outlet": "Reuters",
-  "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQNGJ5NzVXNXB3bmw5RTA1a1pyUGRMODBtTWFValJnSGgwQlByM1p0bkJVWDVWd0VpWnJ6U2FZQ2phU3A4TTlzUXZjX0VOcXZMcHdPc2FrSUx4eTk5VGlhQXZDQV9ZTWdYTW5tbGZxTlFKWm45SWFfaUZRQkFEd1ZDLXBhY1BSV1MyWHBmY1dVLUF3Y1R4WVRNSzllT1I3NlB5UDRacjhHREc0UQ?oc=5",
-  "section": "people",
-  "people": [
-   "트럼프"
-  ],
-  "flash": false,
-  "official": false,
-  "also": [
-   "Axios",
-   "BBC",
-   "CNBC",
-   "Politico"
-  ]
- },
- {
-  "id": "7a0f33cb04",
-  "time": "2026-12-17T05:26:09+00:00",
-  "title": "Trump vetoes second Epstein transparency bill",
-  "ko": "Trump vetoes second Epstein transparency bill",
-  "lang": "en",
-  "outlet": "NPR",
-  "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOaE9UWEFXZEVXaXRsRFh1SVllTDBodGdfaWlQREJIX1JfVEhZRnZTUXdOOXpTdlFCQm84eGl4MXV3al9zWTRBdS1JTzBKVXRLQlBMc2NBQnhwcV9KNTI1WWJ6X29meDkwTXFvRmlLQVBCc19tYTlrTmV0N1dFR2ZOYkdBTUY?oc=5",
-  "section": "people",
-  "people": [
-   "트럼프"
-  ],
-  "flash": false,
-  "official": false,
-  "also": [
-   "ABC News",
-   "AP",
-   "Politico",
-   "Wall Street Journal"
-  ]
- },
- {
-  "id": "f9d1ce2dae",
-  "time": "2026-12-17T05:25:42+00:00",
-  "title": "[오후시황] 외국인 5000억 팔자 코스피 오름폭 축소…보험·보안주는 강세",
-  "ko": "[오후시황] 외국인 5000억 팔자 코스피 오름폭 축소…보험·보안주는 강세",
-  "lang": "ko",
-  "outlet": "한국경제",
-  "url": "https://www.hankyung.com/article/202612176302i",
-  "section": "kr",
-  "people": [],
-  "flash": false,
-  "official": false,
-  "also": []
- },
- {
-  "id": "3421212b58",
-  "time": "2026-12-17T05:25:00+00:00",
-  "title": "White House denies Trump changed Taiwan, chips policy in Xi dinner",
-  "ko": "White House denies Trump changed Taiwan, chips policy in Xi dinner",
-  "lang": "en",
-  "outlet": "Washington Post",
-  "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPWjRqeVMzTUg0Wmp0Q01yZklGSXVoSWhFYVAzRV9QazhobnF1aXFxUDFMcUtzMFdhcTZsMnhOZVZ3eHpjbWlvUDBBeUl3SWdoc3ZSSU9SRDJPVG51ZmUzV2x1TEJDWFpmMFY0eWhDNGZSUjlYOUl6UGJUVmdzZ1ZDUG1KRm5FdFIzUm9oamFBeGRwa3BROWljQ2xVNHpzYVBzX0hIUA?oc=5",
-  "section": "people",
-  "people": [
-   "트럼프"
-  ],
-  "flash": false,
-  "official": false,
-  "also": []
- },
- {
-  "id": "4ac967173c",
-  "time": "2026-12-17T05:21:37+00:00",
-  "title": "윤지호 “성장주 쏠림 벗어나라…내년엔 배당·자사주가 투자 키워드”",
-  "ko": "윤지호 “성장주 쏠림 벗어나라…내년엔 배당·자사주가 투자 키워드”",
-  "lang": "ko",
-  "outlet": "한국경제",
-  "url": "https://www.hankyung.com/article/202612176362i",
-  "section": "kr",
-  "people": [],
-  "flash": false,
-  "official": false,
-  "also": []
- },
- {
-  "id": "aea17eeaea",
-  "time": "2026-12-17T05:17:25+00:00",
-  "title": "SpaceX says Musk can gift shares to kids' Trump Accounts after Goldman Sach waiver",
-  "ko": "SpaceX says Musk can gift shares to kids' Trump Accounts after Goldman Sach waiver",
-  "lang": "en",
-  "outlet": "Reuters",
-  "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPejg5NmpQWE16LUo4NmVqaHMwa1hKM21vRXVJUFBMUW44Wk1rZHQ5anFXdTRRYnBvQVZobnNRRjZ0bUNxNG1nUm1uMnYtS1lRbHVHbkxRNUg4RldZSzY0QWlqVUM2b0hfc2p6ZHprWG42RGlwNUpnQUpyLVczdmM3TGRiV24zYUJMdmVTS1ZoY1N6clBXQVczb3ozSko4SjV2VGdqSnRJWnFWOFRleGRFcXZ6WGotWXJqVlZiMnM5YXdJT0RhR2lqbXlqQU1wQQ?oc=5",
-  "section": "people",
-  "people": [
-   "트럼프",
-   "머스크"
-  ],
-  "flash": false,
-  "official": false,
-  "also": []
- },
- {
-  "id": "bca0e4c415",
-  "time": "2026-12-17T05:15:02+00:00",
-  "title": "서울시립대생, AI로 기업 현장 고민 풀었다",
-  "ko": "서울시립대생, AI로 기업 현장 고민 풀었다",
-  "lang": "ko",
-  "outlet": "파이낸셜뉴스",
-  "url": "https://www.fnnews.com/news/202612171413291785",
-  "section": "ai",
-  "people": [],
-  "flash": false,
-  "official": false,
-  "also": []
- },
- {
-  "id": "9ee3335751",
-  "time": "2026-12-17T05:14:56+00:00",
-  "title": "\"엔비디아만으로 1.4조\"…소캠 테마주 이틀연속 강세",
-  "ko": "\"엔비디아만으로 1.4조\"…소캠 테마주 이틀연속 강세",
-  "lang": "ko",
-  "outlet": "한국경제",
-  "url": "https://www.hankyung.com/article/202612176313i",
-  "section": "ai",
-  "people": [],
-  "flash": false,
-  "official": false,
-  "also": []
- },
- {
-  "id": "00acd8da25",
-  "time": "2026-12-17T05:14:42+00:00",
-  "title": "지난해 기업 순익, 반도체 호황에 26% ... 신사업 진출은 '뒷걸음'",
-  "ko": "지난해 기업 순익, 반도체 호황에 26% ... 신사업 진출은 '뒷걸음'",
-  "lang": "ko",
-  "outlet": "파이낸셜뉴스",
-  "url": "https://www.fnnews.com/news/202612171350217442",
-  "section": "ai",
-  "people": [],
-  "flash": false,
-  "official": false,
-  "also": []
- },
- {
-  "id": "0e30bcf9d8",
-  "time": "2026-12-17T05:14:08+00:00",
-  "title": "Trump vetoes Epstein Bill minutes before midnight deadline",
-  "ko": "Trump vetoes Epstein Bill minutes before midnight deadline",
-  "lang": "en",
-  "outlet": "Al Jazeera",
-  "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE04VjEtXzRySHJhbjNSbVlnVGxOVHhPamkyOVVxNVdjcVY2UXBHUm5RV1E4ZmpTVUd3QkZUWkhCZjd2QnpibEdwWjIzTC00MWgxWGdHS29YbmE0RlFzSi1OU1dNS2pUZXNuZTMycjBkMl9RazZE0gF6QVVfeXFMUHVxejY0Vl9hWVh4Yk1pUV83anZLeUlUQVFDOFBDV3oyRWhQS3ZDZkx1Si1PQWhveTRNdzhTeU80NzhvZjhYSnVhN3ZvRXZ1NU9ELWZYRVR3MlVadVJxSGxFYVBNeFFIQmZQeU1WODB4T1RndkxYdVExd2c?oc=5",
-  "section": "people",
-  "people": [
-   "트럼프"
-  ],
-  "flash": false,
-  "official": false,
-  "also": [
-   "BBC",
-   "CBS News",
-   "New York Times"
-  ]
- },
- {
-  "id": "5fdeedf701",
-  "time": "2026-12-17T05:13:55+00:00",
-  "title": "Trump remark that Ukraine doesn't want peace deal 'nonsense', Zelensky says",
-  "ko": "Trump remark that Ukraine doesn't want peace deal 'nonsense', Zelensky says",
-  "lang": "en",
-  "outlet": "BBC",
-  "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBnM2VMUDBGQUFDQVQxZ3ZrRWJBTmYySzNMN2JzRVJLclQxLU1IamR3R0k3WFV1eG50VGpRQ1NWbnJMV1doNVdnMXMtZWhqcFJFY09yb0UxTXNLUGM?oc=5",
-  "section": "people",
-  "people": [
-   "트럼프"
-  ],
-  "flash": false,
-  "official": false,
-  "also": []
- },
- {
-  "id": "1a1a23ee6e",
-  "time": "2026-12-17T05:12:29+00:00",
-  "title": "서학 초고수들, 엔비디아 대거 사들여…앤트로픽은 '팔자'",
-  "ko": "서학 초고수들, 엔비디아 대거 사들여…앤트로픽은 '팔자'",
-  "lang": "ko",
-  "outlet": "한국경제",
-  "url": "https://www.hankyung.com/article/202612176221i",
-  "section": "ai",
-  "people": [],
-  "flash": false,
-  "official": false,
-  "also": []
- },
- {
-  "id": "e4fab3b447",
-  "time": "2026-12-17T05:08:38+00:00",
-  "title": "'1兆 스케일업 펀드' 첫발…스틱, AI 인프라 기술에 베팅 [fn마켓워치]",
-  "ko": "'1兆 스케일업 펀드' 첫발…스틱, AI 인프라 기술에 베팅 [fn마켓워치]",
-  "lang": "ko",
-  "outlet": "파이낸셜뉴스",
-  "url": "https://www.fnnews.com/news/202612171406446007",
-  "section": "ai",
-  "people": [],
-  "flash": false,
-  "official": false,
-  "also": []
- },
- {
-  "id": "b341e7bfd2",
-  "time": "2026-12-17T05:07:15+00:00",
-  "title": "Trump vetoes Epstein files bill minutes before deadline",
-  "ko": "Trump vetoes Epstein files bill minutes before deadline",
-  "lang": "en",
-  "outlet": "BBC",
-  "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0zTldQd1FmQVBTU29GOE9nRFRGWlFHYklhNXdiUjJBVENTQUZFVUNRZXpIRHdQbkkxQXZqUWJYcFpqTnNmQTlQaDBFSlNmUHhIcFRzYURWUzhHX0E?oc=5",
-  "section": "people",
-  "people": [
-   "트럼프"
-  ],
-  "flash": false,
-  "official": false,
-  "also": [
-   "Al Jazeera",
-   "Axios",
-   "CBS News",
-   "CNBC"
-  ]
- },
- {
-  "id": "5036191027",
-  "time": "2026-12-17T05:07:12+00:00",
-  "title": "Trump Vetoes Epstein Files Bill Despite Overwhelming Bipartisan Support",
-  "ko": "Trump Vetoes Epstein Files Bill Despite Overwhelming Bipartisan Support",
-  "lang": "en",
-  "outlet": "Forbes",
-  "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOd2FOa1FQcWdzcmVibVlBcERmN2Zic09aZDZNUEhSZHZ2eDJZRU5McndEMlhMLTZRTFZoaWNkTlZHeUdOY3dyeHBaYzJVM2x2QlNITzFfcmNmN1RzV2hCQWdWNFRzYmpMTjVOc2VTWlpvWTZhNnp3cGFwVWpHMDZKVHVWNEkwakFlcnhPZ2hOUmIzcGhrTHlUN2hTRk8wLWo0NHgwdUZUeGlPcExoT1E?oc=5",
-  "section": "people",
-  "people": [
-   "트럼프"
-  ],
-  "flash": false,
-  "official": false,
-  "also": [
-   "New York Times"
-  ]
- },
- {
-  "id": "0b26a07749",
-  "time": "2026-12-17T05:06:41+00:00",
-  "title": "\"계열사 지원 부담인데...\" 웰컴크레디라인, 달러채 연 8% [fn마켓워치]",
-  "ko": "\"계열사 지원 부담인데...\" 웰컴크레디라인, 달러채 연 8% [fn마켓워치]",
-  "lang": "ko",
-  "outlet": "파이낸셜뉴스",
-  "url": "https://www.fnnews.com/news/202612171241594674",
-  "section": "money",
-  "people": [],
-  "flash": false,
-  "official": false,
-  "also": []
- },
- {
-  "id": "b5d595134a",
-  "time": "2026-12-17T05:02:00+00:00",
-  "title": "강릉시·도교육청, AI과학고 설립 협약…2031년 개교 추진",
-  "ko": "강릉시·도교육청, AI과학고 설립 협약…2031년 개교 추진",
-  "lang": "ko",
-  "outlet": "파이낸셜뉴스",
-  "url": "https://www.fnnews.com/news/202612171358366601",
-  "section": "ai",
-  "people": [],
-  "flash": false,
-  "official": false,
-  "also": []
- },
- {
-  "id": "b6758b64ec",
-  "time": "2026-12-17T04:58:22+00:00",
-  "title": "Trump vetoes 2nd Epstein Files Transparency Act",
-  "ko": "Trump vetoes 2nd Epstein Files Transparency Act",
-  "lang": "en",
-  "outlet": "ABC News",
-  "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQX0I5NkZsYnlIZXhvZXZ5WklQcktjTHhvNGVWaDU0QmtUcWhWSEdBYmZWbm1ZbFpPdGZyWElwYUpyM01TMElPVWpRQTc3OGJoX3FUSjB1ZEhWekdWU3hWYWczVElxNkUxQUliaHNnMEhmQmh4WUNBT1ZoMnhhSkRRUmRrMkk2YUwwejNLclRBTDQxTkxfdVB0ak43dw?oc=5",
-  "section": "people",
-  "people": [
-   "트럼프"
-  ],
-  "flash": false,
-  "official": false,
-  "also": [
-   "NBC News",
-   "NPR",
-   "New York Times",
-   "Wall Street Journal"
-  ]
- },
- {
-  "id": "aad35b639b",
-  "time": "2026-12-17T04:57:30+00:00",
-  "title": "가격 올리는 美 기업, 꺾이지 않는 소비…1월 금리 인상 무게",
-  "ko": "가격 올리는 美 기업, 꺾이지 않는 소비…1월 금리 인상 무게",
-  "lang": "ko",
-  "outlet": "파이낸셜뉴스",
-  "url": "https://www.fnnews.com/news/202612171354301639",
-  "section": "money",
-  "people": [],
-  "flash": false,
-  "official": false,
-  "also": []
- },
- {
-  "id": "f9a156334b",
-  "time": "2026-12-17T04:53:58+00:00",
-  "title": "\"반도체 호황에 빚도 다 갚았다\"…수원시, 사상 첫 본예산 4조 돌파 '채무 제로' 달성",
-  "ko": "\"반도체 호황에 빚도 다 갚았다\"…수원시, 사상 첫 본예산 4조 돌파 '채무 제로' 달성",
-  "lang": "ko",
-  "outlet": "파이낸셜뉴스",
-  "url": "https://www.fnnews.com/news/202612171349355448",
-  "section": "ai",
-  "people": [],
-  "flash": false,
-  "official": false,
-  "also": []
- },
- {
-  "id": "41a19c65b1",
-  "time": "2026-12-17T04:49:57+00:00",
-  "title": "Trump vetoes bill calling for release of more Epstein files",
-  "ko": "Trump vetoes bill calling for release of more Epstein files",
-  "lang": "en",
-  "outlet": "Axios",
-  "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBpSlh2UUhDWjBUaVNydVFQMzUzWV9lU2hpNnR5RG9DMldPVHBZbXdITUdEZjNRZEhOaWxpWHMyTnJhLTdsVXBYUXpOb2d2bGFjX3NTMlBUN19DYTQ5dlpia2dwVnVEbkJPYUl6MmMyWQ?oc=5",
-  "section": "people",
-  "people": [
-   "트럼프"
-  ],
-  "flash": false,
-  "official": false,
-  "also": [
-   "BBC",
-   "CNBC",
-   "Politico",
-   "Reuters"
-  ]
- },
- {
-  "id": "3bda3fe42c",
-  "time": "2026-12-17T04:47:21+00:00",
-  "title": "우리은행도 AI해킹 피해...개인정보 1.4만건 유출(종합)",
-  "ko": "우리은행도 AI해킹 피해...개인정보 1.4만건 유출(종합)",
-  "lang": "ko",
-  "outlet": "파이낸셜뉴스",
-  "url": "https://www.fnnews.com/news/202612171336232133",
-  "section": "ai",
-  "people": [],
   "flash": false,
   "official": false,
   "also": []
