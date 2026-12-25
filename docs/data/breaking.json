@@ -1,5 +1,566 @@
 [
  {
+  "id": "cf1cb5a1ec",
+  "time": "2026-12-25T07:04:17+00:00",
+  "title": "시가총액 2800조 돌파…앤트로픽, 스페이스X 턱밑까지 추격",
+  "ko": "시가총액 2800조 돌파…앤트로픽, 스페이스X 턱밑까지 추격",
+  "lang": "ko",
+  "outlet": "뉴시스",
+  "url": "https://www.newsis.com/view/NISX20261225_0003924024",
+  "section": "ai",
+  "people": [],
+  "flash": false,
+  "official": false,
+  "also": []
+ },
+ {
+  "id": "b611a77348",
+  "time": "2026-12-25T06:51:00+00:00",
+  "title": "\"배당보다 자사주 소각이 100번 낫다\"…주가 상승에 유리한 이유",
+  "ko": "\"배당보다 자사주 소각이 100번 낫다\"…주가 상승에 유리한 이유",
+  "lang": "ko",
+  "outlet": "뉴시스",
+  "url": "https://www.newsis.com/view/NISX20261225_0003923937",
+  "section": "kr",
+  "people": [],
+  "flash": false,
+  "official": false,
+  "also": []
+ },
+ {
+  "id": "8dcfcd4f7d",
+  "time": "2026-12-25T06:45:42+00:00",
+  "title": "‘#NotDeadYet’: Ben Sasse responds to Trump’s graveyard post",
+  "ko": "‘#NotDeadYet’: Ben Sasse responds to Trump’s graveyard post",
+  "lang": "en",
+  "outlet": "Washington Post",
+  "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNUVNYMWtTRVJhWXVCbGp0NTQwSmplT1BJdlYzU0NFejNJYmlsLXJxYXlTd2EwaThuVTNtLUZ0VmtRR1BxRTFjMk5pY25OWUs3SnN2aHJwUUVEM0N5dHItVldTc1Fua19EcHAySWlKVTVoRElXdDFpUThuOTJBQkV1RGk1NU1pVGIySklTNHoyLThidXFDRDk4RE03cHFFSi1iWWl5UXV3?oc=5",
+  "section": "people",
+  "people": [
+   "트럼프"
+  ],
+  "flash": false,
+  "official": false,
+  "also": []
+ },
+ {
+  "id": "6d5d2060f6",
+  "time": "2026-12-25T06:44:45+00:00",
+  "title": "[외환] 원/달러 환율 1,334.1원 보합(15:30 기준가)",
+  "ko": "[외환] 원/달러 환율 1,334.1원 보합(15:30 기준가)",
+  "lang": "ko",
+  "outlet": "연합뉴스",
+  "url": "https://www.yna.co.kr/view/AKR20261225043000002",
+  "section": "money",
+  "people": [],
+  "flash": false,
+  "official": false,
+  "also": []
+ },
+ {
+  "id": "b82c35a1a8",
+  "time": "2026-12-25T06:32:00+00:00",
+  "title": "관세청 세관신고 웹, 'AI 해킹에 뚫렸다...86만명 개인정보 유출 추정",
+  "ko": "관세청 세관신고 웹, 'AI 해킹에 뚫렸다...86만명 개인정보 유출 추정",
+  "lang": "ko",
+  "outlet": "파이낸셜뉴스",
+  "url": "https://www.fnnews.com/news/202612251523402847",
+  "section": "ai",
+  "people": [],
+  "flash": false,
+  "official": false,
+  "also": [
+   "연합뉴스"
+  ]
+ },
+ {
+  "id": "17f3d9d94c",
+  "time": "2026-12-25T06:23:42+00:00",
+  "title": "카카오·제주반도체 둥지 튼 제주첨단단지… 10년 새 고용 88% 늘었다",
+  "ko": "카카오·제주반도체 둥지 튼 제주첨단단지… 10년 새 고용 88% 늘었다",
+  "lang": "ko",
+  "outlet": "파이낸셜뉴스",
+  "url": "https://www.fnnews.com/news/202612251512364391",
+  "section": "ai",
+  "people": [],
+  "flash": false,
+  "official": false,
+  "also": []
+ },
+ {
+  "id": "c0254bc404",
+  "time": "2026-12-25T06:10:42+00:00",
+  "title": "이 대통령, 모두의 AI에 \"잘 키운 모두아이, 열 클로드 안 부럽다\"",
+  "ko": "이 대통령, 모두의 AI에 \"잘 키운 모두아이, 열 클로드 안 부럽다\"",
+  "lang": "ko",
+  "outlet": "뉴시스",
+  "url": "https://www.newsis.com/view/NISX20261225_0003924023",
+  "section": "ai",
+  "people": [],
+  "flash": false,
+  "official": false,
+  "also": []
+ },
+ {
+  "id": "a875180658",
+  "time": "2026-12-25T06:09:28+00:00",
+  "title": "What has Trump said on bill passed by Congress to restrict China's access to AI chips?",
+  "ko": "What has Trump said on bill passed by Congress to restrict China's access to AI chips?",
+  "lang": "en",
+  "outlet": "Reuters",
+  "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOb3BBVmdUQUFIX3NvSWJWbk5PeDhEd2R0Vm5YVHBsNVBhWGZfdjV0UEhqMVJzcW5xZkkxd1ktZ1lDLVlQXzRzOTZqUTFqVng4S3dPUTF5ZENiUXllbGQzOXYxYlIwcXQzYm4xVDJjNEZEUE5Sb0NuVGhHM0kzNy1kaG1kb3Q0VVdKTUxEdUZ3cTl2a2JVelRaOFhVNnNtZkNvSDBaVkhuY0lPMHViY05ZcmJnTktjNlZzeU5tWlpLWWYwaWRMYXJV?oc=5",
+  "section": "ai",
+  "people": [
+   "트럼프"
+  ],
+  "flash": false,
+  "official": false,
+  "also": []
+ },
+ {
+  "id": "4ae7df0897",
+  "time": "2026-12-25T06:08:08+00:00",
+  "title": "관세청 세관신고 웹도 뚫렸다...86만명 개인정보 유출 추정",
+  "ko": "관세청 세관신고 웹도 뚫렸다...86만명 개인정보 유출 추정",
+  "lang": "ko",
+  "outlet": "파이낸셜뉴스",
+  "url": "https://www.fnnews.com/news/202612251502429196",
+  "section": "money",
+  "people": [],
+  "flash": false,
+  "official": false,
+  "also": [
+   "연합뉴스"
+  ]
+ },
+ {
+  "id": "f025ac7262",
+  "time": "2026-12-25T06:00:53+00:00",
+  "title": "'시총 2803조원' 앤트로픽, 상장 후 최고가…스페이스X '11조원' 턱밑 추격",
+  "ko": "'시총 2803조원' 앤트로픽, 상장 후 최고가…스페이스X '11조원' 턱밑 추격",
+  "lang": "ko",
+  "outlet": "한국경제",
+  "url": "https://www.hankyung.com/article/202612252081i",
+  "section": "ai",
+  "people": [],
+  "flash": false,
+  "official": false,
+  "also": []
+ },
+ {
+  "id": "ed9ea000ab",
+  "time": "2026-12-25T06:00:15+00:00",
+  "title": "[속보]관세청 '여행자 세관신고 웹' AI 해킹...86만명 정보 유출 추정",
+  "ko": "[속보]관세청 '여행자 세관신고 웹' AI 해킹...86만명 정보 유출 추정",
+  "lang": "ko",
+  "outlet": "머니투데이",
+  "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1lMDZib1hqSWk2THQwUGhjWTRVdU5Ga3hrWVZnMW5zWlJya3p5Vkd2Z3JmMEo4c0VGMWJCcU0zRTFHVXlSZDNKWkxVdFlud21CQVdvLVNIVWh0N2xuQU5Hc0xtMXA1S05JMWRr0gFwQVVfeXFMTVN3TzhyM0pILXY1a3d2MzBHQjRIUkFjZ2NjQVBFdXh2TWFIMVJEYTFhZXVoQjRMQy1sRnJrSGRyRFY3R3NCbUZ4QUk2aWthdDR6VDk5anFtUFNfRzVIQ2NEZEpQY1RGUE1hMWw3QWJxSg?oc=5",
+  "section": "ai",
+  "people": [],
+  "flash": true,
+  "official": false,
+  "also": [
+   "아시아경제",
+   "연합뉴스",
+   "한국경제"
+  ]
+ },
+ {
+  "id": "4c0ac1eb2d",
+  "time": "2026-12-25T06:00:02+00:00",
+  "title": "돈 냄새 맡자마자 움직인 개미들…한 달 만에 23% 뛰었다 [피지컬AI 증시 밸류체인 대해부下]",
+  "ko": "돈 냄새 맡자마자 움직인 개미들…한 달 만에 23% 뛰었다 [피지컬AI 증시 밸류체인 대해부下]",
+  "lang": "ko",
+  "outlet": "한국경제",
+  "url": "https://www.hankyung.com/article/2026122373096",
+  "section": "ai",
+  "people": [],
+  "flash": false,
+  "official": false,
+  "also": []
+ },
+ {
+  "id": "7741b08a83",
+  "time": "2026-12-25T05:56:30+00:00",
+  "title": "여행자 세관신고 웹 AI해킹…86만명 개인정보 유출 추정",
+  "ko": "여행자 세관신고 웹 AI해킹…86만명 개인정보 유출 추정",
+  "lang": "ko",
+  "outlet": "뉴시스",
+  "url": "https://www.newsis.com/view/NISX20261225_0003924014",
+  "section": "ai",
+  "people": [],
+  "flash": false,
+  "official": false,
+  "also": [
+   "경향신문",
+   "동아일보",
+   "매일경제",
+   "서울경제"
+  ]
+ },
+ {
+  "id": "e8e10db949",
+  "time": "2026-12-25T05:55:00+00:00",
+  "title": "[속보] 관세청 “여행자 세관신고 웹 AI해킹…86만명 정보 유출 추정”",
+  "ko": "[속보] 관세청 “여행자 세관신고 웹 AI해킹…86만명 정보 유출 추정”",
+  "lang": "ko",
+  "outlet": "경향신문",
+  "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0zdmxpRWZIcTZVVjUwVHdWZmJTVWhSZXFtbkVxaElUQWFobDZ0U3FUX004aWlrSl9Hd3h0YVlpU0tINFNVQVJWbGVYV0NVM2ItMnFZbDhJMlg3d9IBX0FVX3lxTE10RWdiN251NUg1QUUxemhwc2FCMnp1SXRNQlR5TVdkY2tpaVYxSF8xZUNvMjVjZFlpRkg3eVdGUHBBYnE5Z0xZOEJVV2xSOVJqM1NvVmw1OTF3ZzZTazZr?oc=5",
+  "section": "ai",
+  "people": [],
+  "flash": true,
+  "official": false,
+  "also": [
+   "뉴시스",
+   "동아일보",
+   "매일경제",
+   "서울경제"
+  ]
+ },
+ {
+  "id": "26699ac45e",
+  "time": "2026-12-25T05:54:05+00:00",
+  "title": "관세청 여행자 세관신고 웹 해킹…86만명 개인정보 유출 추정",
+  "ko": "관세청 여행자 세관신고 웹 해킹…86만명 개인정보 유출 추정",
+  "lang": "ko",
+  "outlet": "연합뉴스",
+  "url": "https://www.yna.co.kr/view/AKR20261225038051002",
+  "section": "money",
+  "people": [],
+  "flash": false,
+  "official": false,
+  "also": [
+   "뉴시스",
+   "파이낸셜뉴스"
+  ]
+ },
+ {
+  "id": "8dc3a6b666",
+  "time": "2026-12-25T05:52:20+00:00",
+  "title": "[속보]관세청도 AI 해킹에 당했다…86만명 세관신고 정보 등 유출",
+  "ko": "[속보]관세청도 AI 해킹에 당했다…86만명 세관신고 정보 등 유출",
+  "lang": "ko",
+  "outlet": "동아일보",
+  "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9rbUFXbzZzX1ZuckhaWG85UHVEdDZmNGJ3N0VwVHd2WFpxZ0xwT3pRb2dsVzExdUZxMU53Rjk0UjRfcDNmTVpNTV9EdEtZYjlhd3VHdlBIR1pRM05qanVEcWNBWjhaSXhsQk5ORjBtTElrNUtFSnfSAWZBVV95cUxNOEtTWUJteXRDcm9sckRKaURtLXhPM3hUM0VKcDFCRVZCV2hNMkV6TFd4YUJTbUE2RHVfdWdTVnZkaF9jenNrMXM0bHdtbFVEYnR1N1FGa18xdXJEcFJEQnl1QS1ldGc?oc=5",
+  "section": "ai",
+  "people": [],
+  "flash": true,
+  "official": false,
+  "also": []
+ },
+ {
+  "id": "228a68f566",
+  "time": "2026-12-25T05:48:56+00:00",
+  "title": "[속보]관세청 \"여행자 세관신고 웹 AI 해킹…86만명 정보 유출 추정\"",
+  "ko": "[속보]관세청 \"여행자 세관신고 웹 AI 해킹…86만명 정보 유출 추정\"",
+  "lang": "ko",
+  "outlet": "아시아경제",
+  "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1WaWdfMjN0aXpXMXVjTHFSX0FOeXVrb3NPYnYzOVpzNVVmRXFRQ2ltd0lEWFFFRnVsSXJyWVdKRGtPcU1RNkp6Q1F0bEtKdktucFprMk9Jbk5Sc3NTcGdqeQ?oc=5",
+  "section": "ai",
+  "people": [],
+  "flash": true,
+  "official": false,
+  "also": [
+   "동아일보",
+   "머니투데이",
+   "연합뉴스",
+   "한국경제"
+  ]
+ },
+ {
+  "id": "e66a2dd230",
+  "time": "2026-12-25T05:48:00+00:00",
+  "title": "[속보] 관세청 \"여행자 세관신고 웹 해킹…86만 명 정보 유출 추정\"",
+  "ko": "[속보] 관세청 \"여행자 세관신고 웹 해킹…86만 명 정보 유출 추정\"",
+  "lang": "ko",
+  "outlet": "연합뉴스",
+  "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE14S19XaC15bWlkaGtsRkVJbHctdDJmYW9adWRSUEJHNEdpMk42eC1fUk5vSVFnMXNVSEViS1hoUUkyazhiNlgtVzZjYzNqVWVHRW5FY3FfRV9FdlBteEtiNjZRdmtySFU?oc=5",
+  "section": "money",
+  "people": [],
+  "flash": true,
+  "official": false,
+  "also": [
+   "머니투데이",
+   "아시아경제",
+   "한국경제"
+  ]
+ },
+ {
+  "id": "3f548bf8c6",
+  "time": "2026-12-25T05:47:55+00:00",
+  "title": "[속보] 관세청 “여행자 세관신고 웹 AI해킹…86만명 정보 유출 추정”",
+  "ko": "[속보] 관세청 “여행자 세관신고 웹 AI해킹…86만명 정보 유출 추정”",
+  "lang": "ko",
+  "outlet": "중앙일보",
+  "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9jT2JQRWRnMkczbXJHODNEZ3Y4YWxlY0QwN0hhb2dRNGZGVkVfQ0NGZUpPZlB5ZzE2TVptakZJMlZhSm9ES3c4NHRYN3o1TzgtOWNkTFRR?oc=5",
+  "section": "ai",
+  "people": [],
+  "flash": true,
+  "official": false,
+  "also": [
+   "경향신문",
+   "뉴시스",
+   "동아일보",
+   "매일경제"
+  ]
+ },
+ {
+  "id": "122c4601ee",
+  "time": "2026-12-25T05:47:00+00:00",
+  "title": "[속보] 관세청 “여행자 세관신고 웹 AI해킹…86만명 정보 유출 추정”",
+  "ko": "[속보] 관세청 “여행자 세관신고 웹 AI해킹…86만명 정보 유출 추정”",
+  "lang": "ko",
+  "outlet": "매일경제",
+  "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1icHhPZUxQbkZGWEM1SkpBTDJ6Ukg2NU11eDFZS1NneHc5cHRsSnRIZi1HM0g2S0FzcC1rZWozcnhPb3QzbkhQeFRib3FhR2VLVFE1Zw?oc=5",
+  "section": "ai",
+  "people": [],
+  "flash": true,
+  "official": false,
+  "also": [
+   "경향신문",
+   "뉴시스",
+   "동아일보",
+   "서울경제"
+  ]
+ },
+ {
+  "id": "3ace84dcff",
+  "time": "2026-12-25T05:47:00+00:00",
+  "title": "[속보]관세청 “여행지 세관신고 웹 AI해킹…86만명 정보 유출 추정”",
+  "ko": "[속보]관세청 “여행지 세관신고 웹 AI해킹…86만명 정보 유출 추정”",
+  "lang": "ko",
+  "outlet": "동아일보",
+  "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE4xNTRLVEdQbnBNV0lmUkJFbVIwMldfUVhpS1RIb0NYOXVONjQ4RTMxR3R3SHFFbE54T2hnZXJsbDF6eFVkVzZ0Y3htbXhrQ3VEMGVweERfbjA5amdDZm9oQlpKVWpiVC1JRFFv0gFmQVVfeXFMTTE2OTRLeXZzenVBUXM5SElkaThYcW41R2dxQklLR3kwUWVVOHRob0l5QW56MEgwS2hka212VC1aZFRGTXBVMC1rdTgzRzRpcy1hUmdZWnluay01cmFVWm1HZW02Q3dR?oc=5",
+  "section": "ai",
+  "people": [],
+  "flash": true,
+  "official": false,
+  "also": [
+   "경향신문",
+   "뉴시스",
+   "매일경제",
+   "서울경제"
+  ]
+ },
+ {
+  "id": "9f251e02fd",
+  "time": "2026-12-25T05:46:59+00:00",
+  "title": "몸값 낮아진 게 되레 약 됐나...코스닥 새내기株 일제히 급등",
+  "ko": "몸값 낮아진 게 되레 약 됐나...코스닥 새내기株 일제히 급등",
+  "lang": "ko",
+  "outlet": "매일경제",
+  "url": "https://www.mk.co.kr/news/stock/12242823",
+  "section": "kr",
+  "people": [],
+  "flash": false,
+  "official": false,
+  "also": []
+ },
+ {
+  "id": "fafdc21b0b",
+  "time": "2026-12-25T05:46:53+00:00",
+  "title": "\"알아서 주식 사줘\" AI 믿고 투자했는데…증권사들만 '함박웃음'",
+  "ko": "\"알아서 주식 사줘\" AI 믿고 투자했는데…증권사들만 '함박웃음'",
+  "lang": "ko",
+  "outlet": "한국경제",
+  "url": "https://www.hankyung.com/article/2026122521567",
+  "section": "ai",
+  "people": [],
+  "flash": false,
+  "official": false,
+  "also": []
+ },
+ {
+  "id": "7c91d897f8",
+  "time": "2026-12-25T05:46:19+00:00",
+  "title": "[속보] 관세청 “여행자 세관신고 웹 AI해킹…86만명 정보 유출 추정”",
+  "ko": "[속보] 관세청 “여행자 세관신고 웹 AI해킹…86만명 정보 유출 추정”",
+  "lang": "ko",
+  "outlet": "서울경제",
+  "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFAyODZfdnllb0hjOFZ3YXgzbk9NalRKcHp3OTVYbDVlSHJZOUljN3Jxck5xUlAzUG5UUlpGQU9pWndXbzRFR3Vnb0UtTURBeHVJQ1HSAVNBVV95cUxQQUtGSzRfMTZLZjlKenhPT3k0QjhWdjJPSXo2YjVTYlotOEFwX2tDSmtOTEtSXzdkYmZCcXI0dl8tSFpJYlBXRzMycnIwRElCM2VxZw?oc=5",
+  "section": "ai",
+  "people": [],
+  "flash": true,
+  "official": false,
+  "also": [
+   "경향신문",
+   "뉴시스",
+   "동아일보",
+   "매일경제"
+  ]
+ },
+ {
+  "id": "c023f8c5e4",
+  "time": "2026-12-25T05:44:45+00:00",
+  "title": "[속보] 관세청 \"여행자 세관신고 웹 AI해킹…86만명 정보 유출 추정\"",
+  "ko": "[속보] 관세청 \"여행자 세관신고 웹 AI해킹…86만명 정보 유출 추정\"",
+  "lang": "ko",
+  "outlet": "한국경제",
+  "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE01MmJqWV9XMC1BQ21rb0RPTGdZc0NEeHdTejRxZnp5QmZnOFhpVzVuVTNDU3lFQjBOaUFjTkplLV9UeU04QktaUGlGcE1UUHRzZEN1TmxaMjNaZw?oc=5",
+  "section": "ai",
+  "people": [],
+  "flash": true,
+  "official": false,
+  "also": [
+   "경향신문",
+   "뉴시스",
+   "동아일보",
+   "매일경제"
+  ]
+ },
+ {
+  "id": "5409a72723",
+  "time": "2026-12-25T05:43:20+00:00",
+  "title": "[속보] 관세청 \"여행자 세관신고 웹 AI해킹…86만명 정보 유출 추정\"",
+  "ko": "[속보] 관세청 \"여행자 세관신고 웹 AI해킹…86만명 정보 유출 추정\"",
+  "lang": "ko",
+  "outlet": "연합뉴스",
+  "url": "https://www.yna.co.kr/view/AKR20261225038000002",
+  "section": "ai",
+  "people": [],
+  "flash": true,
+  "official": false,
+  "also": [
+   "경향신문",
+   "뉴시스",
+   "동아일보",
+   "매일경제"
+  ]
+ },
+ {
+  "id": "7e1703bdce",
+  "time": "2026-12-25T05:20:34+00:00",
+  "title": "李대통령 \"잘 키우면 열 끌로드 안부럽다\"…'모두의AI' 독려",
+  "ko": "李대통령 \"잘 키우면 열 끌로드 안부럽다\"…'모두의AI' 독려",
+  "lang": "ko",
+  "outlet": "연합뉴스",
+  "url": "https://www.yna.co.kr/view/AKR20261225036800001",
+  "section": "ai",
+  "people": [],
+  "flash": false,
+  "official": false,
+  "also": []
+ },
+ {
+  "id": "c639cb0eb3",
+  "time": "2026-12-25T05:10:59+00:00",
+  "title": "엔화, 일본 시장 개입 경계감에 1달러=161엔대 후반 추이",
+  "ko": "엔화, 일본 시장 개입 경계감에 1달러=161엔대 후반 추이",
+  "lang": "ko",
+  "outlet": "뉴시스",
+  "url": "https://www.newsis.com/view/NISX20261225_0003924004",
+  "section": "money",
+  "people": [],
+  "flash": false,
+  "official": false,
+  "also": []
+ },
+ {
+  "id": "d54c53fe9c",
+  "time": "2026-12-25T05:06:03+00:00",
+  "title": "China accuses US of ‘weaponising’ trade as Trump to sign chip export bill",
+  "ko": "China accuses US of ‘weaponising’ trade as Trump to sign chip export bill",
+  "lang": "en",
+  "outlet": "Al Jazeera",
+  "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPUWRkc3p0bmRnLVNJU1E3VHA2eDRoVHBKYXdiTlp6dWxrSmtPLUdUTVp6ZG9FVG5XVkt2b2d0ZEU0STRIb1JWV1U4aTF1OG1vZUFweUI5RVBWWDNna1o0TFdUcm1ySERJNWdRUFVuSm5UUEFPWUF5em1jLUlXdkdEQ21sT1RWWVZDdnVYNzBqUzhhZWFrc2l3WE1USVZMaUxYM1MzWGVuUHBZdHNZdGpRTnU5SdIBuAFBVV95cUxNdFhfQVFtUVNnME9YYlJRUHZnSXBuU0RpR1pPOVlQN01SclpNTlVYMmlpQ0ZTOHhMV2c3MC16aWhLOEtoaWhlUVJScjEyaE1QYW93c24tVEFaRUltQ0FHXzNPUXhXX25nZGw0SHVSNUN2Mm9CdFhsdDVBZzExcHU2VHJBb0ZDdHF2cE9kUHNvMGVCZnZpYUhETnFLbzd6ZjFjaTZlUlpsMU80SVNEaG1MYjhILUlJYk9t?oc=5",
+  "section": "ai",
+  "people": [
+   "트럼프"
+  ],
+  "flash": false,
+  "official": false,
+  "also": []
+ },
+ {
+  "id": "814fe6e11a",
+  "time": "2026-12-25T05:00:00+00:00",
+  "title": "'정승일號' SK이노베이션, 정유·배터리 사업 재편…성장축은 'AI 전력'",
+  "ko": "'정승일號' SK이노베이션, 정유·배터리 사업 재편…성장축은 'AI 전력'",
+  "lang": "ko",
+  "outlet": "뉴시스",
+  "url": "https://www.newsis.com/view/NISX20261224_0003923472",
+  "section": "ai",
+  "people": [],
+  "flash": false,
+  "official": false,
+  "also": []
+ },
+ {
+  "id": "1494b18692",
+  "time": "2026-12-25T04:45:56+00:00",
+  "title": "안양 공공시설 5곳 '우수 아동친화공간' 인증…우수등급",
+  "ko": "안양 공공시설 5곳 '우수 아동친화공간' 인증…우수등급",
+  "lang": "ko",
+  "outlet": "뉴시스",
+  "url": "https://www.newsis.com/view/NISX20261225_0003923983",
+  "section": "kr",
+  "people": [],
+  "flash": false,
+  "official": false,
+  "also": []
+ },
+ {
+  "id": "56185f18d0",
+  "time": "2026-12-25T04:31:11+00:00",
+  "title": "포항시, 경북 AX 성과공유회…우수 AI 솔루션 사례 확산",
+  "ko": "포항시, 경북 AX 성과공유회…우수 AI 솔루션 사례 확산",
+  "lang": "ko",
+  "outlet": "뉴시스",
+  "url": "https://www.newsis.com/view/NISX20261225_0003923980",
+  "section": "ai",
+  "people": [],
+  "flash": false,
+  "official": false,
+  "also": []
+ },
+ {
+  "id": "ada0a7a404",
+  "time": "2026-12-25T04:26:12+00:00",
+  "title": "로봇산업 기대감에…현대차 주가 20% ‘껑충’ [이주의 Bull기둥]",
+  "ko": "로봇산업 기대감에…현대차 주가 20% ‘껑충’ [이주의 Bull기둥]",
+  "lang": "ko",
+  "outlet": "매일경제",
+  "url": "https://www.mk.co.kr/news/stock/12242782",
+  "section": "kr",
+  "people": [],
+  "flash": false,
+  "official": false,
+  "also": []
+ },
+ {
+  "id": "da40176e75",
+  "time": "2026-12-25T04:21:36+00:00",
+  "title": "Trump signals selective China chip curbs where only ‘elite’ tech is off limits",
+  "ko": "Trump signals selective China chip curbs where only ‘elite’ tech is off limits",
+  "lang": "en",
+  "outlet": "South China Morning Post",
+  "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPNWRxQ24xeU9BZkIwbGR2LWtJUUEwck93dVgybENNNm9Ib0hoSnZySWx2ZGhUZ1RwemVYa0Z3cUZkOUlldzZlYjFfbGVDN2ZiRjhKNlBma3NhdnNwenVhNC1IS2tySGJUaTB0ZXNyeWJlQno5MEcyNTlFdWxOejVrY2JvRlVNMk00MTJpQjlnbWFJYUpBZkZycjhYZFdXVEJ2SWhfNVluZWJIaEdObFotcmMtTzJPLU9xT2ZrVlhCNVNsbzBDbUJB0gHHAUFVX3lxTE14N0FzOHJjMkJvbW1fby1CQlNveGtQbGVSdktfbUhTS0d1bWRpaDNWWHhWU2wxU0NMU2dYOVF1MldKTktuYjduVm1NdjYtWEVsNi1RcmVCUmw1UENVa3J3MW1sVE0weDhtT0tQcW5rZGVjYXNRZGR4NHljZTdrZlpRTWpaZHc4QXRESGw4blNLLXRWSnNvc2FhdzVXeUZWN2x5bENIel9BcHEwU3JzNF9rODdTTGM2a2tMQl9laUVVLWRBRnhXM2s?oc=5",
+  "section": "ai",
+  "people": [
+   "트럼프"
+  ],
+  "flash": false,
+  "official": false,
+  "also": []
+ },
+ {
+  "id": "c9fca38c72",
+  "time": "2026-12-25T04:15:44+00:00",
+  "title": "[속보] 트럼프 “시진핑과 만찬서 대",
+  "ko": "[속보] 트럼프 “시진핑과 만찬서 대",
+  "lang": "ko",
+  "outlet": "이투데이",
+  "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFAtMGxpcnFsZ0FHc0VCSlB4WXEzWWJJRGtlZ1NPbnM0VGtaLXhEbE9xbWI2S0p6bTM4bGR4czVGeVBXMmxac21CcURld242NnVVclpsYVRtT3NRYXNmbU80NEttY2FlYzND?oc=5",
+  "section": "people",
+  "people": [
+   "트럼프",
+   "시진핑"
+  ],
+  "flash": true,
+  "official": false,
+  "also": []
+ },
+ {
   "id": "690270a5fa",
   "time": "2026-12-25T00:52:28+00:00",
   "title": "오산 '운암뜰 AI시티' 책임 공방…전·현직 시장 정면충돌",
@@ -5630,549 +6191,5 @@
   "also": [
    "뉴시스"
   ]
- },
- {
-  "id": "46d581bea4",
-  "time": "2026-12-23T19:32:00+00:00",
-  "title": "Oil price falls after Trump says no immediate plans for strikes on Iran",
-  "ko": "Oil price falls after Trump says no immediate plans for strikes on Iran",
-  "lang": "en",
-  "outlet": "The Guardian",
-  "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPak1qRkNiY2VGWE5YV0FuNzE5Y3M4dUlKNmxsQXpTa1phajhjRk1hN09BZFVTOVZyRGlYSFE5TGdhaEs2VGpwNWFyTndHaXZYSHp0c3prN2pqR1M4MC1nLWtNZ3dMeHo4SDRMM196QXowNTIyZEdFZGVrTk0zWDB5MmVXVkRKbm5MWktHbDBxNXZSUWRZNGlxOGVvTQ?oc=5",
-  "section": "money",
-  "people": [
-   "트럼프"
-  ],
-  "flash": false,
-  "official": false,
-  "also": []
- },
- {
-  "id": "e50fdb762c",
-  "time": "2026-12-23T19:30:55+00:00",
-  "title": "Trump Family’s Emirati Business Partner Accused of Getting a Leg Up in Fight for Venezuelan Gold Mine",
-  "ko": "Trump Family’s Emirati Business Partner Accused of Getting a Leg Up in Fight for Venezuelan Gold Mine",
-  "lang": "en",
-  "outlet": "Wall Street Journal",
-  "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPaEZ3bXlTWWpsWDVRdFJ2OUE2T3hsbUFIVnozSVpOUE1XajZiNURLRWdHWVNwZTFWSjNkaXBWVmFyZjlBVkFuMnlhZklvZmFZWng3OEZubUJaRkROSElHdGxUSjVrVHRNQ1JScEt2M0g3Uzl5dncwTDdJY255UklaM0FQVVlFWjhOTWFmWXpqSWN5LWdWVTFKX2NDR3hvQkF2UXJZRnRSdmRyOC1qYzZEOVRvZUM1Y05xNkpGWUcxbl9LZjhPdGNHVFVWUEFlMExBampNTjVVUUcwanBw?oc=5",
-  "section": "money",
-  "people": [
-   "트럼프"
-  ],
-  "flash": false,
-  "official": false,
-  "also": []
- },
- {
-  "id": "45ce00fca7",
-  "time": "2026-12-23T19:28:50+00:00",
-  "title": "Exclusive: Zelensky says he warned Trump hours before massive Russian attack",
-  "ko": "Exclusive: Zelensky says he warned Trump hours before massive Russian attack",
-  "lang": "en",
-  "outlet": "Axios",
-  "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNRUZFRjZOMHY0VU5PT0xxTnFlT0lCcHM5TmY1cnhqczNZVDZoRTNicVJnRDBEWjFmTHBMNHdUaXp3dV9kWS1pcnRzcnlrWktwY3dSRHJJN1lXc1BRbGNyYml6QlRqblRyRGZtZW5hcDBTaVdvdU9nZEdPNXFPdHFMa096LUxhUQ?oc=5",
-  "section": "people",
-  "people": [
-   "트럼프"
-  ],
-  "flash": false,
-  "official": false,
-  "also": []
- },
- {
-  "id": "cf06058257",
-  "time": "2026-12-23T19:28:30+00:00",
-  "title": "Investors backed by powerful UAE royal divest from Trump crypto firm",
-  "ko": "Investors backed by powerful UAE royal divest from Trump crypto firm",
-  "lang": "en",
-  "outlet": "Financial Times",
-  "url": "https://www.ft.com/content/8d630fc6-82a7-46a0-a423-4555eec0fc28?syn-25a6b1a6=1",
-  "section": "crypto",
-  "people": [
-   "트럼프"
-  ],
-  "flash": false,
-  "official": false,
-  "also": []
- },
- {
-  "id": "589e988e4d",
-  "time": "2026-12-23T19:28:14+00:00",
-  "title": "Trump to sign first farm bill since 2018, issue order on food stamps",
-  "ko": "Trump to sign first farm bill since 2018, issue order on food stamps",
-  "lang": "en",
-  "outlet": "Reuters",
-  "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPeDVZVVBzbW5oZmR1d0RLVExBSDlhQ0ZESXlMYm1fMzQ3QWZKdWFSb3RaNjV2VWhMZnJ0a1o5Sjc4S0xhdnZob2RTYTkwNUYxdGx5cUdKeElUVjNhaVFRYUgyTEY4YzFqMmt1N3hyRWVsR3pJbnpHVWZTQXFGb1V3MzU5LXZZbEtEcWdlS3Q4a0w4UGFMR2ZNNkRnb0xtd1B3WnlF?oc=5",
-  "section": "people",
-  "people": [
-   "트럼프"
-  ],
-  "flash": false,
-  "official": false,
-  "also": []
- },
- {
-  "id": "d2fec1ebb8",
-  "time": "2026-12-23T19:25:00+00:00",
-  "title": "Federal judge halts Trump administration’s plan to deport thousands of Somali refugees",
-  "ko": "Federal judge halts Trump administration’s plan to deport thousands of Somali refugees",
-  "lang": "en",
-  "outlet": "AP",
-  "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQbTRtdTZmaEh2MEFaRUJ3NXMzYXFLZ3liNVdNQUVJUjVESXJob0IwVzVNZjA0akFFUUJlUnpUODBDUk9fdG5BOW1tTHR6ZmM2Rm5QdHdRLVY4ODhPY1BVTkZrWVlCWVRtb2xhQmduTHpFbW9oRGw1SV9MZXVLNTRvTlBGLXpES2RURHFsSXBiZmVzSmhGb09yWTMxaURBa1NaQ1E?oc=5",
-  "section": "people",
-  "people": [
-   "트럼프"
-  ],
-  "flash": false,
-  "official": false,
-  "also": [
-   "Al Jazeera",
-   "CBS News",
-   "Washington Post"
-  ]
- },
- {
-  "id": "63ae0bc344",
-  "time": "2026-12-23T19:14:57+00:00",
-  "title": "Opinion | Trump’s Move to Buy Red Cross Headquarters",
-  "ko": "Opinion | Trump’s Move to Buy Red Cross Headquarters",
-  "lang": "en",
-  "outlet": "New York Times",
-  "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE91QXQ0QTRJUTliYlMyOEk0d0gydVd5cmRsUmdLa2pIQVQ4Z3laYVlHd3l1bXI5dWJLbFRrbGxfWTVWRWJ0V0N1ZGNDVXM1V0RpX0R0MXBLTmxaMVRiOVZUNkVPSFVJLUs0NDBSMlRHRi1sZWhwaHlDQmp5WQ?oc=5",
-  "section": "people",
-  "people": [
-   "트럼프"
-  ],
-  "flash": false,
-  "official": false,
-  "also": [
-   "Wall Street Journal"
-  ]
- },
- {
-  "id": "e8e61c6f81",
-  "time": "2026-12-23T18:59:55+00:00",
-  "title": "US judge temporarily blocks Trump effort to deport Somali refugees",
-  "ko": "US judge temporarily blocks Trump effort to deport Somali refugees",
-  "lang": "en",
-  "outlet": "Reuters",
-  "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQS0t1S3dFQm4xQ01WMkhqRWhrbTdqY3JxMHViN3R6Mk1sUkdsbFpOV0lQdDlDSlF4UjNTdGdwSW1odDBPcnRiT2dOTFF5bW50UlVjZktVYmZYYkxTdm1wSmJOV0dweWk0ZWFVWjhHMkRBSUZ5RmtTRVBOSzhxb3R5MlpBa092aXdKaTNRSkRXcFFHLUdLc0xxSHpZR3ZLVjlDVXFCU2h6eGM?oc=5",
-  "section": "people",
-  "people": [
-   "트럼프"
-  ],
-  "flash": false,
-  "official": false,
-  "also": []
- },
- {
-  "id": "c29121198d",
-  "time": "2026-12-23T18:47:59+00:00",
-  "title": "What we know about the sale of Red Cross headquarters to the Trump library foundation",
-  "ko": "What we know about the sale of Red Cross headquarters to the Trump library foundation",
-  "lang": "en",
-  "outlet": "BBC",
-  "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5mUjRJWXJfc2tqMkp6OTlpWnd3cmFscW5DM3EwY3ZYdGhQY19BZndSeXdsWG1ZM3JmVE1IWjN4WWQwV3hWR2VjMUVGVXlTelRoSEgyWVBNSVk0d2c?oc=5",
-  "section": "people",
-  "people": [
-   "트럼프"
-  ],
-  "flash": false,
-  "official": false,
-  "also": []
- },
- {
-  "id": "5fe743b036",
-  "time": "2026-12-23T18:45:52+00:00",
-  "title": "세네갈, IMF서 20억 달러 구제금융 확보…채무 재조정 추진",
-  "ko": "세네갈, IMF서 20억 달러 구제금융 확보…채무 재조정 추진",
-  "lang": "ko",
-  "outlet": "연합뉴스",
-  "url": "https://www.yna.co.kr/view/AKR20261224003400099",
-  "section": "money",
-  "people": [],
-  "flash": false,
-  "official": false,
-  "also": []
- },
- {
-  "id": "c6f50551bc",
-  "time": "2026-12-23T18:40:00+00:00",
-  "title": "Lawmakers urge Trump to approve federal backing for investment in Syria",
-  "ko": "Lawmakers urge Trump to approve federal backing for investment in Syria",
-  "lang": "en",
-  "outlet": "The Hill",
-  "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPWmJWWDVCRUNjM3hFSjQ0Z2xTUjd4T0FOaEpJSGh3bnpVM2piZHRjX2p5NThtSWI5bHFEY3l2VWdYbVNENEtlZ29rUDcwWlBhbmFNRVVTUlZvUEMyWXM0WUYxTy1vWXE0ZE13TDBTYWNNdlYyZi1QZ1VLNG5jb2Z0dVdodm9wd3JuOTY0dDREak9QaW85WUgtSUdB0gGfAUFVX3lxTFA2T2gxelFaMTFOOG00R0FXZzZ0NDhrSE4zakFyZG5zZmgtTGNjTGN2b1BXb0dTQWFPejlUS3V6REtHT1hOdHl0VmVUV1ZIVEdUWVpId2JjYzZsZmNhM1p1Y0R1OTFQMUxyc3dzSlhDTnpNMmVYek9SUWVTeldGM2FjYTdNODFKb0FVYTBUa0NRMkRuemt0aTR3N3MyQ0QwWQ?oc=5",
-  "section": "people",
-  "people": [
-   "트럼프"
-  ],
-  "flash": false,
-  "official": false,
-  "also": []
- },
- {
-  "id": "f0e676be43",
-  "time": "2026-12-23T18:37:19+00:00",
-  "title": "실리콘밸리 VC 앤드리슨 호로위츠, 음란 AI 업체들에 대규모 투자",
-  "ko": "실리콘밸리 VC 앤드리슨 호로위츠, 음란 AI 업체들에 대규모 투자",
-  "lang": "ko",
-  "outlet": "파이낸셜뉴스",
-  "url": "https://www.fnnews.com/news/202612240329245140",
-  "section": "ai",
-  "people": [],
-  "flash": false,
-  "official": false,
-  "also": []
- },
- {
-  "id": "24ab9feacd",
-  "time": "2026-12-23T18:32:39+00:00",
-  "title": "The Guardian view on US threats to Havana: Trump wants an easy win. Cubans are likely to lose either way | Editorial",
-  "ko": "The Guardian view on US threats to Havana: Trump wants an easy win. Cubans are likely to lose either way | Editorial",
-  "lang": "en",
-  "outlet": "The Guardian",
-  "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQOTZSTXpqdXZzeHpubk5MLWJFeUVjUnV1TkxRWFhUanVVaVRzekU1WWZpcFI4QlFCQjFjTlRqbXpvMEVOUGtja3A3ZUVpbFIzY2p5RjJEY3k0a3FxTktJZTI2N0lvU1dwTWMza2dXS3dQdHY3X0VvSk5pRDctZ1R0NURTQUFydGU4S2dLdzVYbmxCblk0NlNjeTNlMjVvOTFkbDRXNkhsWnZxUGZQUXNsUldLMGt2eElNc3ZqX0YxRWlvdFljbW40NnFkR0FtWDhsUTJieDB3OUVTb2c0R1czT2Q0NDQxZ0ljZllOQ0FJalZuLUhGTkFR?oc=5",
-  "section": "people",
-  "people": [
-   "트럼프"
-  ],
-  "flash": false,
-  "official": false,
-  "also": []
- },
- {
-  "id": "420bc7e9af",
-  "time": "2026-12-23T16:35:00+00:00",
-  "title": "The AI investment boom drove the economy in 2026. Is it running out of steam?",
-  "ko": "The AI investment boom drove the economy in 2026. Is it running out of steam?",
-  "lang": "en",
-  "outlet": "MarketWatch",
-  "url": "https://www.marketwatch.com/story/the-ai-investment-boom-drove-the-economy-in-2026-is-it-running-out-of-steam-c8f7725c?mod=mw_rss_topstories",
-  "section": "ai",
-  "people": [],
-  "flash": false,
-  "official": false,
-  "also": []
- },
- {
-  "id": "bf4f5e9c76",
-  "time": "2026-12-23T16:13:00+00:00",
-  "title": "Eisenkot meeting shows Trump ready to move on from Netanyahu",
-  "ko": "Eisenkot meeting shows Trump ready to move on from Netanyahu",
-  "lang": "en",
-  "outlet": "The Guardian",
-  "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPdHRTbG8zOFViN1ZwRFdBOThhdngtaTJMNGRxdk1RVXl0UUNpWEZSbUdZQzAwcGkxN3RtU0FSU0hseDBUdzJKOXhFb001c1lRMmFwYmtIVkVDaV9QT295aEpkeTlLU1pidVROYmpaNEZ6WW9yOHl6aTJfMlVCVk80OTFTbXp3anlwQWZGLU4yZDhoVXA0N2RZT3VPWWR1Zw?oc=5",
-  "section": "people",
-  "people": [
-   "트럼프"
-  ],
-  "flash": false,
-  "official": false,
-  "also": []
- },
- {
-  "id": "8131ad2e57",
-  "time": "2026-12-23T16:10:39+00:00",
-  "title": "After Eisenkot talks, Trump puts Israeli withdrawal from Syria on the table",
-  "ko": "After Eisenkot talks, Trump puts Israeli withdrawal from Syria on the table",
-  "lang": "en",
-  "outlet": "Al Jazeera",
-  "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNYl9HamVEa01jeGVpR2JYRzBiXzRQVFViaFEwZlg1b2xvUENmWjdNVXU3SUNULTdlRUdOOUxVbGxrbDQ1T01hNmkwd1IteWNTSFAyT2FPSEpZODdGMk1LWElaYjdTX05uYkxnLTlCZ19Qb3BSVTRUWFNtOGlBOGU5Um5NUmlqc2hScmFOdmRvWE9PeE03alU5b1FhM2lfb0JaRnBGU0tvZW1Kel9NXzMtWkR5MzNUbFXSAbwBQVVfeXFMTzV3eGZxWlFwZHhZYUhjQVItNnF3LUxyZ3lRM1Y0aG81VFlhalhOZ09RdktzOF9jelVjTEZmclkxRkJEbW5QVUZoT3FMQlVQX1M2NnhISzFwdEJPbWFHMU1ENFRQbTNtTk5PNy1fcGJkbW9WOE5heVV6bXNac1ZWTElPU2Z6aHVEUEU5emEzM1czVVNGZHFUVmE4b1VnTHNHUS1NRGwyc25nX1RzREpkZWgtcTVGdm5DTW9Ma1I?oc=5",
-  "section": "people",
-  "people": [
-   "트럼프"
-  ],
-  "flash": false,
-  "official": false,
-  "also": []
- },
- {
-  "id": "4f72497e6c",
-  "time": "2026-12-23T16:00:01+00:00",
-  "title": "[사이테크+] \"AI가 만들어낸 가짜 논문, 진짜 과학 논문에 다수 인용돼\"",
-  "ko": "[사이테크+] \"AI가 만들어낸 가짜 논문, 진짜 과학 논문에 다수 인용돼\"",
-  "lang": "ko",
-  "outlet": "연합뉴스",
-  "url": "https://www.yna.co.kr/view/AKR20261223084500009",
-  "section": "ai",
-  "people": [],
-  "flash": false,
-  "official": false,
-  "also": []
- },
- {
-  "id": "740789308c",
-  "time": "2026-12-23T16:00:00+00:00",
-  "title": "반도체 있어도 전기가 없다…美 발목 잡은 '전력난', 한국엔 기회?",
-  "ko": "반도체 있어도 전기가 없다…美 발목 잡은 '전력난', 한국엔 기회?",
-  "lang": "ko",
-  "outlet": "뉴시스",
-  "url": "https://www.newsis.com/view/NISX20261223_0003920699",
-  "section": "ai",
-  "people": [],
-  "flash": false,
-  "official": false,
-  "also": []
- },
- {
-  "id": "3f4e108c38",
-  "time": "2026-12-23T15:54:00+00:00",
-  "title": "Former pro-MAGA UFC star calls for Trump impeachment",
-  "ko": "Former pro-MAGA UFC star calls for Trump impeachment",
-  "lang": "en",
-  "outlet": "The Hill",
-  "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOT3Jsd21FdUxNMnRLSlVHbmVRRzVNUXlFcmU3SmtaMEJWbjJzZEJLZDlUUmQtekVtMmFYa2o5NVlhWHdmeF9NY2lBYjkwU3RHeTVESmJCQ1h5aUJGZ25DWlg0SjBvS2VPc3RoYTZDTHlNQVFoajRwcFNUbndrZ1Q0Z3JtZldrZGhtNkJBR3U2dVhEQdIBlwFBVV95cUxNMzdYQzlVVXoxekM5RlZIT2hyTGYzazFwNkdPT1lBVmxDdHFKWk5kdzV5Rk1TekdldXR3b0hqVldxSmdlTXVGQTVET0FCNy10ZjhiSjR3N1FBWUdIMlRaM1A5czAtRElxZ3JhdURQS1IzUGhWU3g0blJ4X184QXA1ZGFPYTV5UWdzUmhWaXJyQ2tkX1l1RUpV?oc=5",
-  "section": "people",
-  "people": [
-   "트럼프"
-  ],
-  "flash": false,
-  "official": false,
-  "also": []
- },
- {
-  "id": "6e7a2edf1b",
-  "time": "2026-12-23T15:49:00+00:00",
-  "title": "Trump wants to pay married stay-at-home parents. The average subsidy is $8,280 per child",
-  "ko": "Trump wants to pay married stay-at-home parents. The average subsidy is $8,280 per child",
-  "lang": "en",
-  "outlet": "Fortune",
-  "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNRm5wWkFHczBEQXlIMUhiOUt5VDBHWVFXWlVucklvYTdBRDVFN0NqWU1PWmFPTEhZa0kwZXp2UW1HU29kSDVCVDNoMjliMmhkUUpIWEkzUGJCZi1qcV9VODdNeWh3OW0yN2JtVFE5ZFgtMC1WMklBS3dNWjlaNHlXa1RoNmxCLS1MeGt3cA?oc=5",
-  "section": "people",
-  "people": [
-   "트럼프"
-  ],
-  "flash": false,
-  "official": false,
-  "also": []
- },
- {
-  "id": "6ce0183076",
-  "time": "2026-12-23T15:43:00+00:00",
-  "title": "A Trump Account could make your kid a millionaire—but financial experts warn of a catch",
-  "ko": "A Trump Account could make your kid a millionaire—but financial experts warn of a catch",
-  "lang": "en",
-  "outlet": "Fortune",
-  "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNb1V6NllxMDYwWjFFWm4xcDNXZS1QUkdaT3p0eXByUFVOT1NrXzl0QnJiakMyZk81U3ozYXJmR1MwWi14VF91OUt2UDBjNjZ6b201SXZRVkVLR3RCRUgtZERGdEQ4Z2k0MVBuUEpkT001bHlPMUJORGtxWGRVR1lhUnhiajZLb2hMMnBzRVgtaDh2ZlNVSml1N2t2WXZyUQ?oc=5",
-  "section": "people",
-  "people": [
-   "트럼프"
-  ],
-  "flash": false,
-  "official": false,
-  "also": []
- },
- {
-  "id": "f2f4ec842f",
-  "time": "2026-12-23T15:30:00+00:00",
-  "title": "\"엔비디아 사태는 시작일 뿐\"…미·중 AI 패권 경쟁 전면전 가나",
-  "ko": "\"엔비디아 사태는 시작일 뿐\"…미·중 AI 패권 경쟁 전면전 가나",
-  "lang": "ko",
-  "outlet": "뉴시스",
-  "url": "https://www.newsis.com/view/NISX20261223_0003921379",
-  "section": "ai",
-  "people": [],
-  "flash": false,
-  "official": false,
-  "also": []
- },
- {
-  "id": "90c306e85b",
-  "time": "2026-12-23T15:28:28+00:00",
-  "title": "Firm Backed by Emirati Royal Pulls Investment With Trump Family Crypto Firm",
-  "ko": "Firm Backed by Emirati Royal Pulls Investment With Trump Family Crypto Firm",
-  "lang": "en",
-  "outlet": "New York Times",
-  "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQbGdRSVhUWUhyeEN5SEFIbm5YVWVydDlNNkR4b09NWFdvbThVVGRndS12OUVCdnUwTWlubkhYMzNmc0g0NEFlN1Z2TnNDQUtBUjBJMERZMFBWMGEtZGxWLUVNbGZrR0JUdXpSWFJkZ2ZQcDJSWE55Nl9kMU44M3VlVm51NkJxeUZHcE9nXw?oc=5",
-  "section": "crypto",
-  "people": [
-   "트럼프"
-  ],
-  "flash": false,
-  "official": false,
-  "also": []
- },
- {
-  "id": "04ad712c8e",
-  "time": "2026-12-23T15:24:27+00:00",
-  "title": "Jamie Raskin tells Trump-aligned lobbyists and lawyers to preserve their records as probe takes shape",
-  "ko": "Jamie Raskin tells Trump-aligned lobbyists and lawyers to preserve their records as probe takes shape",
-  "lang": "en",
-  "outlet": "NBC News",
-  "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPVEVTSk1BTWZ1X24xQktsVzdIc0o3ZUhBNHQzMERhVE5qMmZObkh3clBINlhnMGlJejlQdUtIUHB5LUJQZGY3Y1JhN3VNU3RYX0lMc1FuREJydHlfUzZnWlNkSzNNbWZCV1J1MmhZMnpCSjlqUkRVVm9aa0owNDJFT0hvRDhDeXdUNjlHNEc0RTlyRDZIUXE0V1NxeWNtMk5naThwMGJPTTRGVkJNdHdDX2Qwdi1CZTFVX3JacUFFZk8?oc=5",
-  "section": "people",
-  "people": [
-   "트럼프"
-  ],
-  "flash": false,
-  "official": false,
-  "also": []
- },
- {
-  "id": "ee1c13c994",
-  "time": "2026-12-23T15:19:11+00:00",
-  "title": "\"中, 美 반도체 수출통제 강화에 희토류 전면 금수·역외 통제 보복 검토\"",
-  "ko": "\"中, 美 반도체 수출통제 강화에 희토류 전면 금수·역외 통제 보복 검토\"",
-  "lang": "ko",
-  "outlet": "파이낸셜뉴스",
-  "url": "https://www.fnnews.com/news/202612240017087401",
-  "section": "ai",
-  "people": [],
-  "flash": false,
-  "official": false,
-  "also": []
- },
- {
-  "id": "05efead360",
-  "time": "2026-12-23T15:17:47+00:00",
-  "title": "회계사 수습 대란·AI 전환·감리주기 단축…올해 회계업계 10대 뉴스",
-  "ko": "회계사 수습 대란·AI 전환·감리주기 단축…올해 회계업계 10대 뉴스",
-  "lang": "ko",
-  "outlet": "매일경제",
-  "url": "https://www.mk.co.kr/news/stock/12241801",
-  "section": "ai",
-  "people": [],
-  "flash": false,
-  "official": false,
-  "also": []
- },
- {
-  "id": "369895b6a4",
-  "time": "2026-12-23T15:17:15+00:00",
-  "title": "Trump expresses skepticism over AI chip export bill",
-  "ko": "Trump expresses skepticism over AI chip export bill",
-  "lang": "en",
-  "outlet": "NBC News",
-  "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQclVocUl1MkxqSkhVVXJldWVMd2JiXzE0TWEzdUMwanVGS2Q4NlRlOTYwYms5b1pER25Oa2xmaEdZc1hCOGRnWVJwOGtWYkFsVWNRczBvb2xsSldhUE9DUXEtRGtLSXRLdzJXVDFJU0I3SmRYZ1RTUkowa3haZHhkSzR1RlgySHlrZ05qM0ZzaHJsVVNXRjFlM1ZhT09BajJCUmRN?oc=5",
-  "section": "ai",
-  "people": [
-   "트럼프"
-  ],
-  "flash": false,
-  "official": false,
-  "also": []
- },
- {
-  "id": "b81bdac76a",
-  "time": "2026-12-23T15:17:01+00:00",
-  "title": "트럼프 \"이스트우드, 할리우드 보수 원조…美 위대하길 원해\"",
-  "ko": "트럼프 \"이스트우드, 할리우드 보수 원조…美 위대하길 원해\"",
-  "lang": "ko",
-  "outlet": "뉴시스",
-  "url": "https://www.newsis.com/view/NISX20261223_0003922103",
-  "section": "people",
-  "people": [
-   "트럼프"
-  ],
-  "flash": false,
-  "official": false,
-  "also": []
- },
- {
-  "id": "924ceb1247",
-  "time": "2026-12-23T15:17:01+00:00",
-  "title": "뉴욕증시, 기대 웃도는 PCE 물가에도 상승 출발…나스닥 0.5%↑",
-  "ko": "뉴욕증시, 기대 웃도는 PCE 물가에도 상승 출발…나스닥 0.5%↑",
-  "lang": "ko",
-  "outlet": "뉴시스",
-  "url": "https://www.newsis.com/view/NISX20261223_0003922106",
-  "section": "global",
-  "people": [],
-  "flash": false,
-  "official": false,
-  "also": [
-   "연합뉴스"
-  ]
- },
- {
-  "id": "3b1004c348",
-  "time": "2026-12-23T15:08:19+00:00",
-  "title": "트럼프, 대중 반도체 수출통제법에 \"대규모 무역전쟁 우려\"…거부권 행사 여부는 유보",
-  "ko": "트럼프, 대중 반도체 수출통제법에 \"대규모 무역전쟁 우려\"…거부권 행사 여부는 유보",
-  "lang": "ko",
-  "outlet": "파이낸셜뉴스",
-  "url": "https://www.fnnews.com/news/202612240003426730",
-  "section": "ai",
-  "people": [
-   "트럼프"
-  ],
-  "flash": false,
-  "official": false,
-  "also": []
- },
- {
-  "id": "7b57063793",
-  "time": "2026-12-23T15:08:00+00:00",
-  "title": "The Senate Confirmed a Slew of Trump Nominees. They May Be His Last.",
-  "ko": "The Senate Confirmed a Slew of Trump Nominees. They May Be His Last.",
-  "lang": "en",
-  "outlet": "New York Times",
-  "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOd0g4amg5cW5zbkZ1cGlNVHZMb3ByYTUtRVNfek52WXhhNS1ybERFRGZiNEFLZUhSQU1RUkdIRjVhbXh4VEZkVEZIZXljSjQtcThLUi0tcG82V2ptTV9ybmdwTmpHSmw2TFUzbktyajlZdC1EWmRGall0MHlTMXlaYjd1TzlWT29hbjIwX0NHSWk0UTVWR2Vv?oc=5",
-  "section": "people",
-  "people": [
-   "트럼프"
-  ],
-  "flash": false,
-  "official": false,
-  "also": []
- },
- {
-  "id": "25fcd8507c",
-  "time": "2026-12-23T15:01:34+00:00",
-  "title": "뉴욕증시, PCE 소화하며 상승 출발",
-  "ko": "뉴욕증시, PCE 소화하며 상승 출발",
-  "lang": "ko",
-  "outlet": "연합뉴스",
-  "url": "https://www.yna.co.kr/view/AKR20261224000300009",
-  "section": "global",
-  "people": [],
-  "flash": false,
-  "official": false,
-  "also": [
-   "뉴시스"
-  ]
- },
- {
-  "id": "3037ce93a1",
-  "time": "2026-12-23T15:00:00+00:00",
-  "title": "\"AI 아니고 실제?\"…크리스마스 앞두고 순천에 나타난 '루돌프'(영상)",
-  "ko": "\"AI 아니고 실제?\"…크리스마스 앞두고 순천에 나타난 '루돌프'(영상)",
-  "lang": "ko",
-  "outlet": "뉴시스",
-  "url": "https://www.newsis.com/view/NISX20261223_0003921426",
-  "section": "ai",
-  "people": [],
-  "flash": false,
-  "official": false,
-  "also": []
- },
- {
-  "id": "79c18f9223",
-  "time": "2026-12-23T15:00:00+00:00",
-  "title": "\"코스피, 연말·내년 초 반등 후 재하락, 내년 3분기 초까지 약세\"…김영익 교수 전망",
-  "ko": "\"코스피, 연말·내년 초 반등 후 재하락, 내년 3분기 초까지 약세\"…김영익 교수 전망",
-  "lang": "ko",
-  "outlet": "뉴시스",
-  "url": "https://www.newsis.com/view/NISX20261223_0003921227",
-  "section": "kr",
-  "people": [],
-  "flash": false,
-  "official": false,
-  "also": []
- },
- {
-  "id": "010851e61f",
-  "time": "2026-12-23T15:00:00+00:00",
-  "title": "삼성전자·SK하이닉스 주가 부진의 역설…\"막대한 이익, 주주환원·투자로 풀어야\"",
-  "ko": "삼성전자·SK하이닉스 주가 부진의 역설…\"막대한 이익, 주주환원·투자로 풀어야\"",
-  "lang": "ko",
-  "outlet": "뉴시스",
-  "url": "https://www.newsis.com/view/NISX20261223_0003921375",
-  "section": "ai",
-  "people": [],
-  "flash": false,
-  "official": false,
-  "also": []
  }
 ]
