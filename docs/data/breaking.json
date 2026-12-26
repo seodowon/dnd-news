@@ -1,5 +1,61 @@
 [
  {
+  "id": "6b596dc81f",
+  "time": "2026-12-26T00:05:28+00:00",
+  "title": "외국인 11.5조 '팔자'에 코스피 비중 37%...\"8개월래 최저치\"",
+  "ko": "외국인 11.5조 '팔자'에 코스피 비중 37%...\"8개월래 최저치\"",
+  "lang": "ko",
+  "outlet": "파이낸셜뉴스",
+  "url": "https://www.fnnews.com/news/202612260839077637",
+  "section": "kr",
+  "people": [],
+  "flash": false,
+  "official": false,
+  "also": []
+ },
+ {
+  "id": "63d211e074",
+  "time": "2026-12-26T00:00:00+00:00",
+  "title": "한화생명, 임직원 63% AI에이전트 직접 제작…업무 혁신 속도",
+  "ko": "한화생명, 임직원 63% AI에이전트 직접 제작…업무 혁신 속도",
+  "lang": "ko",
+  "outlet": "뉴시스",
+  "url": "https://www.newsis.com/view/NISX20261224_0003923594",
+  "section": "ai",
+  "people": [],
+  "flash": false,
+  "official": false,
+  "also": []
+ },
+ {
+  "id": "f781559280",
+  "time": "2026-12-26T00:00:00+00:00",
+  "title": "피클에 빠진 4050…AI 비서 판도까지 흔들까[사이다IT]",
+  "ko": "피클에 빠진 4050…AI 비서 판도까지 흔들까[사이다IT]",
+  "lang": "ko",
+  "outlet": "뉴시스",
+  "url": "https://www.newsis.com/view/NISX20261224_0003922771",
+  "section": "ai",
+  "people": [],
+  "flash": false,
+  "official": false,
+  "also": []
+ },
+ {
+  "id": "6d3044958a",
+  "time": "2026-12-25T23:36:42+00:00",
+  "title": "꼬리에 꼬리를 무는 AI 민원전화…경주시, 대응 기준 마련",
+  "ko": "꼬리에 꼬리를 무는 AI 민원전화…경주시, 대응 기준 마련",
+  "lang": "ko",
+  "outlet": "연합뉴스",
+  "url": "https://www.yna.co.kr/view/AKR20261224120400053",
+  "section": "ai",
+  "people": [],
+  "flash": false,
+  "official": false,
+  "also": []
+ },
+ {
   "id": "7856615a1d",
   "time": "2026-12-25T23:00:20+00:00",
   "title": "기보·부산시, 중소기업 자금 지원 '버드 프로그램' 도입",
@@ -22,6 +78,34 @@
   "outlet": "연합뉴스",
   "url": "https://www.yna.co.kr/view/AKR20261225048300008",
   "section": "ai",
+  "people": [],
+  "flash": false,
+  "official": false,
+  "also": []
+ },
+ {
+  "id": "cdfe7b8404",
+  "time": "2026-12-25T23:00:06+00:00",
+  "title": "\"말실수하면 잠도 못잔다더니\"…삭발한 '한은맨' 국회 뒤집나? [여의도는 지금]",
+  "ko": "\"말실수하면 잠도 못잔다더니\"…삭발한 '한은맨' 국회 뒤집나? [여의도는 지금]",
+  "lang": "ko",
+  "outlet": "한국경제",
+  "url": "https://www.hankyung.com/article/202612252503i",
+  "section": "money",
+  "people": [],
+  "flash": false,
+  "official": false,
+  "also": []
+ },
+ {
+  "id": "8319f52ffb",
+  "time": "2026-12-25T23:00:06+00:00",
+  "title": "\"현대차·2차전지, 미워도 다시 한 번?\"…고수들은 '○○○' 풀베팅 [액티브 ETF로 보는 최신 트렌드]",
+  "ko": "\"현대차·2차전지, 미워도 다시 한 번?\"…고수들은 '○○○' 풀베팅 [액티브 ETF로 보는 최신 트렌드]",
+  "lang": "ko",
+  "outlet": "한국경제",
+  "url": "https://www.hankyung.com/article/202612241290i",
+  "section": "money",
   "people": [],
   "flash": false,
   "official": false,
@@ -4824,9 +4908,7 @@
   "people": [],
   "flash": true,
   "official": false,
-  "also": [
-   "파이낸셜뉴스"
-  ]
+  "also": []
  },
  {
   "id": "7704b13cb6",
@@ -4839,275 +4921,6 @@
   "section": "people",
   "people": [
    "트럼프"
-  ],
-  "flash": false,
-  "official": false,
-  "also": []
- },
- {
-  "id": "fe6dc1099f",
-  "time": "2026-12-24T00:05:57+00:00",
-  "title": "Judge Pauses Trump Administration Effort to Deport Somali Refugees",
-  "ko": "Judge Pauses Trump Administration Effort to Deport Somali Refugees",
-  "lang": "en",
-  "outlet": "New York Times",
-  "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNS2tBMFBaazVaeENTb2cyYTlxVGFRTjJJeXhIQUZ2a01zT2RKMHdEOHZ4NWJqU3ZWSmE4ZlljUTBQcGgta0tUcllBb1FfYndLcHQtTERKeHFsSmx6U3N4U1dBeHYzaFJlLUVoeUNqSTFDMjhGOWgzRExoYWRZODh1SVN3OW5EejYyYkdVVUlvQUJ0U00?oc=5",
-  "section": "people",
-  "people": [
-   "트럼프"
-  ],
-  "flash": false,
-  "official": false,
-  "also": []
- },
- {
-  "id": "152f4dbf00",
-  "time": "2026-12-24T00:03:29+00:00",
-  "title": "LH 임대주택 수리, 사진 두 장이면 AI가 접수…28일 시범운영",
-  "ko": "LH 임대주택 수리, 사진 두 장이면 AI가 접수…28일 시범운영",
-  "lang": "ko",
-  "outlet": "파이낸셜뉴스",
-  "url": "https://www.fnnews.com/news/202612240901396480",
-  "section": "ai",
-  "people": [],
-  "flash": false,
-  "official": false,
-  "also": []
- },
- {
-  "id": "9eef6f335d",
-  "time": "2026-12-24T00:03:00+00:00",
-  "title": "[속보] 코스피 69.88p(1.34%) 오른 5293.32(개장)",
-  "ko": "[속보] 코스피 69.88p(1.34%) 오른 5293.32(개장)",
-  "lang": "ko",
-  "outlet": "이투데이",
-  "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE8xQ3RWZWJCSENocG1iOWhRZ3VDS3FQdWlQUG5zWWVTVkFIdVBCLUFRdWhWVEM3SFVmTTMzNHdqXzNYb01FbGNOdDA5NkJOd1plc2sxMg?oc=5",
-  "section": "kr",
-  "people": [],
-  "flash": true,
-  "official": false,
-  "also": []
- },
- {
-  "id": "66f2b9edae",
-  "time": "2026-12-24T00:02:59+00:00",
-  "title": "\"건설주, 내년에도 AI 인프라 수주 기대…원전주 비중 늘릴 때\"",
-  "ko": "\"건설주, 내년에도 AI 인프라 수주 기대…원전주 비중 늘릴 때\"",
-  "lang": "ko",
-  "outlet": "파이낸셜뉴스",
-  "url": "https://www.fnnews.com/news/202612240854431207",
-  "section": "ai",
-  "people": [],
-  "flash": false,
-  "official": false,
-  "also": []
- },
- {
-  "id": "48c59d6519",
-  "time": "2026-12-24T00:02:00+00:00",
-  "title": "[속보] 코스닥 6.03p(0.81%) 오른 746.56(개장)",
-  "ko": "[속보] 코스닥 6.03p(0.81%) 오른 746.56(개장)",
-  "lang": "ko",
-  "outlet": "이투데이",
-  "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9hSDkteThtN1hKdTZ0SEt4b3pRMno2UC1RbXdPMEhqSUlydThCaFp2QlpPRjZjV01iZVF0NHNMbjU5YW5mb3FyX1ZhQ2YzdEs3cUtYbQ?oc=5",
-  "section": "kr",
-  "people": [],
-  "flash": true,
-  "official": false,
-  "also": []
- },
- {
-  "id": "b439a995e1",
-  "time": "2026-12-24T00:01:39+00:00",
-  "title": "[속보]코스피, 미중 무역휴전 연장에 1.34% 상승…5300선 눈앞",
-  "ko": "[속보]코스피, 미중 무역휴전 연장에 1.34% 상승…5300선 눈앞",
-  "lang": "ko",
-  "outlet": "이데일리",
-  "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPSGczVnVxLWxKQ1VYN0pzWVFsaGRleUNJajRETmI0SDRiYzRsVXYtc01MRk1QWEkyd3ZkcTJ1enpOYnVkUl9nRXVvLWlaUmdSZVFNSGQ3ZmRQZjdIanBOaTBiV2x4NzlJVFVtclpBTDdJcXNYdUJxTndyN1FvdXVJSA?oc=5",
-  "section": "kr",
-  "people": [],
-  "flash": true,
-  "official": false,
-  "also": []
- },
- {
-  "id": "297bb9178b",
-  "time": "2026-12-24T00:01:28+00:00",
-  "title": "[속보] 코스피, 1.34% 오른 5293.32 출발",
-  "ko": "[속보] 코스피, 1.34% 오른 5293.32 출발",
-  "lang": "ko",
-  "outlet": "파이낸셜뉴스",
-  "url": "https://www.fnnews.com/news/202612240900580585",
-  "section": "kr",
-  "people": [],
-  "flash": true,
-  "official": false,
-  "also": [
-   "연합뉴스"
-  ]
- },
- {
-  "id": "454e9ea5d5",
-  "time": "2026-12-24T00:01:24+00:00",
-  "title": "트럼프 \"美 군사 보호 받으려면 美 제품 사라\" 노골적 요구",
-  "ko": "트럼프 \"美 군사 보호 받으려면 美 제품 사라\" 노골적 요구",
-  "lang": "ko",
-  "outlet": "파이낸셜뉴스",
-  "url": "https://www.fnnews.com/news/202612240825493736",
-  "section": "people",
-  "people": [
-   "트럼프"
-  ],
-  "flash": false,
-  "official": false,
-  "also": []
- },
- {
-  "id": "001a28b694",
-  "time": "2026-12-24T00:00:53+00:00",
-  "title": "'1290조' 역대급 전망에 들썩…개미들 다시 몰려드는 종목 [피지컬AI 증시 밸류체인 대해부 上]",
-  "ko": "'1290조' 역대급 전망에 들썩…개미들 다시 몰려드는 종목 [피지컬AI 증시 밸류체인 대해부 上]",
-  "lang": "ko",
-  "outlet": "한국경제",
-  "url": "https://www.hankyung.com/article/2026122373086",
-  "section": "ai",
-  "people": [],
-  "flash": false,
-  "official": false,
-  "also": []
- },
- {
-  "id": "5bcdbd1e5b",
-  "time": "2026-12-23T23:54:02+00:00",
-  "title": "Musk's SpaceX says it restricted Starlink in Ukraine over drone use",
-  "ko": "Musk's SpaceX says it restricted Starlink in Ukraine over drone use",
-  "lang": "en",
-  "outlet": "BBC",
-  "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA5VVBhT21nN2paU2lsNHQ5QV9MN3UxVENLaGhzbERObUs2R3JGR21RaHlCbktTMG1VenBRbUZ0ZHlPZjlJZ19MT2NCOWpaTWV1UzNyUVpsZVNKTzg?oc=5",
-  "section": "people",
-  "people": [
-   "머스크"
-  ],
-  "flash": false,
-  "official": false,
-  "also": []
- },
- {
-  "id": "6b8bd85d5f",
-  "time": "2026-12-23T23:51:03+00:00",
-  "title": "\"삼전닉스 담아볼까\" 돌아온 외국인, 14거래일 만에 '순매수' 찍고 사들인 종목은",
-  "ko": "\"삼전닉스 담아볼까\" 돌아온 외국인, 14거래일 만에 '순매수' 찍고 사들인 종목은",
-  "lang": "ko",
-  "outlet": "파이낸셜뉴스",
-  "url": "https://www.fnnews.com/news/202612240835130650",
-  "section": "money",
-  "people": [],
-  "flash": false,
-  "official": false,
-  "also": []
- },
- {
-  "id": "b5ec1512bc",
-  "time": "2026-12-23T23:48:58+00:00",
-  "title": "'美·中 휴전 연장'이 살린 연말 랠리…반도체·사이버보안株 오름세",
-  "ko": "'美·中 휴전 연장'이 살린 연말 랠리…반도체·사이버보안株 오름세",
-  "lang": "ko",
-  "outlet": "한국경제",
-  "url": "https://www.hankyung.com/article/202612249633i",
-  "section": "ai",
-  "people": [],
-  "flash": false,
-  "official": false,
-  "also": []
- },
- {
-  "id": "3b01aea790",
-  "time": "2026-12-23T23:45:51+00:00",
-  "title": "샘 올트먼 \"AI, 인간보다 똑똑해졌다...초강력AI 감독기구 설립해야\"[글로벌AI브리핑]",
-  "ko": "샘 올트먼 \"AI, 인간보다 똑똑해졌다...초강력AI 감독기구 설립해야\"[글로벌AI브리핑]",
-  "lang": "ko",
-  "outlet": "파이낸셜뉴스",
-  "url": "https://www.fnnews.com/news/202612240814427163",
-  "section": "ai",
-  "people": [
-   "샘 올트먼"
-  ],
-  "flash": false,
-  "official": false,
-  "also": []
- },
- {
-  "id": "d152af8b6c",
-  "time": "2026-12-23T23:38:18+00:00",
-  "title": "앤트로픽, 하루 새 11% 급반등…\"내년 최선호주 꼽힐 것\"",
-  "ko": "앤트로픽, 하루 새 11% 급반등…\"내년 최선호주 꼽힐 것\"",
-  "lang": "ko",
-  "outlet": "한국경제",
-  "url": "https://www.hankyung.com/article/202612249594i",
-  "section": "ai",
-  "people": [],
-  "flash": false,
-  "official": false,
-  "also": []
- },
- {
-  "id": "cb455171b7",
-  "time": "2026-12-23T23:37:23+00:00",
-  "title": "As Trump Pushes Cuba for New Leader, a Castro Heir Steps Forward",
-  "ko": "As Trump Pushes Cuba for New Leader, a Castro Heir Steps Forward",
-  "lang": "en",
-  "outlet": "New York Times",
-  "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxORjBDV1pPdXRleDNGalUxcGptckJDTHVHN2RkdG4wMTJnblhiQzRSY0ZBNjlSeGZJdTM1cGdrSmYxN0R4dm1UZHpmcU9GVV9BVTBmQzJWc2ZuWnhBQ0pBYkhtS2dhMDFNOTRaX2JVRlEyZWNkZlczQ2pFdm5wVnlCaUYwaEpvbXdZYlFnLUxpdC1WekNoTUQ3aGVfaw?oc=5",
-  "section": "people",
-  "people": [
-   "트럼프"
-  ],
-  "flash": false,
-  "official": false,
-  "also": []
- },
- {
-  "id": "a98833ac56",
-  "time": "2026-12-23T23:36:02+00:00",
-  "title": "Red Cross HQ deal puts Trump’s presidential library foundation in the spotlight",
-  "ko": "Red Cross HQ deal puts Trump’s presidential library foundation in the spotlight",
-  "lang": "en",
-  "outlet": "NPR",
-  "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOY19nVnJ1NXJXdXJKSEYwVzJUQU5UVnkxR2NOUjBaNWRmYWl6R29ZcUhHLW9MdTNnc3VQLWYzNkdNOTI3eW9lU0ZWNDg4bHl2Wk1aUjE0ejJzWUctRmo3TlBlN1VOaGx2RzkxWGN6a3g3eVdYb1RENXFGLTNDNUEyLVZSQkZRN0hzUmVCZFVRcFdQemFza3J1V2JmUEJoa0w1TEg3VlFZNksyeFB4YXB5RVVpVVpESmRwN0JmQ1k3YjU?oc=5",
-  "section": "people",
-  "people": [
-   "트럼프"
-  ],
-  "flash": false,
-  "official": false,
-  "also": []
- },
- {
-  "id": "dc56e515b6",
-  "time": "2026-12-23T23:34:39+00:00",
-  "title": "신한증권 \"LX인터내셔널, 실적 눈높이 낮아져\"…목표가↓",
-  "ko": "신한증권 \"LX인터내셔널, 실적 눈높이 낮아져\"…목표가↓",
-  "lang": "ko",
-  "outlet": "연합뉴스",
-  "url": "https://www.yna.co.kr/view/AKR20261224024400008",
-  "section": "global",
-  "people": [],
-  "flash": false,
-  "official": false,
-  "also": []
- },
- {
-  "id": "2fe16a11c2",
-  "time": "2026-12-23T23:34:24+00:00",
-  "title": "머스크 “27년은 기괴할 것” ... 올트먼, AI 규제필요",
-  "ko": "머스크 “27년은 기괴할 것” ... 올트먼, AI 규제필요",
-  "lang": "ko",
-  "outlet": "매일경제",
-  "url": "https://www.mk.co.kr/news/business/12241916",
-  "section": "ai",
-  "people": [
-   "머스크",
-   "샘 올트먼"
   ],
   "flash": false,
   "official": false,
