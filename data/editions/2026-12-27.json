@@ -1,0 +1,757 @@
+{
+ "date": "2026-12-27",
+ "generated_at": "2026-12-27T07:39:24.095493+09:00",
+ "mode": "draft",
+ "articles": [
+  {
+   "headline": "코스피 외국인 비중 8개월 만에 최저…연말에도 '팔자'",
+   "dek": "",
+   "key_points": [],
+   "body": [],
+   "tags": [],
+   "section": "kr",
+   "importance": 10,
+   "outlets": [
+    "KBS",
+    "SBS",
+    "YTN",
+    "매일경제",
+    "서울경제",
+    "연합뉴스",
+    "이데일리",
+    "전자신문",
+    "파이낸셜뉴스",
+    "헤럴드경제"
+   ],
+   "official": false,
+   "draft": true,
+   "sources": [
+    {
+     "n": 1,
+     "outlet": "연합뉴스",
+     "title": "코스피 외국인 비중 8개월만 최저…’팔자’ 지속",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1ZSlhnMU1oQkFYdkVhalVmVEozLVRNdzE5XzVaZHpKRUUzMV9JWC1vRWE0UTV0MFg3VU1leUdhSWo2ZWZDN1hiVHU3bV9hYjRuRVJJaUFBeUhmNEVZQ2s2RURTRE1HSXc?oc=5",
+     "published": "2026-12-26T09:35:00+00:00"
+    },
+    {
+     "n": 2,
+     "outlet": "SBS",
+     "title": "코스피 외국인 비중 8개월만에 최저…새해는 어떨까",
+     "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008910438",
+     "published": "2026-12-26T07:15:00+00:00"
+    },
+    {
+     "n": 3,
+     "outlet": "이데일리",
+     "title": "삼전닉스 털어낸 외국인…코스피 비중 8개월 만에 최저",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPV3JPMHliRk40X1otajFKNXFuUTZrMEIyNGlyUUlzMGpmbkloV01rMXJuRmloWmxnbWR6UnNzWVRXZ2FCWkNSa215NnFfbjNJT0xOWld5US1Xel9pdFRISzJQbXhJLXBtRHdtaEM4MXNFYVB6dkFxYzBadTJEemUxUA?oc=5",
+     "published": "2026-12-26T07:08:44+00:00"
+    },
+    {
+     "n": 4,
+     "outlet": "전자신문",
+     "title": "외인 '팔자' 지속…코스피 보유 비중 8개월 만에 최저",
+     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBlN2VuRnBiNGExWFZnMjlnMXhXRFVpZGtzMy1Lb253Uzg2ODlmbVZvTjhWSjNadWtwQVZMU0pqRWFkbzBHRmxkOHVVQnhzZw?oc=5",
+     "published": "2026-12-26T03:46:00+00:00"
+    },
+    {
+     "n": 5,
+     "outlet": "YTN",
+     "title": "코스피, 외국인 비중 37%...지난 8개월 만에 최저",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9MQ1psZkQtaHNYbkpqWTRzeVZSYmctbWRJSFktNEpPYkNrM043RDluNGo0SWtsYjJnNFdWUjNzWlQ4UHhBNVFZdW1rS09FblNwMzlGQlRyZkdBaHFlOGRLZVFMeW1FLVRmb01VQTRvbw?oc=5",
+     "published": "2026-12-26T02:08:00+00:00"
+    },
+    {
+     "n": 6,
+     "outlet": "KBS",
+     "title": "코스피 외국인 비중 8개월 만에 최저…반도체주 집중 매도",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1sRkVQOUplNE8zT2ZRZzdIY2xCM2hpYU1aZkZnMGVCa1RtaVZPWWV3TEZwMTJmcVNlb3JCNG0zSGdiMXpMS3hISnhISWswNjVFVTEwVS0yNjNGRTg?oc=5",
+     "published": "2026-12-26T01:59:00+00:00"
+    }
+   ],
+   "factcheck": null,
+   "score": 128,
+   "rank": 1,
+   "slug": "01"
+  },
+  {
+   "headline": "코딩 AI 노린 악성 스킬 1만개 포착…기업 개발 인프라 위협",
+   "dek": "",
+   "key_points": [],
+   "body": [],
+   "tags": [],
+   "section": "ai",
+   "importance": 4,
+   "outlets": [
+    "SBS",
+    "연합뉴스"
+   ],
+   "official": false,
+   "draft": true,
+   "sources": [
+    {
+     "n": 1,
+     "outlet": "SBS",
+     "title": "코딩 AI 노린 악성 스킬 1만개 포착…보안 검사도 못 걸러내",
+     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5tSG92Y2xJbE5SbzF6THF1ZHNsNFIzZVpraDRkQU1fMklWVUZka3NmOGR0NVFQdmhIZ20tLU9SU1BTZXpQdEZxVUl1ZE10a29JbUF30gFYQVVfeXFMT1VmTW05Ny1EMjJ1N1VlN1NfbzRYRTFUVDJqYS1Eemx6dVJqbVBzQmpGZXM5SWNxZ3FseUYzdTBOQkRNemJ6NkFSTF9Wa0tPb216T1BSMld0dg?oc=5",
+     "published": "2026-12-26T22:22:00+00:00"
+    },
+    {
+     "n": 2,
+     "outlet": "연합뉴스",
+     "title": "코딩 AI 노린 악성 스킬 1만개 포착…기업 개발 인프라 위협",
+     "url": "https://www.yna.co.kr/view/AKR20261224138800017",
+     "published": "2026-12-26T21:30:00+00:00"
+    }
+   ],
+   "factcheck": null,
+   "score": 50,
+   "rank": 2,
+   "slug": "02"
+  },
+  {
+   "headline": "[2026 증시 결산] ④ 9천피 찍고도 IPO '꽁꽁'…코스피 상장 1곳 그쳐",
+   "dek": "",
+   "key_points": [],
+   "body": [],
+   "tags": [],
+   "section": "kr",
+   "importance": 4,
+   "outlets": [
+    "매일경제",
+    "연합뉴스"
+   ],
+   "official": false,
+   "draft": true,
+   "sources": [
+    {
+     "n": 1,
+     "outlet": "연합뉴스",
+     "title": "[2026 증시 결산] ④ 9천피 찍고도 IPO '꽁꽁'…코스피 상장 1곳 그쳐",
+     "url": "https://www.yna.co.kr/view/AKR20261225032900008",
+     "published": "2026-12-26T22:02:09+00:00"
+    },
+    {
+     "n": 2,
+     "outlet": "매일경제",
+     "title": "[2026 증시 결산] ④ 9천피 찍고도 IPO '꽁꽁'…코스피 상장 1곳 그쳐",
+     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE43TXV2UHoxZGNRc2FPTmV5NXBkS1NFdThMQXFOVUpQQnBmemd6cWZVV0M1WGFqWDczZTdLOGw1T1BPX0RGMUk3ZkJJOEY3WDN1bVE?oc=5",
+     "published": "2026-12-26T22:02:09+00:00"
+    }
+   ],
+   "factcheck": null,
+   "score": 50,
+   "rank": 3,
+   "slug": "03"
+  },
+  {
+   "headline": "AI 위협에 비트코인 창시자 선택은?…\"옮기거나 현금화 가능성\"",
+   "dek": "",
+   "key_points": [],
+   "body": [],
+   "tags": [],
+   "section": "ai",
+   "importance": 4,
+   "outlets": [
+    "SBS",
+    "연합뉴스"
+   ],
+   "official": false,
+   "draft": true,
+   "sources": [
+    {
+     "n": 1,
+     "outlet": "SBS",
+     "title": "AI 위협에 비트코인 창시자 선택?...폴리마켓 옮기거나 현금화 가능성 30%",
+     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBIa3c4eGxYVDE2LVVfSFc4OE43WjlsVzNZM0tSTXBINVMya1FIelh4MHhBV2UxOHJhekw5d0hwdGpaYWwyeVZhR0JoZHdBWU1Wd2N30gFYQVVfeXFMTno1NHVCaV9PeG9iWXZTYUVzanZwTlQwbUJvZXpKNTNfUXYtN2pzb0FtSU1ob2pFelFlWUJEMmFGR2pJdjBCY00wYjZwUlRkMk5QbHJqcEFadw?oc=5",
+     "published": "2026-12-26T21:50:00+00:00"
+    },
+    {
+     "n": 2,
+     "outlet": "연합뉴스",
+     "title": "AI 위협에 비트코인 창시자 선택은?…\"옮기거나 현금화 가능성\"",
+     "url": "https://www.yna.co.kr/view/AKR20261227002800075",
+     "published": "2026-12-26T19:24:50+00:00"
+    }
+   ],
+   "factcheck": null,
+   "score": 50,
+   "rank": 4,
+   "slug": "04"
+  },
+  {
+   "headline": "[AI프리즘] AI비서의 '가성비 두뇌' 오픈모델…\"양날의 검 되나\"",
+   "dek": "",
+   "key_points": [],
+   "body": [],
+   "tags": [],
+   "section": "ai",
+   "importance": 4,
+   "outlets": [
+    "매일경제",
+    "연합뉴스"
+   ],
+   "official": false,
+   "draft": true,
+   "sources": [
+    {
+     "n": 1,
+     "outlet": "연합뉴스",
+     "title": "[AI프리즘] AI비서의 '가성비 두뇌' 오픈모델…\"양날의 검 되나\"",
+     "url": "https://www.yna.co.kr/view/AKR20261224160700017",
+     "published": "2026-12-26T21:00:01+00:00"
+    },
+    {
+     "n": 2,
+     "outlet": "매일경제",
+     "title": "[AI프리즘] AI비서의 '가성비 두뇌' 오픈모델…\"양날의 검 되나\"",
+     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9JUUNldXA4MkFQMHdSMU82NWlQN0dKRzBCN1ZFSXYzaFdFZ0tPdkZsRHJzQUs4VjZKRVlpWmg0TktWaGh6S0xaakFXZXV0eUNZM3c?oc=5",
+     "published": "2026-12-26T21:00:01+00:00"
+    }
+   ],
+   "factcheck": null,
+   "score": 50,
+   "rank": 5,
+   "slug": "05"
+  },
+  {
+   "headline": "\"AI에 목소리 빼앗길라\"…독일 성우들, 넷플릭스와 갈등",
+   "dek": "",
+   "key_points": [],
+   "body": [],
+   "tags": [],
+   "section": "ai",
+   "importance": 4,
+   "outlets": [
+    "연합뉴스",
+    "한겨레"
+   ],
+   "official": false,
+   "draft": true,
+   "sources": [
+    {
+     "n": 1,
+     "outlet": "한겨레",
+     "title": "AI에 ‘성우 목소리’ 넘기려는 넷플릭스…독일 배우들 갈등 중",
+     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPX2J6VW00aHJ1N28wZ3FLY3dSSmdoWTh6cnNieVIzMWVQZkMybDBtUldJU0tqZTlGLVNLRnZUZGwxVUxvOHZuNFhRc2k4bmtuWW1zV2RhTXJJR1cycVA5WWRrWWExXzBZRjVDYmw5bXdMb1hIeW14NkpHbG5xSnF5aDVR?oc=5",
+     "published": "2026-12-26T10:19:00+00:00"
+    },
+    {
+     "n": 2,
+     "outlet": "연합뉴스",
+     "title": "\"AI에 목소리 빼앗길라\"…독일 성우들, 넷플릭스와 갈등",
+     "url": "https://www.yna.co.kr/view/AKR20261226029500009",
+     "published": "2026-12-26T02:56:34+00:00"
+    }
+   ],
+   "factcheck": null,
+   "score": 50,
+   "rank": 6,
+   "slug": "06"
+  },
+  {
+   "headline": "\"美 칩수출통제법, 中과의 AI 기술 격차 2개월 더 벌릴 것\"",
+   "dek": "",
+   "key_points": [],
+   "body": [],
+   "tags": [],
+   "section": "ai",
+   "importance": 4,
+   "outlets": [
+    "연합뉴스",
+    "전자신문"
+   ],
+   "official": false,
+   "draft": true,
+   "sources": [
+    {
+     "n": 1,
+     "outlet": "전자신문",
+     "title": "“美 반도체 수출통제법, 中과 AI 기술 격차 2개월 추가 확대”",
+     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5kd1M1eXBBTXVEYmtxWU1FbUROM20tRjVyajBkUWZsTDR2aUxIOEdpMVhnd2l3VFFjeElJWTZkUVVrekNCV29Qekc0MjhsUQ?oc=5",
+     "published": "2026-12-26T07:43:31+00:00"
+    },
+    {
+     "n": 2,
+     "outlet": "연합뉴스",
+     "title": "\"美 칩수출통제법, 中과의 AI 기술 격차 2개월 더 벌릴 것\"",
+     "url": "https://www.yna.co.kr/view/AKR20261226003800071",
+     "published": "2026-12-25T20:41:21+00:00"
+    }
+   ],
+   "factcheck": null,
+   "score": 50,
+   "rank": 7,
+   "slug": "07"
+  },
+  {
+   "headline": "찰스 영국왕, 성탄절 연설서 AI 위험 경고하며 '인간애' 강조",
+   "dek": "",
+   "key_points": [],
+   "body": [],
+   "tags": [],
+   "section": "ai",
+   "importance": 4,
+   "outlets": [
+    "MBC",
+    "연합뉴스"
+   ],
+   "official": false,
+   "draft": true,
+   "sources": [
+    {
+     "n": 1,
+     "outlet": "MBC",
+     "title": "찰스 영국왕, 성탄절 연설서 인공지능 위험 경고하며 '인간애' 강조",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9obW13NVVuRDBacXY0Y3duUEhzMldINnp5UFBETHJvYTcxemg5UEszb1dHU0F6R0doZlFjY1BQZTJJemRPYmo3WWxodjlKQ19ZeGxETTl5VzFxUDFwTDdhSnlYVUhvR05ETEs1dnFOSjNVLWE5TXfSAXZBVV95cUxOSlo5MHRnb1JrMjhwb09fWl9KaG5STEVYODhyVVdHQWowbWJhdVBsbkZBY3hQcER5dm1SdjVLR1l1RXpMTFgwQlljMlRQX3RPNUhNUmIwTTR3cXUwdnV0ZElWTWJqaGhqSGl2Sk8zWnc3bnY3b3VB?oc=5",
+     "published": "2026-12-26T02:54:35+00:00"
+    },
+    {
+     "n": 2,
+     "outlet": "연합뉴스",
+     "title": "찰스 영국왕, 성탄절 연설서 AI 위험 경고하며 '인간애' 강조",
+     "url": "https://www.yna.co.kr/view/AKR20261226023500009",
+     "published": "2026-12-26T01:46:24+00:00"
+    }
+   ],
+   "factcheck": null,
+   "score": 50,
+   "rank": 8,
+   "slug": "08"
+  },
+  {
+   "headline": "관세청 “세관신고 웹 AI 해킹…86만명 개인정보 유출 추정”",
+   "dek": "",
+   "key_points": [],
+   "body": [],
+   "tags": [],
+   "section": "ai",
+   "importance": 4,
+   "outlets": [
+    "AI타임스",
+    "한겨레"
+   ],
+   "official": false,
+   "draft": true,
+   "sources": [
+    {
+     "n": 1,
+     "outlet": "한겨레",
+     "title": "관세청 “세관신고 웹 AI 해킹…86만명 개인정보 유출 추정”",
+     "url": "https://www.hani.co.kr/arti/economy/economy_general/1293689.html",
+     "published": "2026-12-26T22:39:03.313735+00:00"
+    },
+    {
+     "n": 2,
+     "outlet": "AI타임스",
+     "title": "관세청, AI 해킹 추정 공격에 여행자 86만명 개인정보 유출",
+     "url": "https://www.aitimes.com/news/articleView.html?idxno=218874",
+     "published": "2026-12-26T06:52:28+00:00"
+    }
+   ],
+   "factcheck": null,
+   "score": 48,
+   "rank": 9,
+   "slug": "09"
+  },
+  {
+   "headline": "AI 차단하던 아마존, 오픈AI·메타와 협상…쇼핑 주도권 경쟁",
+   "dek": "",
+   "key_points": [],
+   "body": [],
+   "tags": [],
+   "section": "ai",
+   "importance": 4,
+   "outlets": [
+    "AI타임스",
+    "이데일리"
+   ],
+   "official": false,
+   "draft": true,
+   "sources": [
+    {
+     "n": 1,
+     "outlet": "이데일리",
+     "title": "AI 차단하던 아마존, 오픈AI·메타와 협상…쇼핑 주도권 경쟁",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOXzVMS25Ua2Q0V3pTdHVtMExleVFQbExCa3FlMnQ2U3lGX2VIT1A4VkJHZlJfWGlEaFNBaTZqd2VtZU12dGVXYW5lX0FpcXh3NG1rRUt1a1FFMmYzZ21NbjVOTmp0VFR0RlpzMUJGWHBuMHFtT0hqM2JPLTEwclFqTA?oc=5",
+     "published": "2026-12-26T22:07:02+00:00"
+    },
+    {
+     "n": 2,
+     "outlet": "AI타임스",
+     "title": "아마존, 오픈AI·메타와 쇼핑 제휴 협상...AI 차단 전략 바꾼다",
+     "url": "https://www.aitimes.com/news/articleView.html?idxno=218888",
+     "published": "2026-12-26T19:58:25+00:00"
+    }
+   ],
+   "factcheck": null,
+   "score": 48,
+   "rank": 10,
+   "slug": "10"
+  },
+  {
+   "headline": "클로드 웹 방문 508% 폭증…챗GPT·제미나이와 'AI 3강' 굳히나",
+   "dek": "",
+   "key_points": [],
+   "body": [],
+   "tags": [],
+   "section": "ai",
+   "importance": 4,
+   "outlets": [
+    "AI타임스",
+    "이데일리"
+   ],
+   "official": false,
+   "draft": true,
+   "sources": [
+    {
+     "n": 1,
+     "outlet": "이데일리",
+     "title": "클로드 웹 방문 508% 폭증…챗GPT·제미나이와 'AI 3강' 굳히나",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNT2VwcURZRGpPMVhhVkFPNXcxYlFPOVhEa3RMcXVXeU1acGlGS2t0Q3ByaWg1R245YWdELW8tTmNtV2dySkhDMFZ0WGtYYm5PdC1mby1vQTBOYmFjNWdlRFFRS3JQaEEzV0ZDNXkyWGMtOGl5Sl94TU1HeVBObjk3WA?oc=5",
+     "published": "2026-12-26T20:58:24+00:00"
+    },
+    {
+     "n": 2,
+     "outlet": "AI타임스",
+     "title": "클로드, 연간 웹 방문 508% 급증...제미나이 턱밑 추격",
+     "url": "https://www.aitimes.com/news/articleView.html?idxno=218882",
+     "published": "2026-12-26T11:41:02+00:00"
+    }
+   ],
+   "factcheck": null,
+   "score": 48,
+   "rank": 11,
+   "slug": "11"
+  },
+  {
+   "headline": "US warship spotted off Cuban coast as fears of a strike grow",
+   "dek": "",
+   "key_points": [],
+   "body": [],
+   "tags": [],
+   "section": "people",
+   "importance": 2,
+   "outlets": [
+    "Al Jazeera",
+    "CNBC",
+    "NBC News"
+   ],
+   "official": false,
+   "draft": true,
+   "sources": [
+    {
+     "n": 1,
+     "outlet": "Al Jazeera",
+     "title": "US warship seen near Cuba after Trump’s latest threat: What we know so far",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPcUNiUkE4NVRVZXpHaXlHM204bGZ3SlFydlZ4Uld3eTF4elIwVUNMQnh4aW9QUVVZWXpZLWpTcmNjNXZnN0JFOXFNNzVSbTNZREI5V2ZSbFlCS2t0WEZUaVl4aVZpdTF0bTJaOVB2dTBhekVJajk3Yno0NW94Nnh4S2RhR1ZaeXBvSlE4Y1FxMndWakVNSEVIUExsZTk0dGN3THM0eURfMmhkaHdMaTBkbVM5dy3SAboBQVVfeXFMTl9TaHNHU0tBZjNOSXdRSEt6RFZrMDBISlF0dTBOXzJqb1lkazdFM1lGaFY2SjRFOVBIVEF5TVZnUWFZUG5nQ1ZVdTNwdEtwOTdMSmlEWTNkaDExUTNSTDN6ZkxnYzdfcHRfckJ1R0N5U05pRkVUNC15SzkyUXVJRTNFZzJ5QmloSWJPelhJT0EzdVJWdEgya3R6dXhfT0gtQUJCM0dQb1lkS203SHE3TE5Uejc1Q21sdzR3?oc=5",
+     "published": "2026-12-26T21:45:00+00:00"
+    },
+    {
+     "n": 2,
+     "outlet": "NBC News",
+     "title": "U.S. warship spotted near Cuba as Trump weighs military action",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOS1Rlby1iS1lJLVVmbTlpUkhjaUNOOGV6SjdzaEVrT0dhbmY0aWVGWkMwLWd0dkRTUDhxRVVVLWVwbEczTjBISHZtMlZPcW04cVdPWU4tTDh1V1p5ajMxNXJkeW8wWlBIOTIyZnItY3dvSnFvR2dLbjFsNTYzNWt3ejZOWXIwa0NWTDVmMzNmZGlHY3I4d2ZUbXNlYVREQ0U?oc=5",
+     "published": "2026-12-26T20:58:34+00:00"
+    },
+    {
+     "n": 3,
+     "outlet": "CNBC",
+     "title": "U.S. Navy warship spotted off Cuba as fears of a strike grow",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5YNFVDMW5sNkJGUTBvbHJIdkhuUkZpUERGWTZwazhEbWlqSWFab1Q1M3dwa2RvR3hwLWpab0pTM0RXVzY1ZWJoeE9TaFF6VWVWUW1CcHA5NWpfckdFcFJWaDFkbU5fM05P0gFuQVVfeXFMTW5xd0RPRTIxYk1NT1NKQUFyWE1sNEFTWV80RzhjOG92YkI5cF80OVJfY082c0lSd2VHMGU1NXphQmJwNjBfaWJGeEplRGVVeWFfaVBTd0dPRzlqVmlfM2FlRVB5cDVhUUFiWTVTcXc?oc=5",
+     "published": "2026-12-26T16:55:20+00:00"
+    },
+    {
+     "n": 4,
+     "outlet": "Al Jazeera",
+     "title": "US lawmakers increasingly warn Trump against taking military action in Cuba",
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPaFp4bGJlTlN1ZzJDTkkxaTFCa0hjYm5ZUXp6ZFdlUHBXMkFYQzF3VnhfQnlibmY4dEVGSUlzcEp4MEhweFVTZVRvVjhpZWVkZXUyMGZmdG5ScDVmSW9FVlJjYzFlU2VncWZJbE94aVZlQkhFVk8ydHVQeE9lbVpVekM5dnI2ZG85V2xzYUNKNFF4VmdmV2xObFFsWFNBc1l5N2NWdHFKWmdHbGs2WmFKbmcwV1pVZXV20gG-AUFVX3lxTE92aTZEZkRjNWljeGRWY3hxbVpQMDlqYWswREFiMDdhSkhadjIxUEhtOWZETWNtZmxNd0t0dll0NHJydzNIMUJ5Zm9uZE9MMEhLMm0yRlo1Rml6MHQyUUMxeWVIdnQtLUZKS2p3dXlWcnlldW5nWm9udXJnZ19BOHJpT2N6OXN2QjZhd0Z0ZEpuaGpMcHBvaG05VDFXalduZ3hmb1g4cWRfWEVUcDJUV250RTZCbEpuMzNuemtMY1E?oc=5",
+     "published": "2026-12-26T16:48:25+00:00"
+    },
+    {
+     "n": 5,
+     "outlet": "Al Jazeera",
+     "title": "US warship spotted off Cuban coast as fears of a strike grow",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQZ0M4Sy04V2tDWDFpcllHa3JCNURjQlRVb0ZOaFl1RFZoZTlpcjRHdUN0R05zcGtnYUEtbXhuWGphUENhV3MtYlVBZHRZZ3ZxV1htb1ctLV91a1lfY2ZkeDFLeHM2ekp4MkY5N3JzdXhzM1lnS3FZTnFJVkJQcmxIbFpORzdzbFpRVGpVb0tXSVQ3WWhoR1Y0ZUhhS2NIM3R3ZXfSAacBQVVfeXFMUGQwMlgwdHRrZ0JMUkcxNFJOZmtfVWdsSlpjRE1aVHNHWFJITWZiZmJ2T0xOUlZFYkRELWhUdzZhSjBsMThteVR2dlkxdVdSZ3VLNnN0THZ6ZVIwM3VhMDFodkhXd1NXZkpsTjlkemJBUkNQWEI3d2FtMG1SNElydHFyNFBxNWdOcGpGenZyUnAxaHotaTR5XzBvMHRFZ3JsellpVXpaLUU?oc=5",
+     "published": "2026-12-26T08:27:01+00:00"
+    }
+   ],
+   "factcheck": null,
+   "score": 31,
+   "rank": 12,
+   "slug": "12"
+  },
+  {
+   "headline": "Trump aides ramp up Cuba rhetoric as U.S. calls military movement routine",
+   "dek": "",
+   "key_points": [],
+   "body": [],
+   "tags": [],
+   "section": "people",
+   "importance": 1,
+   "outlets": [
+    "Fortune",
+    "Washington Post"
+   ],
+   "official": false,
+   "draft": true,
+   "sources": [
+    {
+     "n": 1,
+     "outlet": "Washington Post",
+     "title": "Trump aides ramp up Cuba rhetoric as U.S. calls military movement routine",
+     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPZU5zbVIyT3VrRDgwc1Z1c3c0dXN4TkEyelpIakEyUnFGZU1rQVVzUkRGU0hiUHFFY0Q3V0gta1J1VDZmTkZxM3Zxc1BZUnJabkxWOXJfSmRCZjlVY0d2OGRSTVhSNFRRQi00RnZNVU5sN096dzlNVlFXOE9sdlMxVXZXT19nWHIwRV9nWFBYQUxtZlVwOWx4S2NEcVpwQ3dJMThQQmFXMlowWHNlOEpXRW1Lb0trMUw5UXRlb2U3cV85d2FZU1FPMw?oc=5",
+     "published": "2026-12-26T22:04:28+00:00"
+    },
+    {
+     "n": 2,
+     "outlet": "Fortune",
+     "title": "As the U.S. military closes in, Trump says the quiet part out loud: 'Cuba doesn’t have oil'",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNb1FXQnJNdTd4a2xyUjVZc214ekpwT2FsOGZGLWE2ajk0V0ZIcFhQalZnM0UzMkgxRmZ2MEU2Z0hkb3lSNGVDUHRuNW9yalpZNTVPVmF6VjFabmJRNHdQM3hlQ0pjVW9Jbllra1RaVXBoWUd4ZDFUMTNfa2RZdEIxTDM0ZHpvNnRVZFdibTBIejZ0TWw2SFBra29TQTBxUXNfcDJMVkJ2Nm1GVm5IX3QxMU51OHA?oc=5",
+     "published": "2026-12-26T17:32:00+00:00"
+    }
+   ],
+   "factcheck": null,
+   "score": 18,
+   "rank": 13,
+   "slug": "13"
+  },
+  {
+   "headline": "2026 was the year AI pace-quitting became a thing",
+   "dek": "",
+   "key_points": [],
+   "body": [],
+   "tags": [],
+   "section": "ai",
+   "importance": 1,
+   "outlets": [
+    "Decrypt",
+    "TechCrunch"
+   ],
+   "official": false,
+   "draft": true,
+   "sources": [
+    {
+     "n": 1,
+     "outlet": "Decrypt",
+     "title": "The Year in XRP 2026: Ripple Becomes a Bank as XRP Breaks Below $1",
+     "url": "https://decrypt.co/385553/year-xrp-2026-ripple-becomes-bank-xrp-breaks-below",
+     "published": "2026-12-26T17:01:03+00:00"
+    },
+    {
+     "n": 2,
+     "outlet": "TechCrunch",
+     "title": "2026 was the year AI pace-quitting became a thing",
+     "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+     "published": "2026-12-25T23:25:29+00:00"
+    }
+   ],
+   "factcheck": null,
+   "score": 18,
+   "rank": 14,
+   "slug": "14"
+  }
+ ],
+ "market": {
+  "fetched_at": "2026-12-27T07:39:25.903733+09:00",
+  "groups": {
+   "지수": [
+    {
+     "ticker": "^KS11",
+     "name": "코스피",
+     "value": 5246.43017578125,
+     "change": 22.990234375,
+     "pct": 0.44013589957752064,
+     "date": "2026-12-24"
+    },
+    {
+     "ticker": "^KQ11",
+     "name": "코스닥",
+     "value": 737.22998046875,
+     "change": -3.300048828125,
+     "pct": -0.4456333568617521,
+     "date": "2026-12-24"
+    },
+    {
+     "ticker": "^GSPC",
+     "name": "S&P 500",
+     "value": 7430.93017578125,
+     "change": 52.490234375,
+     "pct": 0.7114001711992834,
+     "date": "2026-12-24"
+    },
+    {
+     "ticker": "^IXIC",
+     "name": "나스닥",
+     "value": 25187.150390625,
+     "change": 158.189453125,
+     "pct": 0.6320256502857502,
+     "date": "2026-12-24"
+    },
+    {
+     "ticker": "^DJI",
+     "name": "다우",
+     "value": 50539.1484375,
+     "change": 432.6875,
+     "pct": 0.8635363422288211,
+     "date": "2026-12-24"
+    },
+    {
+     "ticker": "^SOX",
+     "name": "필라델피아 반도체",
+     "value": 9743.25,
+     "change": -88.01953125,
+     "pct": -0.8953017814252617,
+     "date": "2026-12-24"
+    },
+    {
+     "ticker": "^N225",
+     "name": "닛케이 225",
+     "value": 60245.0390625,
+     "change": -370.3515625,
+     "pct": -0.610986019691262,
+     "date": "2026-12-25"
+    },
+    {
+     "ticker": "000001.SS",
+     "name": "상하이종합",
+     "value": 3557.737060546875,
+     "change": -25.987060546875,
+     "pct": -0.725141212570346,
+     "date": "2026-12-25"
+    }
+   ],
+   "환율·금리": [
+    {
+     "ticker": "KRW=X",
+     "name": "원/달러",
+     "value": 1332.780029296875,
+     "change": -3.469970703125,
+     "pct": -0.2596797532740891,
+     "date": "2026-12-26"
+    },
+    {
+     "ticker": "JPYKRW=X",
+     "name": "원/100엔",
+     "value": 825.760555267334,
+     "change": -1.3942718505859375,
+     "pct": -0.16856237851431422,
+     "date": "2026-12-24"
+    },
+    {
+     "ticker": "EURKRW=X",
+     "name": "원/유로",
+     "value": 1426.510009765625,
+     "change": -4.0,
+     "pct": -0.2796205529981166,
+     "date": "2026-12-24"
+    },
+    {
+     "ticker": "DX-Y.NYB",
+     "name": "달러인덱스",
+     "value": 106.05999755859375,
+     "change": -0.31000518798828125,
+     "pct": -0.29144042491645594,
+     "date": "2026-12-24"
+    },
+    {
+     "ticker": "^TNX",
+     "name": "미 국채 10년(%)",
+     "value": 5.0279998779296875,
+     "change": 0.0,
+     "pct": 0.0,
+     "date": "2026-12-24"
+    },
+    {
+     "ticker": "^VIX",
+     "name": "VIX 변동성",
+     "value": 14.819999694824219,
+     "change": -0.8600006103515625,
+     "pct": -5.484697663352001,
+     "date": "2026-12-24"
+    }
+   ],
+   "원자재": [
+    {
+     "ticker": "CL=F",
+     "name": "WTI 원유",
+     "value": 80.93000030517578,
+     "change": -0.3600006103515625,
+     "pct": -0.4428596460783085,
+     "date": "2026-12-24"
+    },
+    {
+     "ticker": "BZ=F",
+     "name": "브렌트유",
+     "value": 90.80000305175781,
+     "change": 0.15000152587890625,
+     "pct": 0.16547327452176575,
+     "date": "2026-12-24"
+    },
+    {
+     "ticker": "GC=F",
+     "name": "금",
+     "value": 3646.699951171875,
+     "change": 28.099853515625,
+     "pct": 0.7765393455282599,
+     "date": "2026-12-24"
+    },
+    {
+     "ticker": "SI=F",
+     "name": "은",
+     "value": 42.42399978637695,
+     "change": 0.9630012512207031,
+     "pct": 2.3226677727120837,
+     "date": "2026-12-24"
+    },
+    {
+     "ticker": "HG=F",
+     "name": "구리",
+     "value": 5.454999923706055,
+     "change": 0.04400014877319336,
+     "pct": 0.8131611643569014,
+     "date": "2026-12-24"
+    }
+   ]
+  },
+  "crypto": [
+   {
+    "name": "비트코인",
+    "id": "bitcoin",
+    "usd": 49054,
+    "krw": 65398801,
+    "pct": -1.6137386286801634
+   },
+   {
+    "name": "이더리움",
+    "id": "ethereum",
+    "usd": 1568.79,
+    "krw": 2091530,
+    "pct": -1.3667483579602564
+   },
+   {
+    "name": "솔라나",
+    "id": "solana",
+    "usd": 59.71,
+    "krw": 79609,
+    "pct": -2.794858071734109
+   },
+   {
+    "name": "리플",
+    "id": "ripple",
+    "usd": 0.800808,
+    "krw": 1067.65,
+    "pct": -2.015965368281405
+   }
+  ],
+  "kimchi_premium": 1.5353872888850706,
+  "flows": null
+ },
+ "stats": {
+  "collected": 776,
+  "outlets": 49,
+  "verified_stories": 14,
+  "dropped_by_factcheck": 0,
+  "seconds": 24
+ }
+}
