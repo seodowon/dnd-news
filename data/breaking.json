@@ -1,5 +1,21 @@
 [
  {
+  "id": "2958a02655",
+  "time": "2026-12-27T22:36:52+00:00",
+  "title": "말 바꾼 트럼프 \"대중 칩통제법 서명않겠다\"…발효는 허용 방침(종합)",
+  "ko": "말 바꾼 트럼프 \"대중 칩통제법 서명않겠다\"…발효는 허용 방침(종합)",
+  "lang": "ko",
+  "outlet": "연합뉴스",
+  "url": "https://www.yna.co.kr/view/AKR20261228008751071",
+  "section": "ai",
+  "people": [
+   "트럼프"
+  ],
+  "flash": false,
+  "official": false,
+  "also": []
+ },
+ {
   "id": "5fb0a309ed",
   "time": "2026-12-27T22:34:25+00:00",
   "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
@@ -84,6 +100,24 @@
   "flash": false,
   "official": false,
   "also": []
+ },
+ {
+  "id": "f45f940f7b",
+  "time": "2026-12-27T22:20:00+00:00",
+  "title": "Trump says he will ban remittances to Somalia from U.S.-based migrants",
+  "ko": "Trump says he will ban remittances to Somalia from U.S.-based migrants",
+  "lang": "en",
+  "outlet": "Washington Post",
+  "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPVE0tN2x6MTFDYmE3Qk4wQmlOMkJLNFJabFBfamRudFQzUnhwV3hQb0tvR0pSOHhJRzF2Mm5pZW1CeFExWE42RGlrbEtZX3ZPNlJWc1dydHBja3d1SzQzWXFzLTh4QjBNYkprQWtUTXZkbEdvbUtONlpTTDBDVWpHZzdiTDFidmwyalNlbW1aZktXdmVKTW9PU0VXU3lQSnBRS3h3MHVzY1hHblYzc0E1bE5B?oc=5",
+  "section": "people",
+  "people": [
+   "트럼프"
+  ],
+  "flash": false,
+  "official": false,
+  "also": [
+   "Reuters"
+  ]
  },
  {
   "id": "e34d7ca7f4",
@@ -253,9 +287,9 @@
   "official": false,
   "also": [
    "CBS News",
+   "CNN",
    "NBC News",
-   "Nikkei Asia",
-   "Reuters"
+   "Nikkei Asia"
   ]
  },
  {
@@ -528,8 +562,8 @@
   "also": [
    "BBC",
    "CBS News",
-   "NBC News",
-   "Politico"
+   "CNN",
+   "NBC News"
   ]
  },
  {
@@ -681,6 +715,27 @@
   "flash": false,
   "official": false,
   "also": [
+   "CBS News",
+   "NBC News"
+  ]
+ },
+ {
+  "id": "0887e8f868",
+  "time": "2026-12-27T21:39:02+00:00",
+  "title": "Trump says he won’t sign chip export bill, but will allow it to take effect",
+  "ko": "Trump says he won’t sign chip export bill, but will allow it to take effect",
+  "lang": "en",
+  "outlet": "CNN",
+  "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1DR3czR25odHhxcWpNRXZqVktHZ25kWmZtaWlQZzRsc3JOVGl1aDlXSGZPLXVoN2ZuX2JJRTNfR1Rjek9CemhqS3pyS1VCT0s2LVhDalNNRmh3cS13elgxTDRLdnhyRHlEZ1E?oc=5",
+  "section": "ai",
+  "people": [
+   "트럼프"
+  ],
+  "flash": false,
+  "official": false,
+  "also": [
+   "AP",
+   "Axios",
    "CBS News",
    "NBC News"
   ]
@@ -898,6 +953,20 @@
   "lang": "ko",
   "outlet": "파이낸셜뉴스",
   "url": "https://www.fnnews.com/news/202612280547070412",
+  "section": "ai",
+  "people": [],
+  "flash": false,
+  "official": false,
+  "also": []
+ },
+ {
+  "id": "797027bce0",
+  "time": "2026-12-27T20:55:31+00:00",
+  "title": "AI 빚잔치에 커지는 부도 공포…빅테크 CDS 프리미엄 사상 최고",
+  "ko": "AI 빚잔치에 커지는 부도 공포…빅테크 CDS 프리미엄 사상 최고",
+  "lang": "ko",
+  "outlet": "한국경제",
+  "url": "https://www.hankyung.com/article/202612284470i",
   "section": "ai",
   "people": [],
   "flash": false,
@@ -1180,7 +1249,9 @@
   ],
   "flash": false,
   "official": false,
-  "also": []
+  "also": [
+   "Washington Post"
+  ]
  },
  {
   "id": "00d35bc761",
