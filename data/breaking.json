@@ -1,5 +1,1487 @@
 [
  {
+  "id": "d1e8d61f59",
+  "time": "2026-12-28T10:09:45+00:00",
+  "title": "[美 쿠바 공격] 트럼프 \"보복하면 대응\"…쿠바에 협상 압박(종합)",
+  "ko": "[美 쿠바 공격] 트럼프 \"보복하면 대응\"…쿠바에 협상 압박(종합)",
+  "lang": "ko",
+  "outlet": "연합뉴스",
+  "url": "https://www.yna.co.kr/view/AKR20261228148852071",
+  "section": "people",
+  "people": [
+   "트럼프"
+  ],
+  "flash": false,
+  "official": false,
+  "also": []
+ },
+ {
+  "id": "ba37d146d7",
+  "time": "2026-12-28T10:08:38+00:00",
+  "title": "코람코, 4조 춘천 AI 데이터센터 개발…NH·하나證 등 참여",
+  "ko": "코람코, 4조 춘천 AI 데이터센터 개발…NH·하나證 등 참여",
+  "lang": "ko",
+  "outlet": "파이낸셜뉴스",
+  "url": "https://www.fnnews.com/news/202612281609318468",
+  "section": "ai",
+  "people": [],
+  "flash": false,
+  "official": false,
+  "also": []
+ },
+ {
+  "id": "c2ee5d5e17",
+  "time": "2026-12-28T10:00:00+00:00",
+  "title": "Trump says US destroyed Cuban military facility, shipyard in strike",
+  "ko": "Trump says US destroyed Cuban military facility, shipyard in strike",
+  "lang": "en",
+  "outlet": "The Hill",
+  "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNWGhXMFdaUEFEUEtIUnJtelhaX251bkJlTUhsaVJSR2wyekpadUtnX3I5cG5JU0dubGlvcFQ3WTAyUk5Zc0dpM0dqSlk0anQwU1J0LWRoVlZ0Zk1BYWRoeFBZc296QzhrbEJ4RXVXSS1lNkd4LW40V1dBeHR3YlpBS2RVMNIBiAFBVV95cUxPYXJkcWlmdHRKdzk0STd6S04xVTUzZGNhX1hBY2M5WVRVd0NUZUlSMTFrVnZiSUJUMlI0MTBUVFVjb2tCVXNBR3laM05pZkFRemFucmF4eU5jY3ZWUEFVTElIMkdpNTRvbW44U3dVOGMxbEFta3ZYYnE0MHJoWWtnbXp2N3pPN0t6?oc=5",
+  "section": "people",
+  "people": [
+   "트럼프"
+  ],
+  "flash": false,
+  "official": false,
+  "also": [
+   "Reuters"
+  ]
+ },
+ {
+  "id": "3f1500e857",
+  "time": "2026-12-28T09:55:40+00:00",
+  "title": "AI 시대에도 돈 번 건 가치주…뒤집힌 성장주 공식",
+  "ko": "AI 시대에도 돈 번 건 가치주…뒤집힌 성장주 공식",
+  "lang": "ko",
+  "outlet": "한국경제",
+  "url": "https://www.hankyung.com/article/202612286713i",
+  "section": "ai",
+  "people": [],
+  "flash": false,
+  "official": false,
+  "also": []
+ },
+ {
+  "id": "7a2eebd5b4",
+  "time": "2026-12-28T09:52:28+00:00",
+  "title": "대기업 내년 R&D 채용 축소 전망…'AI 인력 대체' IT서 가속",
+  "ko": "대기업 내년 R&D 채용 축소 전망…'AI 인력 대체' IT서 가속",
+  "lang": "ko",
+  "outlet": "연합뉴스",
+  "url": "https://www.yna.co.kr/view/AKR20261228151900017",
+  "section": "ai",
+  "people": [],
+  "flash": false,
+  "official": false,
+  "also": []
+ },
+ {
+  "id": "a016afa8f4",
+  "time": "2026-12-28T09:52:00+00:00",
+  "title": "Trump says US has launched strikes on Cuba in a major escalation",
+  "ko": "Trump says US has launched strikes on Cuba in a major escalation",
+  "lang": "en",
+  "outlet": "AP",
+  "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAzOGQtelF1elZCU3FxU2NoQUpDbGMweEszcGlpNmM4VTFtSGE0bkFZOU12M1dUcjQxbFVvS2VkcXpEb3p3SmdCWHhaRFY4ZGlJR1dsTk5YSENTd3dKZWNtZjB3VTFVQ1pVY3dMWVEtV3JfelhOb2YyTWxjRENnWlU?oc=5",
+  "section": "people",
+  "people": [
+   "트럼프"
+  ],
+  "flash": false,
+  "official": false,
+  "also": [
+   "ABC News",
+   "Al Jazeera",
+   "Financial Times"
+  ]
+ },
+ {
+  "id": "58daa1b67d",
+  "time": "2026-12-28T09:48:00+00:00",
+  "title": "Asian chip stocks slide as Trump lets sweeping U.S. export-control bill become law without his signature",
+  "ko": "Asian chip stocks slide as Trump lets sweeping U.S. export-control bill become law without his signature",
+  "lang": "en",
+  "outlet": "Fortune",
+  "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNMTFmeFRxeVd1V01yU3NFbFFBQ2FQREgzeTlvOEtSbnRWUEFKdm5xTDg3R0FMYkRLZ0lnMEVkeHU4WmV1dVc0WjBCT2R6VDhDc0hMMTZEaURfTjNCYk1FeW1qaGJUcHVWbU9YQXlaN1RXS2U5cnBfZ19QY3lIRE5QaWg3ZTUteTMx?oc=5",
+  "section": "ai",
+  "people": [
+   "트럼프"
+  ],
+  "flash": false,
+  "official": false,
+  "also": []
+ },
+ {
+  "id": "23e3e2ede6",
+  "time": "2026-12-28T09:40:40+00:00",
+  "title": "AI 전환 이끌고 미래차 2020억 투자 연계",
+  "ko": "AI 전환 이끌고 미래차 2020억 투자 연계",
+  "lang": "ko",
+  "outlet": "파이낸셜뉴스",
+  "url": "https://www.fnnews.com/news/202612281840575949",
+  "section": "ai",
+  "people": [],
+  "flash": false,
+  "official": false,
+  "also": []
+ },
+ {
+  "id": "37496ec18d",
+  "time": "2026-12-28T09:31:42+00:00",
+  "title": "[올댓차이나] 中 증시, 미중 반도체 갈등 우려 속 혼조 마감…창업판 0.23%↑",
+  "ko": "[올댓차이나] 中 증시, 미중 반도체 갈등 우려 속 혼조 마감…창업판 0.23%↑",
+  "lang": "ko",
+  "outlet": "뉴시스",
+  "url": "https://www.newsis.com/view/NISX20261228_0003926553",
+  "section": "ai",
+  "people": [],
+  "flash": false,
+  "official": false,
+  "also": []
+ },
+ {
+  "id": "99bb55a464",
+  "time": "2026-12-28T09:29:00+00:00",
+  "title": "U.S. Stock Futures Fall After Trump Says U.S. Struck Cuba",
+  "ko": "U.S. Stock Futures Fall After Trump Says U.S. Struck Cuba",
+  "lang": "en",
+  "outlet": "Wall Street Journal",
+  "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPWUpkeFRleENEbUVaajFwcGFHVmo0UndTY0NfREYxLXBOUVBOenRpTmY2aU1aZ092ZEhJWjcyX2stRHRyQzRTYlFiYkpGd0xUQTNzM2YxY2dsS3pZZi1JTDU2alVRWXRuV0NvdU5TMXBiQm9fS05vRjBKQ0U5cmVIXzAyWEtPZ21vYmRoTXVGd0hxei0xVTFtbGV5NA?oc=5",
+  "section": "people",
+  "people": [
+   "트럼프"
+  ],
+  "flash": false,
+  "official": false,
+  "also": []
+ },
+ {
+  "id": "f530784c3f",
+  "time": "2026-12-28T09:28:51+00:00",
+  "title": "[포럼] AI 청구서가 온다",
+  "ko": "[포럼] AI 청구서가 온다",
+  "lang": "ko",
+  "outlet": "파이낸셜뉴스",
+  "url": "https://www.fnnews.com/news/202612281829053097",
+  "section": "ai",
+  "people": [],
+  "flash": false,
+  "official": false,
+  "also": []
+ },
+ {
+  "id": "af12a0d050",
+  "time": "2026-12-28T09:17:31+00:00",
+  "title": "트럼프, \"루비오 국무가 쿠바 지도자들과 상황악화 피하기 위해 직접대화중\"",
+  "ko": "트럼프, \"루비오 국무가 쿠바 지도자들과 상황악화 피하기 위해 직접대화중\"",
+  "lang": "ko",
+  "outlet": "뉴시스",
+  "url": "https://www.newsis.com/view/NISX20261228_0003926534",
+  "section": "people",
+  "people": [
+   "트럼프"
+  ],
+  "flash": false,
+  "official": false,
+  "also": []
+ },
+ {
+  "id": "a233ba9dab",
+  "time": "2026-12-28T09:16:38+00:00",
+  "title": "World reacts to US military strikes on Cuba announced by Trump",
+  "ko": "World reacts to US military strikes on Cuba announced by Trump",
+  "lang": "en",
+  "outlet": "Reuters",
+  "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQRmVYNVFNdGxFY1oxZkZ6R2w0MlFkaFRjUjBWblVVbDdER2o4eWZtZmpNcmRNY0Z1cE5uTEYyTzRnX18ydTlNaEU2eXVERWc5bTdldnhNRFhRNktsSnJWalJIdHNaZHY1VmZhMHZPY3BySXBSbndwQUxSTnpKTFhQNV9CTHI1aERqZXVKNlM5a1RUa1c0Q2JKNW1uaWZySW1NV0tyNjNZQlJkSWY2Znc?oc=5",
+  "section": "people",
+  "people": [
+   "트럼프"
+  ],
+  "flash": false,
+  "official": false,
+  "also": []
+ },
+ {
+  "id": "60d04cc169",
+  "time": "2026-12-28T09:16:00+00:00",
+  "title": "Oil Rises After Trump Says U.S. Struck Cuba",
+  "ko": "Oil Rises After Trump Says U.S. Struck Cuba",
+  "lang": "en",
+  "outlet": "Wall Street Journal",
+  "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPYVhIeFd3TWdoWE5jOW40VDktZ1dSSnlseXJzNUh5dExoY2pCU3hGWVU4QU1GMWpZNHBMV0dnZ0NGV2J3WnlMLXdUN2hrR2tqRDJ1SWktRDB6YXRkQUdGU3owOG9SVmJJd0JmOW5ZSEJkczVVUnJyNHQwTnROOFZPLUgtZVZ6OE1fY0c3ZUp2VURJVUhOc2kweEFHUGZfV25J?oc=5",
+  "section": "money",
+  "people": [
+   "트럼프"
+  ],
+  "flash": false,
+  "official": false,
+  "also": []
+ },
+ {
+  "id": "3f8fe0a1bd",
+  "time": "2026-12-28T09:15:12+00:00",
+  "title": "AI주 더 담아도 될까…세계 큰손들이 美 증시서 눈여겨본 4개 업종",
+  "ko": "AI주 더 담아도 될까…세계 큰손들이 美 증시서 눈여겨본 4개 업종",
+  "lang": "ko",
+  "outlet": "뉴시스",
+  "url": "https://www.newsis.com/view/NISX20261228_0003926527",
+  "section": "ai",
+  "people": [],
+  "flash": false,
+  "official": false,
+  "also": []
+ },
+ {
+  "id": "c3b4e2913c",
+  "time": "2026-12-28T09:14:37+00:00",
+  "title": "트럼프 \"쿠바 추가 공격할 생각은 없다\"…보복시 대응 경고",
+  "ko": "트럼프 \"쿠바 추가 공격할 생각은 없다\"…보복시 대응 경고",
+  "lang": "ko",
+  "outlet": "연합뉴스",
+  "url": "https://www.yna.co.kr/view/AKR20261228148851071",
+  "section": "people",
+  "people": [
+   "트럼프"
+  ],
+  "flash": false,
+  "official": false,
+  "also": []
+ },
+ {
+  "id": "adbd510eac",
+  "time": "2026-12-28T09:14:08+00:00",
+  "title": "7년치 일감 채운 대우건설… 노량진본동 투자금 회수도 가시권",
+  "ko": "7년치 일감 채운 대우건설… 노량진본동 투자금 회수도 가시권",
+  "lang": "ko",
+  "outlet": "파이낸셜뉴스",
+  "url": "https://www.fnnews.com/news/202612281814231547",
+  "section": "money",
+  "people": [],
+  "flash": false,
+  "official": false,
+  "also": []
+ },
+ {
+  "id": "b6b4d98fbe",
+  "time": "2026-12-28T09:12:08+00:00",
+  "title": "트럼프 \"쿠바, 추가 공격 예상 안돼…지상군 투입도 없어\"",
+  "ko": "트럼프 \"쿠바, 추가 공격 예상 안돼…지상군 투입도 없어\"",
+  "lang": "ko",
+  "outlet": "뉴시스",
+  "url": "https://www.newsis.com/view/NISX20261228_0003926492",
+  "section": "people",
+  "people": [
+   "트럼프"
+  ],
+  "flash": false,
+  "official": false,
+  "also": []
+ },
+ {
+  "id": "83c0745a6c",
+  "time": "2026-12-28T09:12:08+00:00",
+  "title": "Taiwan rejects ‘erroneous remarks’ after Trump calls it part of China",
+  "ko": "Taiwan rejects ‘erroneous remarks’ after Trump calls it part of China",
+  "lang": "en",
+  "outlet": "Al Jazeera",
+  "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQQ1FQNGtFOXpFaFQ3ZWFQTjNFM0lKd1RrMVdCcVdpdWtUU3A2dWFCWmV4M0RJNUk5cWlnZzBkekRRU1hYSTBmcVFFSEtVNzA4WTNBSGRpbkJ1WHdSMmVXMk9PZUlSclFXOXJ1R0RCZl9yUGVTbkFzeWlLTXRXOHFUNFdDeE5ULW9ybzN2U01zTFlUa3NVWWJWM19QWWk2aFNWSzhURkpvTjJUUEVwaFZXSVV3Q0bSAboBQVVfeXFMTUZhZDcyZmcyMC0wZTZvMXY4bE9CR05IMUpvTTRZTkswcHc3YkhOVmRmaXVGNXYzel9RWTdEZ1RFbk9EMVhVQ2swWEFrQWxuWnA4VWM3MTNxaEhwQ2xoNkJ0TjczMWZzYVRSQXFlZGJVamw3X1ZVOUdZS2doLWxhM0J0Qmw5MGxkaE56cl9KRmM3S3hLenlZQVh5Z040M1NOaks3em1NeGstb29tOE01UXdsblR2aXF5aU13?oc=5",
+  "section": "people",
+  "people": [
+   "트럼프"
+  ],
+  "flash": false,
+  "official": false,
+  "also": []
+ },
+ {
+  "id": "9544aadf52",
+  "time": "2026-12-28T09:11:18+00:00",
+  "title": "12년만에 다시 불붙은 허니버터칩 열풍",
+  "ko": "12년만에 다시 불붙은 허니버터칩 열풍",
+  "lang": "ko",
+  "outlet": "파이낸셜뉴스",
+  "url": "https://www.fnnews.com/news/202612281811334208",
+  "section": "ai",
+  "people": [],
+  "flash": false,
+  "official": false,
+  "also": []
+ },
+ {
+  "id": "e48a797e7f",
+  "time": "2026-12-28T09:08:41+00:00",
+  "title": "반도체도 아닌데 올해만 212% 뛰었다…소외주의 '반란'",
+  "ko": "반도체도 아닌데 올해만 212% 뛰었다…소외주의 '반란'",
+  "lang": "ko",
+  "outlet": "한국경제",
+  "url": "https://www.hankyung.com/article/2026122865111",
+  "section": "ai",
+  "people": [],
+  "flash": false,
+  "official": false,
+  "also": []
+ },
+ {
+  "id": "9d9794490b",
+  "time": "2026-12-28T09:08:40+00:00",
+  "title": "주주가치 높이고 신뢰 강화… 소부장 기업 주주환원 확산",
+  "ko": "주주가치 높이고 신뢰 강화… 소부장 기업 주주환원 확산",
+  "lang": "ko",
+  "outlet": "파이낸셜뉴스",
+  "url": "https://www.fnnews.com/news/202612281808550165",
+  "section": "kr",
+  "people": [],
+  "flash": false,
+  "official": false,
+  "also": []
+ },
+ {
+  "id": "e65e4c2330",
+  "time": "2026-12-28T09:08:09+00:00",
+  "title": "트럼프, 공격 대상 해군조선소·드론공장 사진 공개 [美, 쿠바 공습]",
+  "ko": "트럼프, 공격 대상 해군조선소·드론공장 사진 공개 [美, 쿠바 공습]",
+  "lang": "ko",
+  "outlet": "파이낸셜뉴스",
+  "url": "https://www.fnnews.com/news/202612281759228455",
+  "section": "people",
+  "people": [
+   "트럼프"
+  ],
+  "flash": false,
+  "official": false,
+  "also": [
+   "연합뉴스"
+  ]
+ },
+ {
+  "id": "738b14afb0",
+  "time": "2026-12-28T09:07:38+00:00",
+  "title": "한교총 \"AI 대전환·경기 위기, 화해와 상생으로 넘자\"",
+  "ko": "한교총 \"AI 대전환·경기 위기, 화해와 상생으로 넘자\"",
+  "lang": "ko",
+  "outlet": "뉴시스",
+  "url": "https://www.newsis.com/view/NISX20261228_0003926404",
+  "section": "ai",
+  "people": [],
+  "flash": false,
+  "official": false,
+  "also": []
+ },
+ {
+  "id": "7d6d84e565",
+  "time": "2026-12-28T09:07:12+00:00",
+  "title": "Bitcoin slips under $48,500 as Trump clears way for China chip curbs",
+  "ko": "Bitcoin slips under $48,500 as Trump clears way for China chip curbs",
+  "lang": "en",
+  "outlet": "CoinDesk",
+  "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQcHR3c3ZPTHQ2eDhQbUYxN3ppTTIxRzJzUkNUR2NiUEsxeVBSWXltaDFrSE1vWS1uMVhjUmRYMUNKMUgxeVhMZ3k2MVlWdUZUY2U0SHpidWlxd0hNQlJxSzdtbGdqTFNJWkxrXy1ySTQyMDQ0eVdnRHFQUDdsY3dYdGZIZU1OenI4ekw3VzNkVldtT1lpdExYenQ5WERpMXVDUGFHV1A2Q1JuQVhfUUdxMWJ5eG0?oc=5",
+  "section": "ai",
+  "people": [
+   "트럼프"
+  ],
+  "flash": false,
+  "official": false,
+  "also": []
+ },
+ {
+  "id": "5d5fd0b3a1",
+  "time": "2026-12-28T09:06:39+00:00",
+  "title": "Trump announces 'precision' strike on Cuba",
+  "ko": "Trump announces 'precision' strike on Cuba",
+  "lang": "en",
+  "outlet": "Politico",
+  "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNWGtFaWJ2M0lkb2tqV3ZLcTRIcU56ZHJlMWVuMm9QVWNpV042S3JXenZ6WDkyLWdhaXhoZ1RtZWlVeHhSMWpQcHpvc0xNWm1zOHc3S2l6clVLRTFYOTB1eGc3Y3hIRWdhY0JzQkdTY2ZGRnBiVDgwV3QzMENrMlRvMi1raDJjVzA?oc=5",
+  "section": "people",
+  "people": [
+   "트럼프"
+  ],
+  "flash": false,
+  "official": false,
+  "also": [
+   "ABC News"
+  ]
+ },
+ {
+  "id": "4e8f6ff3e4",
+  "time": "2026-12-28T09:05:44+00:00",
+  "title": "트럼프 \"쿠바 정밀타격…공격용 드론·미사일 제거\"",
+  "ko": "트럼프 \"쿠바 정밀타격…공격용 드론·미사일 제거\"",
+  "lang": "ko",
+  "outlet": "파이낸셜뉴스",
+  "url": "https://www.fnnews.com/news/202612281805556255",
+  "section": "people",
+  "people": [
+   "트럼프"
+  ],
+  "flash": false,
+  "official": false,
+  "also": []
+ },
+ {
+  "id": "ba5c16c64f",
+  "time": "2026-12-28T09:05:37+00:00",
+  "title": "‘AI 에이전트’ 침해사고 터지는데 정부는 이용자 규모도 파악 못해",
+  "ko": "‘AI 에이전트’ 침해사고 터지는데 정부는 이용자 규모도 파악 못해",
+  "lang": "ko",
+  "outlet": "파이낸셜뉴스",
+  "url": "https://www.fnnews.com/news/202612281805516687",
+  "section": "ai",
+  "people": [],
+  "flash": false,
+  "official": false,
+  "also": []
+ },
+ {
+  "id": "4a799f7d69",
+  "time": "2026-12-28T09:03:50+00:00",
+  "title": "내년 만기 회사채 75조…고금리 청구서 비상등",
+  "ko": "내년 만기 회사채 75조…고금리 청구서 비상등",
+  "lang": "ko",
+  "outlet": "한국경제",
+  "url": "https://www.hankyung.com/article/2026122865091",
+  "section": "money",
+  "people": [],
+  "flash": false,
+  "official": false,
+  "also": []
+ },
+ {
+  "id": "fdcd13cde6",
+  "time": "2026-12-28T09:02:55+00:00",
+  "title": "Trump orders \"precision strikes\" on attack drone sites in Cuba",
+  "ko": "Trump orders \"precision strikes\" on attack drone sites in Cuba",
+  "lang": "en",
+  "outlet": "Axios",
+  "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBsbXpkWGpjRjZ1bHNvOWVJYkZSN1VWenZWMVI5NDB5OHRwMmQtWGNrMG5XNFlQX1BiVVZ1VGxNdlA2dEliQjN5VVhyNWZMc0xBYUZ0bEdpU043djVpcEdtQTlNaFRidTdYZFREUmcwX1FCMmM?oc=5",
+  "section": "people",
+  "people": [
+   "트럼프"
+  ],
+  "flash": false,
+  "official": false,
+  "also": []
+ },
+ {
+  "id": "e0d6c0f96b",
+  "time": "2026-12-28T09:02:26+00:00",
+  "title": "AI로 음악 만들고 초분광 영상 촬영… 카이스트 원천기술 출격",
+  "ko": "AI로 음악 만들고 초분광 영상 촬영… 카이스트 원천기술 출격",
+  "lang": "ko",
+  "outlet": "파이낸셜뉴스",
+  "url": "https://www.fnnews.com/news/202612281802399490",
+  "section": "ai",
+  "people": [],
+  "flash": false,
+  "official": false,
+  "also": []
+ },
+ {
+  "id": "a409898307",
+  "time": "2026-12-28T09:02:05+00:00",
+  "title": "[속보] 트럼프 \"쿠바 표적에 폭탄 32발 투하\"",
+  "ko": "[속보] 트럼프 \"쿠바 표적에 폭탄 32발 투하\"",
+  "lang": "ko",
+  "outlet": "연합뉴스",
+  "url": "https://www.yna.co.kr/view/AKR20261228151100071",
+  "section": "people",
+  "people": [
+   "트럼프"
+  ],
+  "flash": true,
+  "official": false,
+  "also": []
+ },
+ {
+  "id": "92425d5397",
+  "time": "2026-12-28T09:02:02+00:00",
+  "title": "A history of US-Cuba tensions from revolution to Trump's energy blockade",
+  "ko": "A history of US-Cuba tensions from revolution to Trump's energy blockade",
+  "lang": "en",
+  "outlet": "ABC News",
+  "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPdzZHX3NqRWxJT2V4bmhKT21IZjJaOVBvY0kwdVhJY2xQMG1oWDcwQnI2TjNDOTBTRkxRcDN0RGVWRmhRYVJHV1hZWEtQX2oyQVpjeWExZUNNaTRmYTBWVXhCckVzS2pqMjFYQjg3Yzd0cnl4b3NOaW52UEp0ZmMwUDVEbzJ3ZWdtVFNQaGxnMzZtMlVaekVpQk5GZXprRnl5SmF0d2pSNTB0RXBJS1VzMGR30gG3AUFVX3lxTE1fTnpPc3ZhZTlVcFdvbzhsZDJaUU15b2Z2QUZTbmFuNUhGMkROMTV1NmJDX3d4R0tLSmt4d1FnRS1PRmFjdG5YdzVRcTV4M0NIaDQ2MFo1c2dLd2VtYzRtOFFfSmxobFdTZ2hkTkdVT0x1djVqc2ZSZThqYVBtMUxjOFNjcFgyNFY1aExPQXp6aUdBNnIycF9nTTJBSTdvOG55YkRNZEI1X2VmWlg1STRmRk5PVjRoWQ?oc=5",
+  "section": "people",
+  "people": [
+   "트럼프"
+  ],
+  "flash": false,
+  "official": false,
+  "also": []
+ },
+ {
+  "id": "44b47dcb39",
+  "time": "2026-12-28T09:02:00+00:00",
+  "title": "ETF가 연말에 쓸어담은 종목 [한경 프리미엄9 TODAY]",
+  "ko": "ETF가 연말에 쓸어담은 종목 [한경 프리미엄9 TODAY]",
+  "lang": "ko",
+  "outlet": "한국경제",
+  "url": "https://www.hankyung.com/article/2026122866511",
+  "section": "money",
+  "people": [],
+  "flash": false,
+  "official": false,
+  "also": []
+ },
+ {
+  "id": "16128da9eb",
+  "time": "2026-12-28T09:01:44+00:00",
+  "title": "[단독]AI 비서 보안사고 현실화...한 달 새 침해신고 3건",
+  "ko": "[단독]AI 비서 보안사고 현실화...한 달 새 침해신고 3건",
+  "lang": "ko",
+  "outlet": "파이낸셜뉴스",
+  "url": "https://www.fnnews.com/news/202612281611365649",
+  "section": "ai",
+  "people": [],
+  "flash": false,
+  "official": false,
+  "also": []
+ },
+ {
+  "id": "665ae94d51",
+  "time": "2026-12-28T09:00:43+00:00",
+  "title": "[단독] 로그인부터 결제까지 맡기는데…AI 비서 4곳 중 3곳 보안인증 의무 밖",
+  "ko": "[단독] 로그인부터 결제까지 맡기는데…AI 비서 4곳 중 3곳 보안인증 의무 밖",
+  "lang": "ko",
+  "outlet": "파이낸셜뉴스",
+  "url": "https://www.fnnews.com/news/202612281459436036",
+  "section": "ai",
+  "people": [],
+  "flash": false,
+  "official": false,
+  "also": []
+ },
+ {
+  "id": "13c9a88e9a",
+  "time": "2026-12-28T08:59:53+00:00",
+  "title": "AI비서 '개인정보 동의' 매번 안해도 된다",
+  "ko": "AI비서 '개인정보 동의' 매번 안해도 된다",
+  "lang": "ko",
+  "outlet": "파이낸셜뉴스",
+  "url": "https://www.fnnews.com/news/202612281800102001",
+  "section": "ai",
+  "people": [],
+  "flash": false,
+  "official": false,
+  "also": []
+ },
+ {
+  "id": "016d81d0f4",
+  "time": "2026-12-28T08:59:46+00:00",
+  "title": "AI비서 '피클' WAU 300만 돌파… 네이버 '버드' 도 급성장",
+  "ko": "AI비서 '피클' WAU 300만 돌파… 네이버 '버드' 도 급성장",
+  "lang": "ko",
+  "outlet": "파이낸셜뉴스",
+  "url": "https://www.fnnews.com/news/202612281800032183",
+  "section": "ai",
+  "people": [],
+  "flash": false,
+  "official": false,
+  "also": []
+ },
+ {
+  "id": "3a7e1e0b6f",
+  "time": "2026-12-28T08:58:19+00:00",
+  "title": "[속보]트럼프 ″루비오, '정밀타격' 후 쿠바와 대화중″",
+  "ko": "[속보]트럼프 ″루비오, '정밀타격' 후 쿠바와 대화중″",
+  "lang": "ko",
+  "outlet": "파이낸셜뉴스",
+  "url": "https://www.fnnews.com/news/202612281758168277",
+  "section": "people",
+  "people": [
+   "트럼프"
+  ],
+  "flash": true,
+  "official": false,
+  "also": []
+ },
+ {
+  "id": "bd8141d060",
+  "time": "2026-12-28T08:57:37+00:00",
+  "title": "[속보]트럼프 \"쿠바에 지상군은 투입안해…월요일 기자회견\"",
+  "ko": "[속보]트럼프 \"쿠바에 지상군은 투입안해…월요일 기자회견\"",
+  "lang": "ko",
+  "outlet": "파이낸셜뉴스",
+  "url": "https://www.fnnews.com/news/202612281757338673",
+  "section": "people",
+  "people": [
+   "트럼프"
+  ],
+  "flash": true,
+  "official": false,
+  "also": [
+   "연합뉴스"
+  ]
+ },
+ {
+  "id": "9784819530",
+  "time": "2026-12-28T08:57:00+00:00",
+  "title": "Trump says Cuba is ‘ready to talk’ following U.S. military strikes",
+  "ko": "Trump says Cuba is ‘ready to talk’ following U.S. military strikes",
+  "lang": "en",
+  "outlet": "Politico",
+  "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNQU5zdHBoalcxbkZmRVBGS1gya1Q5U3otWmF5N3ZFb1ZwenRybmdzRHhPVXQ1MFdCZXRMVmt3U0VVaXJmS0duaHVDRmUxenVfXzlDVTlRWS1vbVBUTXMtUFkzN09uVk43eTNlZFpLc2RmNXJPQUpkelpaWk51RGlMUTJ3YV9PSlFGX2h4bGVNWlRaaGtkQjIzTVllemVqYkRGQ2Z5RHY4R25lMW5jX0hseU9wVQ?oc=5",
+  "section": "people",
+  "people": [
+   "트럼프"
+  ],
+  "flash": false,
+  "official": false,
+  "also": [
+   "Reuters"
+  ]
+ },
+ {
+  "id": "914782727e",
+  "time": "2026-12-28T08:56:51+00:00",
+  "title": "반도체만 맑고 車·철강은 흐림… 기업 경기전망도 '꽁꽁' [내년 산업별 기상도]",
+  "ko": "반도체만 맑고 車·철강은 흐림… 기업 경기전망도 '꽁꽁' [내년 산업별 기상도]",
+  "lang": "ko",
+  "outlet": "파이낸셜뉴스",
+  "url": "https://www.fnnews.com/news/202612281757077133",
+  "section": "ai",
+  "people": [],
+  "flash": false,
+  "official": false,
+  "also": []
+ },
+ {
+  "id": "2cc19291d6",
+  "time": "2026-12-28T08:54:02+00:00",
+  "title": "[속보] 트럼프 \"루비오, '정밀타격' 후 쿠바와 대화중\"",
+  "ko": "[속보] 트럼프 \"루비오, '정밀타격' 후 쿠바와 대화중\"",
+  "lang": "ko",
+  "outlet": "연합뉴스",
+  "url": "https://www.yna.co.kr/view/AKR20261228149700009",
+  "section": "people",
+  "people": [
+   "트럼프"
+  ],
+  "flash": true,
+  "official": false,
+  "also": []
+ },
+ {
+  "id": "3b78886088",
+  "time": "2026-12-28T08:53:59+00:00",
+  "title": "트럼프, 공격 대상 '쿠바 해군조선소·드론공장' 추정 사진 공개",
+  "ko": "트럼프, 공격 대상 '쿠바 해군조선소·드론공장' 추정 사진 공개",
+  "lang": "ko",
+  "outlet": "연합뉴스",
+  "url": "https://www.yna.co.kr/view/AKR20261228149400009",
+  "section": "people",
+  "people": [
+   "트럼프"
+  ],
+  "flash": false,
+  "official": false,
+  "also": [
+   "파이낸셜뉴스"
+  ]
+ },
+ {
+  "id": "5f670d19cf",
+  "time": "2026-12-28T08:53:09+00:00",
+  "title": "결제도 맡기는데… AI 비서 4곳 중 3곳 '보안 인증' 대상 아냐 [AI 에이전트 보안 사각지대 (상)]",
+  "ko": "결제도 맡기는데… AI 비서 4곳 중 3곳 '보안 인증' 대상 아냐 [AI 에이전트 보안 사각지대 (상)]",
+  "lang": "ko",
+  "outlet": "파이낸셜뉴스",
+  "url": "https://www.fnnews.com/news/202612281753245542",
+  "section": "ai",
+  "people": [],
+  "flash": false,
+  "official": false,
+  "also": []
+ },
+ {
+  "id": "1fddb80ba1",
+  "time": "2026-12-28T08:51:44+00:00",
+  "title": "[속보] 트럼프 \"쿠바에 지상군은 투입안해…월요일 기자회견\"",
+  "ko": "[속보] 트럼프 \"쿠바에 지상군은 투입안해…월요일 기자회견\"",
+  "lang": "ko",
+  "outlet": "연합뉴스",
+  "url": "https://www.yna.co.kr/view/AKR20261228149300009",
+  "section": "people",
+  "people": [
+   "트럼프"
+  ],
+  "flash": true,
+  "official": false,
+  "also": [
+   "파이낸셜뉴스"
+  ]
+ },
+ {
+  "id": "98b3eb5186",
+  "time": "2026-12-28T08:51:41+00:00",
+  "title": "트럼프 \"반도체통제법, 막진 않지만 서명 안할것\"…자동발효 수순(종합2보)",
+  "ko": "트럼프 \"반도체통제법, 막진 않지만 서명 안할것\"…자동발효 수순(종합2보)",
+  "lang": "ko",
+  "outlet": "뉴시스",
+  "url": "https://www.newsis.com/view/NISX20261228_0003926360",
+  "section": "ai",
+  "people": [
+   "트럼프"
+  ],
+  "flash": false,
+  "official": false,
+  "also": []
+ },
+ {
+  "id": "17f3f7bc71",
+  "time": "2026-12-28T08:50:56+00:00",
+  "title": "Trump says US hit military targets in Cuba",
+  "ko": "Trump says US hit military targets in Cuba",
+  "lang": "en",
+  "outlet": "Reuters",
+  "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPSmN0ZVBEYU9RbDg4aU9CTmxUN1VQeGdIeUpZRll1eXFHc3o1Wk9fQlBlUzRSLVJRZ3pyOUdBTE1PM1E0S05kc0x5MlpZZWxWcjNBbXdZTTNSVzg2QjVVU3lGTWI3cVhmV0FzeklHOHAyTTRGcUhOSVZFZWRLazJaOWgwNmRkMTNGSlZjWlltbDduaEpJQk1pUzVxTXdoTFg0ZWVhYllidFAydm1RbFpvdE9B?oc=5",
+  "section": "people",
+  "people": [
+   "트럼프"
+  ],
+  "flash": false,
+  "official": false,
+  "also": [
+   "Politico",
+   "The Hill"
+  ]
+ },
+ {
+  "id": "754e42439e",
+  "time": "2026-12-28T08:47:48+00:00",
+  "title": "[속보] 트럼프 \"쿠바 추가 공격은 예상 안해\"…보복시 대응 시사",
+  "ko": "[속보] 트럼프 \"쿠바 추가 공격은 예상 안해\"…보복시 대응 시사",
+  "lang": "ko",
+  "outlet": "연합뉴스",
+  "url": "https://www.yna.co.kr/view/AKR20261228148800071",
+  "section": "people",
+  "people": [
+   "트럼프"
+  ],
+  "flash": true,
+  "official": false,
+  "also": []
+ },
+ {
+  "id": "bb7f1019e7",
+  "time": "2026-12-28T08:46:40+00:00",
+  "title": "이해민 AI수석 \"모두의 AI, 고난도 추론 격차 인정\"",
+  "ko": "이해민 AI수석 \"모두의 AI, 고난도 추론 격차 인정\"",
+  "lang": "ko",
+  "outlet": "파이낸셜뉴스",
+  "url": "https://www.fnnews.com/news/202612281746527153",
+  "section": "ai",
+  "people": [],
+  "flash": false,
+  "official": false,
+  "also": []
+ },
+ {
+  "id": "4dc306ee4e",
+  "time": "2026-12-28T08:46:21+00:00",
+  "title": "\"실무경험 청년 AI·첨단산업 재교육…'쉬었음 청년' 채용 기업에 세액공제\" [정책&인물]",
+  "ko": "\"실무경험 청년 AI·첨단산업 재교육…'쉬었음 청년' 채용 기업에 세액공제\" [정책&인물]",
+  "lang": "ko",
+  "outlet": "파이낸셜뉴스",
+  "url": "https://www.fnnews.com/news/202612281746334380",
+  "section": "ai",
+  "people": [],
+  "flash": false,
+  "official": false,
+  "also": []
+ },
+ {
+  "id": "0cb9c6db0d",
+  "time": "2026-12-28T08:45:41+00:00",
+  "title": "트럼프 쿠바 공습 소식에 달러강세·가상화폐 가격 하락",
+  "ko": "트럼프 쿠바 공습 소식에 달러강세·가상화폐 가격 하락",
+  "lang": "ko",
+  "outlet": "연합뉴스",
+  "url": "https://www.yna.co.kr/view/AKR20261228147200009",
+  "section": "money",
+  "people": [
+   "트럼프"
+  ],
+  "flash": false,
+  "official": false,
+  "also": []
+ },
+ {
+  "id": "c8670cd950",
+  "time": "2026-12-28T08:44:40+00:00",
+  "title": "美 반도체 규제·AI 거품 우려…내년 아시아 증시 변동성 확대 전망",
+  "ko": "美 반도체 규제·AI 거품 우려…내년 아시아 증시 변동성 확대 전망",
+  "lang": "ko",
+  "outlet": "뉴시스",
+  "url": "https://www.newsis.com/view/NISX20261228_0003926267",
+  "section": "ai",
+  "people": [],
+  "flash": false,
+  "official": false,
+  "also": []
+ },
+ {
+  "id": "693cda2eb5",
+  "time": "2026-12-28T08:43:23+00:00",
+  "title": "스페이스X·메타 등 주요 AI기업 'CDS 프리미엄' 사상 최고",
+  "ko": "스페이스X·메타 등 주요 AI기업 'CDS 프리미엄' 사상 최고",
+  "lang": "ko",
+  "outlet": "파이낸셜뉴스",
+  "url": "https://www.fnnews.com/news/202612281743407911",
+  "section": "ai",
+  "people": [],
+  "flash": false,
+  "official": false,
+  "also": []
+ },
+ {
+  "id": "556dfa6faa",
+  "time": "2026-12-28T08:43:22+00:00",
+  "title": "\"내년 체르노빌급 'AI 대재앙' 올 수도\"",
+  "ko": "\"내년 체르노빌급 'AI 대재앙' 올 수도\"",
+  "lang": "ko",
+  "outlet": "파이낸셜뉴스",
+  "url": "https://www.fnnews.com/news/202612281743386225",
+  "section": "ai",
+  "people": [],
+  "flash": false,
+  "official": false,
+  "also": []
+ },
+ {
+  "id": "fc6fbec67d",
+  "time": "2026-12-28T08:43:20+00:00",
+  "title": "'AI 달러'에 무너진 유로화… '1유로=1달러' 되나",
+  "ko": "'AI 달러'에 무너진 유로화… '1유로=1달러' 되나",
+  "lang": "ko",
+  "outlet": "파이낸셜뉴스",
+  "url": "https://www.fnnews.com/news/202612281743342608",
+  "section": "ai",
+  "people": [],
+  "flash": false,
+  "official": false,
+  "also": []
+ },
+ {
+  "id": "1fa8da6141",
+  "time": "2026-12-28T08:43:16+00:00",
+  "title": "트럼프 '농가피해·대만 공격' 꺼내며 칩통제법 서명 거부",
+  "ko": "트럼프 '농가피해·대만 공격' 꺼내며 칩통제법 서명 거부",
+  "lang": "ko",
+  "outlet": "파이낸셜뉴스",
+  "url": "https://www.fnnews.com/news/202612281743333068",
+  "section": "ai",
+  "people": [
+   "트럼프"
+  ],
+  "flash": false,
+  "official": false,
+  "also": []
+ },
+ {
+  "id": "3e862ef223",
+  "time": "2026-12-28T08:41:54+00:00",
+  "title": "쿠바 공습에 엔/달러환율 162엔 후반대로…5개월 만에 최고",
+  "ko": "쿠바 공습에 엔/달러환율 162엔 후반대로…5개월 만에 최고",
+  "lang": "ko",
+  "outlet": "연합뉴스",
+  "url": "https://www.yna.co.kr/view/AKR20261228144600073",
+  "section": "money",
+  "people": [],
+  "flash": false,
+  "official": false,
+  "also": []
+ },
+ {
+  "id": "6771ac0a38",
+  "time": "2026-12-28T08:41:25+00:00",
+  "title": "고전번역원, 'AI 전략혁신위원회' 출범…'온라인 승정원' 준비",
+  "ko": "고전번역원, 'AI 전략혁신위원회' 출범…'온라인 승정원' 준비",
+  "lang": "ko",
+  "outlet": "연합뉴스",
+  "url": "https://www.yna.co.kr/view/AKR20261228146000005",
+  "section": "ai",
+  "people": [],
+  "flash": false,
+  "official": false,
+  "also": []
+ },
+ {
+  "id": "523f401baa",
+  "time": "2026-12-28T08:41:24+00:00",
+  "title": "금리·환율 흔들릴수록… 절세구조·자산배분에 집중해야 [PB의 머니 레시피]",
+  "ko": "금리·환율 흔들릴수록… 절세구조·자산배분에 집중해야 [PB의 머니 레시피]",
+  "lang": "ko",
+  "outlet": "파이낸셜뉴스",
+  "url": "https://www.fnnews.com/news/202612281741405290",
+  "section": "money",
+  "people": [],
+  "flash": false,
+  "official": false,
+  "also": []
+ },
+ {
+  "id": "7866b592de",
+  "time": "2026-12-28T08:39:01+00:00",
+  "title": "'ETF 아버지' 배재규 한투운용 사장 5연임",
+  "ko": "'ETF 아버지' 배재규 한투운용 사장 5연임",
+  "lang": "ko",
+  "outlet": "파이낸셜뉴스",
+  "url": "https://www.fnnews.com/news/202612281739133654",
+  "section": "money",
+  "people": [],
+  "flash": false,
+  "official": false,
+  "also": [
+   "한국경제"
+  ]
+ },
+ {
+  "id": "9fcd167ad0",
+  "time": "2026-12-28T08:38:55+00:00",
+  "title": "방향성 잃은 반도체주…삼성전자·SK하이닉스 쏠림 줄었다",
+  "ko": "방향성 잃은 반도체주…삼성전자·SK하이닉스 쏠림 줄었다",
+  "lang": "ko",
+  "outlet": "파이낸셜뉴스",
+  "url": "https://www.fnnews.com/news/202612281739107438",
+  "section": "ai",
+  "people": [],
+  "flash": false,
+  "official": false,
+  "also": []
+ },
+ {
+  "id": "d3c9b33476",
+  "time": "2026-12-28T08:38:52+00:00",
+  "title": "희비 갈린 中 기술주 ETF… 반도체 울고 로봇은 웃고",
+  "ko": "희비 갈린 中 기술주 ETF… 반도체 울고 로봇은 웃고",
+  "lang": "ko",
+  "outlet": "파이낸셜뉴스",
+  "url": "https://www.fnnews.com/news/202612281739086485",
+  "section": "ai",
+  "people": [],
+  "flash": false,
+  "official": false,
+  "also": []
+ },
+ {
+  "id": "944cdfb6fd",
+  "time": "2026-12-28T08:37:24+00:00",
+  "title": "HBM4E 다음은 HBM5…삼성·SK, '미세화·발열 제어' 승부수",
+  "ko": "HBM4E 다음은 HBM5…삼성·SK, '미세화·발열 제어' 승부수",
+  "lang": "ko",
+  "outlet": "뉴시스",
+  "url": "https://www.newsis.com/view/NISX20261228_0003926203",
+  "section": "ai",
+  "people": [],
+  "flash": false,
+  "official": false,
+  "also": []
+ },
+ {
+  "id": "1822c2e419",
+  "time": "2026-12-28T08:36:34+00:00",
+  "title": "\"거래되는 ETF 토큰만 56종… 노하우·상품 경쟁력이 좌우\" [토큰人사이트]",
+  "ko": "\"거래되는 ETF 토큰만 56종… 노하우·상품 경쟁력이 좌우\" [토큰人사이트]",
+  "lang": "ko",
+  "outlet": "파이낸셜뉴스",
+  "url": "https://www.fnnews.com/news/202612281736453324",
+  "section": "money",
+  "people": [],
+  "flash": false,
+  "official": false,
+  "also": []
+ },
+ {
+  "id": "372c3ea685",
+  "time": "2026-12-28T08:35:02+00:00",
+  "title": "포스코인터, 인니 가스전 4억4200만弗 투자",
+  "ko": "포스코인터, 인니 가스전 4억4200만弗 투자",
+  "lang": "ko",
+  "outlet": "파이낸셜뉴스",
+  "url": "https://www.fnnews.com/news/202612281735194516",
+  "section": "crypto",
+  "people": [],
+  "flash": false,
+  "official": false,
+  "also": []
+ },
+ {
+  "id": "ccb29ba819",
+  "time": "2026-12-28T08:35:02+00:00",
+  "title": "현대차 아트리아 AI vs 엔비디아… 자율주행 겨룬다",
+  "ko": "현대차 아트리아 AI vs 엔비디아… 자율주행 겨룬다",
+  "lang": "ko",
+  "outlet": "파이낸셜뉴스",
+  "url": "https://www.fnnews.com/news/202612281735171104",
+  "section": "ai",
+  "people": [],
+  "flash": false,
+  "official": false,
+  "also": []
+ },
+ {
+  "id": "48da9c83f0",
+  "time": "2026-12-28T08:34:59+00:00",
+  "title": "허태수 \"차원이 다른 변화 직면…에너지·화학에 AI 연결해 성장\"",
+  "ko": "허태수 \"차원이 다른 변화 직면…에너지·화학에 AI 연결해 성장\"",
+  "lang": "ko",
+  "outlet": "파이낸셜뉴스",
+  "url": "https://www.fnnews.com/news/202612281735118351",
+  "section": "ai",
+  "people": [],
+  "flash": false,
+  "official": false,
+  "also": []
+ },
+ {
+  "id": "2495ff0f2a",
+  "time": "2026-12-28T08:33:01+00:00",
+  "title": "LIG D&A, 5000억 자금조달… 재무 안정성 확보",
+  "ko": "LIG D&A, 5000억 자금조달… 재무 안정성 확보",
+  "lang": "ko",
+  "outlet": "파이낸셜뉴스",
+  "url": "https://www.fnnews.com/news/202612281733179511",
+  "section": "money",
+  "people": [],
+  "flash": false,
+  "official": false,
+  "also": []
+ },
+ {
+  "id": "9800142e79",
+  "time": "2026-12-28T08:31:54+00:00",
+  "title": "中 \"美칩통제법, 미중 합의 심각히 위배…시행시 단호히 반격\"",
+  "ko": "中 \"美칩통제법, 미중 합의 심각히 위배…시행시 단호히 반격\"",
+  "lang": "ko",
+  "outlet": "연합뉴스",
+  "url": "https://www.yna.co.kr/view/AKR20261228142900083",
+  "section": "ai",
+  "people": [],
+  "flash": false,
+  "official": false,
+  "also": []
+ },
+ {
+  "id": "7de596dbfc",
+  "time": "2026-12-28T08:30:56+00:00",
+  "title": "[현장]\"AI보다 카메라 본연의 가치\"…후지필름, 국내 시장 주목하는 이유는?",
+  "ko": "[현장]\"AI보다 카메라 본연의 가치\"…후지필름, 국내 시장 주목하는 이유는?",
+  "lang": "ko",
+  "outlet": "뉴시스",
+  "url": "https://www.newsis.com/view/NISX20261228_0003926260",
+  "section": "ai",
+  "people": [],
+  "flash": false,
+  "official": false,
+  "also": []
+ },
+ {
+  "id": "cef20f211d",
+  "time": "2026-12-28T08:27:55+00:00",
+  "title": "Taiwan Rejects Trump’s Claim That Island Is Part of China",
+  "ko": "Taiwan Rejects Trump’s Claim That Island Is Part of China",
+  "lang": "en",
+  "outlet": "New York Times",
+  "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPNHpJX19HTHM3dVFpQ19KT0NVbEJSdDRGYlpqWkFVSmMyWHFaWkFyN012ZUdDVkZ0Q3F2RnpMa2RYVzc4bUpBMlJIUmVid0xkcGVXN3k3T0I2SDlGUWJZQl9HOXl6bV9VbC0tMFo0djBqUHRQZVdBdUVmdVVmWE1OVg?oc=5",
+  "section": "people",
+  "people": [
+   "트럼프"
+  ],
+  "flash": false,
+  "official": false,
+  "also": []
+ },
+ {
+  "id": "f834575fad",
+  "time": "2026-12-28T08:25:50+00:00",
+  "title": "한은·예보 등 6개 기관 노조, 지방 이전 추진에 공동 대응(종합3보)",
+  "ko": "한은·예보 등 6개 기관 노조, 지방 이전 추진에 공동 대응(종합3보)",
+  "lang": "ko",
+  "outlet": "연합뉴스",
+  "url": "https://www.yna.co.kr/view/AKR20261228044653002",
+  "section": "money",
+  "people": [],
+  "flash": false,
+  "official": false,
+  "also": []
+ },
+ {
+  "id": "d75bf0d972",
+  "time": "2026-12-28T08:22:46+00:00",
+  "title": "Key Moments in Trump’s Pressure Campaign Against Cuba",
+  "ko": "Key Moments in Trump’s Pressure Campaign Against Cuba",
+  "lang": "en",
+  "outlet": "New York Times",
+  "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQSmJkdkM2VG56V0FOeTZ6cVRXLXpKTVk2YzlreV8tT0hEbmJURzhGODZVSnBLb05XVzlJdnpYUWU2ZVVCMHVDLWdONk81blAwSDRhcmtSanBwMjd6dnptT18wcFFpc203MnFNZUZSTHF5dm1XWldtY3Y4dXBFOWZuZmR6WkE?oc=5",
+  "section": "people",
+  "people": [
+   "트럼프"
+  ],
+  "flash": false,
+  "official": false,
+  "also": []
+ },
+ {
+  "id": "402f8c4387",
+  "time": "2026-12-28T08:21:21+00:00",
+  "title": "Trump says US has launched strikes on Cuba in a major escalation",
+  "ko": "Trump says US has launched strikes on Cuba in a major escalation",
+  "lang": "en",
+  "outlet": "ABC News",
+  "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNbENRTFZoSk80TXNoTHBuWVZHY1owei0ycmlOUHBCeHE5Q3BNOU9jLUtQcnhKRnR6RndjZU80UnRUemtYTEtjbGhFQWQxakdFcTBKb2tUcUFvY2k0UWx0THBNczBEbFpETF8yemk1RDNMZ3dBN3JkWmxibjFsdkRUWkMtVllNNEkzZlR6M25xRERJb25SRGtQNThGWl_SAaIBQVVfeXFMTkZYWlpuU2tHRnlKQmttb1plbzRjQnl2aTNHWWpmUElJVFRKS0hiWWgwcmh0Q0tteUlTc2UtdGFiaWx0YVZ4Z0Z3YV9NNE9LYWJNeVc4OXlQNFo5NEdHWlFfZURtZFZpLURQRlR4eUlFdnQyd1ZPZXREemtRUmdMS3kzbFo2RFpxVUkxWE9icGVMOXhBUUVtTHZEN0hfSDh1Z19n?oc=5",
+  "section": "people",
+  "people": [
+   "트럼프"
+  ],
+  "flash": false,
+  "official": false,
+  "also": [
+   "AP",
+   "Al Jazeera",
+   "Financial Times"
+  ]
+ },
+ {
+  "id": "04ee9a3aec",
+  "time": "2026-12-28T08:20:42+00:00",
+  "title": "Trump says U.S. launched ‘precision strike’ against Cuba",
+  "ko": "Trump says U.S. launched ‘precision strike’ against Cuba",
+  "lang": "en",
+  "outlet": "NPR",
+  "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9BNU5DOEw2YURxSC1URmkwdG81eWw2T3dCQlFBREJfYnpIQ0hVNUVzT0hXTjIwUmp6VUtWQ3JVYS02ckNDcFlXUzk5bG5hbXVIRVhaVng5UEtqUW1jbjFBYlNBQ3paVUgxeEZ2LV9QUWhrMm8?oc=5",
+  "section": "people",
+  "people": [
+   "트럼프"
+  ],
+  "flash": false,
+  "official": false,
+  "also": [
+   "ABC News",
+   "Al Jazeera",
+   "Financial Times",
+   "The Guardian"
+  ]
+ },
+ {
+  "id": "f7ce3f51ea",
+  "time": "2026-12-28T08:13:09+00:00",
+  "title": "트럼프, 또 너냐…2% 넘게 하락한 코스피, 더 두려운 내일",
+  "ko": "트럼프, 또 너냐…2% 넘게 하락한 코스피, 더 두려운 내일",
+  "lang": "ko",
+  "outlet": "한국경제",
+  "url": "https://www.hankyung.com/article/202612286349i",
+  "section": "kr",
+  "people": [
+   "트럼프"
+  ],
+  "flash": false,
+  "official": false,
+  "also": []
+ },
+ {
+  "id": "80fda3e192",
+  "time": "2026-12-28T08:02:01+00:00",
+  "title": "\"1년 이하 국고채 발행해 정부 자금조달 구조 다변화해야\"",
+  "ko": "\"1년 이하 국고채 발행해 정부 자금조달 구조 다변화해야\"",
+  "lang": "ko",
+  "outlet": "한국경제",
+  "url": "https://www.hankyung.com/article/202612286133i",
+  "section": "money",
+  "people": [],
+  "flash": false,
+  "official": false,
+  "also": []
+ },
+ {
+  "id": "ed876aea66",
+  "time": "2026-12-28T08:01:39+00:00",
+  "title": "'미래'보다 '현재' 택한 월가…美 가치주, 성장주 압도",
+  "ko": "'미래'보다 '현재' 택한 월가…美 가치주, 성장주 압도",
+  "lang": "ko",
+  "outlet": "파이낸셜뉴스",
+  "url": "https://www.fnnews.com/news/202612280903332908",
+  "section": "global",
+  "people": [],
+  "flash": false,
+  "official": false,
+  "also": []
+ },
+ {
+  "id": "8abcb2e4a6",
+  "time": "2026-12-28T07:49:08+00:00",
+  "title": "US launched 'precision strike against Cuba,' Trump says",
+  "ko": "US launched 'precision strike against Cuba,' Trump says",
+  "lang": "en",
+  "outlet": "ABC News",
+  "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOajZzMUFUSUl4Qk41YndDTGhnbDcwbmRCMmFDaEZ3RHVUMTU5cE1DUFMzVXVNUEJTYTNwWDZDUEhPYllaOThDRWlIU3pjclFYNGE4bWYwaWt1VVFjU1RvX2NSNVdLbnkxdXhUOGk5NV9mZ1pyc3liMnpkTTBxeDhNeVJONkNuaEgtZ3J6eUk1SEtPb2NNSVVv0gGcAUFVX3lxTE9oTmtKaG0xd2VNYmVLLU9TQUFqNkxjUWNkdjZiaUFLQ3c0YTdQUUpaZ0ljdlNCNUF2VmJ6UTN0U0YzcTFObmlNMjR0UDNGNkhNQUo3ZG9yaFpwdlNneHNMeW1UZjhRd19IUE9jZW5HV1BqTkIyZUVzQWZJdkZKOF8ya2haOG1Ic19aNmpsTWZCRkZsYUI5eWZRZGdhYQ?oc=5",
+  "section": "people",
+  "people": [
+   "트럼프"
+  ],
+  "flash": false,
+  "official": false,
+  "also": [
+   "Al Jazeera",
+   "NPR",
+   "Politico",
+   "The Guardian"
+  ]
+ },
+ {
+  "id": "9976294f22",
+  "time": "2026-12-28T07:45:00+00:00",
+  "title": "US launches ‘precision strike’ against Cuba, Trump says",
+  "ko": "US launches ‘precision strike’ against Cuba, Trump says",
+  "lang": "en",
+  "outlet": "The Guardian",
+  "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNZ3pObTVMUzJuYlZ6c0dZaVZPZ2FwTzhxQzYwdWRrOVAwcVZGeU9YTWdyR1o2YzRXVm9QUnlNbUpaTmVJQ3Z3X1FiVzJ2cEF6dUJXU1p2Z0txMWhTYjlxNUppazFGdUkyRmFNT3g0Y1VwdGphX3pkTUxlb3BhQk9LUUNnX2I?oc=5",
+  "section": "people",
+  "people": [
+   "트럼프"
+  ],
+  "flash": false,
+  "official": false,
+  "also": [
+   "ABC News",
+   "Al Jazeera",
+   "Financial Times",
+   "NPR"
+  ]
+ },
+ {
+  "id": "0ba783aa17",
+  "time": "2026-12-28T07:41:29+00:00",
+  "title": "AI시대, IT산업 투자 늘리지만 채용은 줄인다",
+  "ko": "AI시대, IT산업 투자 늘리지만 채용은 줄인다",
+  "lang": "ko",
+  "outlet": "파이낸셜뉴스",
+  "url": "https://www.fnnews.com/news/202612281622424158",
+  "section": "ai",
+  "people": [],
+  "flash": false,
+  "official": false,
+  "also": []
+ },
+ {
+  "id": "3841f65bc2",
+  "time": "2026-12-28T07:31:40+00:00",
+  "title": "\"정치 테마주가 보안 대장주로\"…안랩, 시총 100위 진입",
+  "ko": "\"정치 테마주가 보안 대장주로\"…안랩, 시총 100위 진입",
+  "lang": "ko",
+  "outlet": "한국경제",
+  "url": "https://www.hankyung.com/article/202612286164i",
+  "section": "kr",
+  "people": [],
+  "flash": false,
+  "official": false,
+  "also": []
+ },
+ {
+  "id": "e56ba90acb",
+  "time": "2026-12-28T07:30:19+00:00",
+  "title": "청와대 \"한은 세종 이전 협조해달라…반대를 위한 반대 안 돼\"",
+  "ko": "청와대 \"한은 세종 이전 협조해달라…반대를 위한 반대 안 돼\"",
+  "lang": "ko",
+  "outlet": "파이낸셜뉴스",
+  "url": "https://www.fnnews.com/news/202612281623022516",
+  "section": "money",
+  "people": [],
+  "flash": false,
+  "official": false,
+  "also": []
+ },
+ {
+  "id": "1d6c531e35",
+  "time": "2026-12-28T07:26:12+00:00",
+  "title": "코스피 '1월 효과' 통할까…외국인 복귀 3대 조건은 'SOX·환율·VKOSPI'",
+  "ko": "코스피 '1월 효과' 통할까…외국인 복귀 3대 조건은 'SOX·환율·VKOSPI'",
+  "lang": "ko",
+  "outlet": "한국경제",
+  "url": "https://www.hankyung.com/article/202612286013i",
+  "section": "kr",
+  "people": [],
+  "flash": false,
+  "official": false,
+  "also": []
+ },
+ {
+  "id": "27ebce4ebf",
+  "time": "2026-12-28T07:25:58+00:00",
+  "title": "농협은행, 국내외 가상자산 한눈에⋯통합조회 서비스 출시",
+  "ko": "농협은행, 국내외 가상자산 한눈에⋯통합조회 서비스 출시",
+  "lang": "ko",
+  "outlet": "파이낸셜뉴스",
+  "url": "https://www.fnnews.com/news/202612281608288002",
+  "section": "crypto",
+  "people": [],
+  "flash": false,
+  "official": false,
+  "also": []
+ },
+ {
+  "id": "1830d9fbbe",
+  "time": "2026-12-28T07:25:45+00:00",
+  "title": "AI가 작곡 돕고, 패션 제안한다...KAIST 기술성과, CES 2027 무대 오른다",
+  "ko": "AI가 작곡 돕고, 패션 제안한다...KAIST 기술성과, CES 2027 무대 오른다",
+  "lang": "ko",
+  "outlet": "파이낸셜뉴스",
+  "url": "https://www.fnnews.com/news/202612281245242582",
+  "section": "ai",
+  "people": [],
+  "flash": false,
+  "official": false,
+  "also": []
+ },
+ {
+  "id": "ed67a6a66b",
+  "time": "2026-12-28T07:25:24+00:00",
+  "title": "새해 첫 보금자리론 금리 동결…신혼부부·청년 최저 연 4%",
+  "ko": "새해 첫 보금자리론 금리 동결…신혼부부·청년 최저 연 4%",
+  "lang": "ko",
+  "outlet": "파이낸셜뉴스",
+  "url": "https://www.fnnews.com/news/202612281540202508",
+  "section": "money",
+  "people": [],
+  "flash": false,
+  "official": false,
+  "also": []
+ },
+ {
+  "id": "f7d71c3530",
+  "time": "2026-12-28T07:24:43+00:00",
+  "title": "[긴급] 미국, 쿠바 공습... 트럼프 \"아바나 항 군사시설 정밀 타격\"",
+  "ko": "[긴급] 미국, 쿠바 공습... 트럼프 \"아바나 항 군사시설 정밀 타격\"",
+  "lang": "ko",
+  "outlet": "파이낸셜뉴스",
+  "url": "https://www.fnnews.com/news/202612281619346121",
+  "section": "people",
+  "people": [
+   "트럼프"
+  ],
+  "flash": false,
+  "official": false,
+  "also": []
+ },
+ {
+  "id": "9acf1d3d16",
+  "time": "2026-12-28T07:24:35+00:00",
+  "title": "US carries out precision strike against Cuba targeting drones, missiles: Trump",
+  "ko": "US carries out precision strike against Cuba targeting drones, missiles: Trump",
+  "lang": "en",
+  "outlet": "South China Morning Post",
+  "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQYkVfalhoSERGNG1BUy1JcDROWTRfejhOUVdzeFgwdjFVUEcxLWZTUVl0c1JONWhiX28yVFAwaGdhSFJyRGM5dGd1U1g2LUhDQ1JZbWVTa2xCYTZEMDBMVVhsdXA2Q3hxVGFucUVKQUxwcUNscTUtT2ZzTkdVY1kwYUNidGpGQlNMTXVhTXZfWkxBSlkzOGc0c0EtWkNzemxkYUE2bDlVaEJVV3g2bjVZQk9BUmFZZVFxTy0wMmlfYmh1X3dxY21kZXFkMVY0RGw4Zk9JanJsaTN4QQ?oc=5",
+  "section": "people",
+  "people": [
+   "트럼프"
+  ],
+  "flash": false,
+  "official": false,
+  "also": [
+   "Al Jazeera"
+  ]
+ },
+ {
+  "id": "e5b6608b8b",
+  "time": "2026-12-28T07:23:20+00:00",
+  "title": "리츠협회·건축학회, 주택공급 확대 '맞손'…사업성 검토·장기자금 연계",
+  "ko": "리츠협회·건축학회, 주택공급 확대 '맞손'…사업성 검토·장기자금 연계",
+  "lang": "ko",
+  "outlet": "파이낸셜뉴스",
+  "url": "https://www.fnnews.com/news/202612281619230816",
+  "section": "money",
+  "people": [],
+  "flash": false,
+  "official": false,
+  "also": []
+ },
+ {
+  "id": "6e2e605efc",
+  "time": "2026-12-28T07:17:50+00:00",
+  "title": "다시 고개 든 美 인플레이션, '수요 과열' 아닌 일부 IT·유가 탓",
+  "ko": "다시 고개 든 美 인플레이션, '수요 과열' 아닌 일부 IT·유가 탓",
+  "lang": "ko",
+  "outlet": "한국경제",
+  "url": "https://www.hankyung.com/article/202612285944i",
+  "section": "money",
+  "people": [],
+  "flash": false,
+  "official": false,
+  "also": []
+ },
+ {
+  "id": "17ba5c6e15",
+  "time": "2026-12-28T07:17:41+00:00",
+  "title": "Trump says US launched strike against Cuba",
+  "ko": "Trump says US launched strike against Cuba",
+  "lang": "en",
+  "outlet": "Al Jazeera",
+  "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOakxLUVlZOGJZZXY1RUpBMERlQ0RYX3YtY2ZEcXJDczZvLWFHajg4aGtEd3RHWkpMc0pfVHBuMmhjM095ZUp6WHVnYmdmbmFSczZQbHNjWjZ1bjVjQnF3bGRCZEVoLXl0aXpYWFVXV0NjdlpZbW16Z0pnME5tSnVmTmVWVEtyUDN2bVZZRtIBkgFBVV95cUxQbWdUM3JrSVZxS3UwWkhhbTFrTmYxRjZudkdkQk45MWpFSUh1ZWFYZ3M5ZlhhZlVSRU8tZ3YtNVJyLVhVZHM2TW9qUmdQLVdkeHdBQWxMb0NtNGFfU3g5MTJaZkVtNnBpNHRMellPbUt5eHV2TzAwZlpfSTFUM3pIb1A2eVgzRTdSa1BFMkFpYW9kQQ?oc=5",
+  "section": "people",
+  "people": [
+   "트럼프"
+  ],
+  "flash": false,
+  "official": false,
+  "also": [
+   "ABC News",
+   "AP",
+   "Financial Times",
+   "NPR"
+  ]
+ },
+ {
+  "id": "6b6e15c7c4",
+  "time": "2026-12-28T07:17:41+00:00",
+  "title": "Donald Trump says US has launched ‘precision strike’ on Cuba",
+  "ko": "Donald Trump says US has launched ‘precision strike’ on Cuba",
+  "lang": "en",
+  "outlet": "Financial Times",
+  "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNcG51QUNyTGMzZi03bVE1cVFVLTlsc0l4T3VXcmcyYnQzQ0hQMzY4SXFCcGRYTXl2bzlwVFE0V0dNM1pmMTFWaEg0Z2FvelJpTkJ5Qmh2cENzWngyZXhZUk5RYXF0LWt2RUdSTDFPTjg3YnVBTXNDM2JBbEtjMlNEcVgyTHc?oc=5",
+  "section": "people",
+  "people": [
+   "트럼프"
+  ],
+  "flash": false,
+  "official": false,
+  "also": [
+   "ABC News",
+   "AP",
+   "Al Jazeera",
+   "NPR"
+  ]
+ },
+ {
+  "id": "0d0dbc2fd0",
+  "time": "2026-12-28T07:17:35+00:00",
+  "title": "'ETF 아버지' 배재규, 한투운용 대표 5연임 내정",
+  "ko": "'ETF 아버지' 배재규, 한투운용 대표 5연임 내정",
+  "lang": "ko",
+  "outlet": "한국경제",
+  "url": "https://www.hankyung.com/article/2026122861576",
+  "section": "money",
+  "people": [],
+  "flash": false,
+  "official": false,
+  "also": [
+   "파이낸셜뉴스"
+  ]
+ },
+ {
+  "id": "94e997d0fb",
+  "time": "2026-12-28T07:16:25+00:00",
+  "title": "[속보] 트럼프 \"쿠바 공습, 완전히 성공적\"",
+  "ko": "[속보] 트럼프 \"쿠바 공습, 완전히 성공적\"",
+  "lang": "ko",
+  "outlet": "파이낸셜뉴스",
+  "url": "https://www.fnnews.com/news/202612281616158928",
+  "section": "people",
+  "people": [
+   "트럼프"
+  ],
+  "flash": true,
+  "official": false,
+  "also": []
+ },
+ {
   "id": "710ca7a1c0",
   "time": "2026-12-28T02:26:53+00:00",
   "title": "주요 AI 기업들의 CDS 프리미엄 사상 최고치 경신... 차입 증가로 부도 위험도 상승",
@@ -4927,268 +6409,6 @@
   "people": [
    "트럼프"
   ],
-  "flash": false,
-  "official": false,
-  "also": []
- },
- {
-  "id": "52d89ac994",
-  "time": "2026-12-26T10:00:29+00:00",
-  "title": "To Grow an Empire, Rubio and Trump Embrace History as the Triumph of the Strong",
-  "ko": "To Grow an Empire, Rubio and Trump Embrace History as the Triumph of the Strong",
-  "lang": "en",
-  "outlet": "New York Times",
-  "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNQnY2MzJLVTI0UlI2amhiRUVQTmlyYURjYmJvaGtYOWYtRXhiSlJ1SElKaV9lU256VkhmcFhwR2xlbTlvajhrZjduc0p2WXpUMFcyZkltVkEwVndUd1NtNDFqMVNvME5oNjRzVWhjVUZtMWZqQXV6STVYbjRSSUs1ck9zWG0?oc=5",
-  "section": "people",
-  "people": [
-   "트럼프"
-  ],
-  "flash": false,
-  "official": false,
-  "also": []
- },
- {
-  "id": "cb97b702d2",
-  "time": "2026-12-26T10:00:19+00:00",
-  "title": "Trump Kept a Coal Plant Open. Now Its Neighbors Fear for Their Wells.",
-  "ko": "Trump Kept a Coal Plant Open. Now Its Neighbors Fear for Their Wells.",
-  "lang": "en",
-  "outlet": "New York Times",
-  "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOd3VQMWRhOGxIZEM0ZmRlM2p4Qm80d2NoOVlPdHpFcTlBU3RfM3N0SHc2Y0J0YlB4Q1VKM0Rvdjd6RlRMb2dPWGRpWkJVR0dGd0k2YW4ydzMyT1gxVHM1V2VBbGtRd0RHQUJ5UGlnckRSTWhkS29hS0drUVpzeE5acEVBU1FtNWMwN1d4V0VUZXZ0T0xZenN0bHpxREpzNURZdmdrYUZHeHY1WUh1VUJOb09Gc2pNUQ?oc=5",
-  "section": "people",
-  "people": [
-   "트럼프"
-  ],
-  "flash": false,
-  "official": false,
-  "also": []
- },
- {
-  "id": "13f65fcc41",
-  "time": "2026-12-26T09:54:17+00:00",
-  "title": "李대통령, 국힘에 '필버 철회' 요청…'한은 이전 반대' 비판도(종합2보)",
-  "ko": "李대통령, 국힘에 '필버 철회' 요청…'한은 이전 반대' 비판도(종합2보)",
-  "lang": "ko",
-  "outlet": "연합뉴스",
-  "url": "https://www.yna.co.kr/view/AKR20261226028452001",
-  "section": "money",
-  "people": [],
-  "flash": false,
-  "official": false,
-  "also": []
- },
- {
-  "id": "99ceb5203c",
-  "time": "2026-12-26T09:46:53+00:00",
-  "title": "Trump joins national outcry for justice as 2 boys charged with murder in fatal NYC subway beating",
-  "ko": "Trump joins national outcry for justice as 2 boys charged with murder in fatal NYC subway beating",
-  "lang": "en",
-  "outlet": "ABC News",
-  "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPQ1ZiUUVfOEJRUEJnLTdtdjMtLVJOMXV0VGI5MzZPdXN6b3A0aU5MRS1OeC1xblF5c1UwU29FRllvaWhONEp1WE1TOTRFdWFoNW5YbGV3VGJXM0oycmhOX2VRd19hYl8waEsxWXcyM2lteXduWDVaMXpTQXNNVUU0d19GSU9NWm5WeEVOMGNkOURSaHF3QTR30gGcAUFVX3lxTE9GLUF0QnVJT0c5Wld0SWxyVU54TTlLN1E3RHY5Q0xfTFp5RG9CdFZCa0Q3UDk5TDkyWExOWDZ6em11ZFdLMVlyQXUwUDJPNjlpY241a2lWc0Z5Wm9zZGUxa08zLXRkcGdqcGpYMlRZSXRsaE5rVFg1S3JxY0VsU0tpS2ZmZG01aUNBSkRRZGtNTXBTVVBTOUdKWmgxMw?oc=5",
-  "section": "people",
-  "people": [
-   "트럼프"
-  ],
-  "flash": false,
-  "official": false,
-  "also": []
- },
- {
-  "id": "165d7c34a7",
-  "time": "2026-12-26T09:42:42+00:00",
-  "title": "US warship seen near Cuba after Trump’s latest threat: What we know so far",
-  "ko": "US warship seen near Cuba after Trump’s latest threat: What we know so far",
-  "lang": "en",
-  "outlet": "Al Jazeera",
-  "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPcUNiUkE4NVRVZXpHaXlHM204bGZ3SlFydlZ4Uld3eTF4elIwVUNMQnh4aW9QUVVZWXpZLWpTcmNjNXZnN0JFOXFNNzVSbTNZREI5V2ZSbFlCS2t0WEZUaVl4aVZpdTF0bTJaOVB2dTBhekVJajk3Yno0NW94Nnh4S2RhR1ZaeXBvSlE4Y1FxMndWakVNSEVIUExsZTk0dGN3THM0eURfMmhkaHdMaTBkbVM5dy3SAboBQVVfeXFMTl9TaHNHU0tBZjNOSXdRSEt6RFZrMDBISlF0dTBOXzJqb1lkazdFM1lGaFY2SjRFOVBIVEF5TVZnUWFZUG5nQ1ZVdTNwdEtwOTdMSmlEWTNkaDExUTNSTDN6ZkxnYzdfcHRfckJ1R0N5U05pRkVUNC15SzkyUXVJRTNFZzJ5QmloSWJPelhJT0EzdVJWdEgya3R6dXhfT0gtQUJCM0dQb1lkS203SHE3TE5Uejc1Q21sdzR3?oc=5",
-  "section": "people",
-  "people": [
-   "트럼프"
-  ],
-  "flash": false,
-  "official": false,
-  "also": []
- },
- {
-  "id": "9fad2431b6",
-  "time": "2026-12-26T09:31:04+00:00",
-  "title": "별풍선 터지면 춤추는 로봇…SOOP, 피지컬 AI로 방송 돕는다",
-  "ko": "별풍선 터지면 춤추는 로봇…SOOP, 피지컬 AI로 방송 돕는다",
-  "lang": "ko",
-  "outlet": "연합뉴스",
-  "url": "https://www.yna.co.kr/view/AKR20261226045600017",
-  "section": "ai",
-  "people": [],
-  "flash": false,
-  "official": false,
-  "also": []
- },
- {
-  "id": "6c6e2d4e9f",
-  "time": "2026-12-26T09:21:39+00:00",
-  "title": "목소리까지 AI 학습에…독일 성우들, 넷플릭스에 반발",
-  "ko": "목소리까지 AI 학습에…독일 성우들, 넷플릭스에 반발",
-  "lang": "ko",
-  "outlet": "뉴시스",
-  "url": "https://www.newsis.com/view/NISX20261226_0003924433",
-  "section": "ai",
-  "people": [],
-  "flash": false,
-  "official": false,
-  "also": []
- },
- {
-  "id": "791d76a2bc",
-  "time": "2026-12-26T09:10:24+00:00",
-  "title": "野, 李대통령 '필버중단 요청·한은이전 반대비판'에 \"비겁·찌질\"(종합)",
-  "ko": "野, 李대통령 '필버중단 요청·한은이전 반대비판'에 \"비겁·찌질\"(종합)",
-  "lang": "ko",
-  "outlet": "연합뉴스",
-  "url": "https://www.yna.co.kr/view/AKR20261226032051001",
-  "section": "money",
-  "people": [],
-  "flash": false,
-  "official": false,
-  "also": []
- },
- {
-  "id": "783de70b98",
-  "time": "2026-12-26T09:06:00+00:00",
-  "title": "[속보]북한 해커들, AI로 얼굴 훔쳐…4억달러 가상화폐 탈취",
-  "ko": "[속보]북한 해커들, AI로 얼굴 훔쳐…4억달러 가상화폐 탈취",
-  "lang": "ko",
-  "outlet": "한국경제",
-  "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE45YjcxN2N5aWZGUHRXelZCMzZSMzh2UjdYeHhDWE4zTEZVN2RzNFktcVhjcU5SUnhsU054Snl1SEJOR2U5MUtMMEF6eEVKdE12dGZiYjF2Zk9lTnZRRHB1Q3hTUkFDTVpKV1Faeg?oc=5",
-  "section": "ai",
-  "people": [],
-  "flash": true,
-  "official": false,
-  "also": []
- },
- {
-  "id": "6c0826269e",
-  "time": "2026-12-26T05:00:00+00:00",
-  "title": "내 AI가 네 AI에게 연락했다…약속도 에이전트가 알아서 잡는 시대",
-  "ko": "내 AI가 네 AI에게 연락했다…약속도 에이전트가 알아서 잡는 시대",
-  "lang": "ko",
-  "outlet": "뉴시스",
-  "url": "https://www.newsis.com/view/NISX20261223_0003921758",
-  "section": "ai",
-  "people": [],
-  "flash": false,
-  "official": false,
-  "also": []
- },
- {
-  "id": "cc719577e3",
-  "time": "2026-12-26T05:00:00+00:00",
-  "title": "돈 더 주면 떠나는 외인들과 달랐다… 20만 달러 삭감 받아들이고 이제는 한국인이 되고 싶다는 디아즈",
-  "ko": "돈 더 주면 떠나는 외인들과 달랐다… 20만 달러 삭감 받아들이고 이제는 한국인이 되고 싶다는 디아즈",
-  "lang": "ko",
-  "outlet": "파이낸셜뉴스",
-  "url": "https://www.fnnews.com/news/202612261135598134",
-  "section": "money",
-  "people": [],
-  "flash": false,
-  "official": false,
-  "also": []
- },
- {
-  "id": "6d800b3784",
-  "time": "2026-12-26T04:59:03+00:00",
-  "title": "삼성전자 절반밖에 못 버는데 시총은 ‘맞짱’…도대체 뭐지? 마이크론",
-  "ko": "삼성전자 절반밖에 못 버는데 시총은 ‘맞짱’…도대체 뭐지? 마이크론",
-  "lang": "ko",
-  "outlet": "매일경제",
-  "url": "https://www.mk.co.kr/news/stock/12243168",
-  "section": "ai",
-  "people": [],
-  "flash": false,
-  "official": false,
-  "also": []
- },
- {
-  "id": "cb625e87a4",
-  "time": "2026-12-26T04:29:44+00:00",
-  "title": "'한은' 등 공공기관 이전 계획 공방…野 \"전면 재검토\" 與 \"불균형 방치가 '자해적'\"",
-  "ko": "'한은' 등 공공기관 이전 계획 공방…野 \"전면 재검토\" 與 \"불균형 방치가 '자해적'\"",
-  "lang": "ko",
-  "outlet": "뉴시스",
-  "url": "https://www.newsis.com/view/NISX20261226_0003924330",
-  "section": "money",
-  "people": [],
-  "flash": false,
-  "official": false,
-  "also": []
- },
- {
-  "id": "d92075b880",
-  "time": "2026-12-26T04:17:33+00:00",
-  "title": "\"돈 아낀 애플이 웃었다\"…AI 투자 속도 조절·주주보상 통했다",
-  "ko": "\"돈 아낀 애플이 웃었다\"…AI 투자 속도 조절·주주보상 통했다",
-  "lang": "ko",
-  "outlet": "파이낸셜뉴스",
-  "url": "https://www.fnnews.com/news/202612261307451840",
-  "section": "ai",
-  "people": [],
-  "flash": false,
-  "official": false,
-  "also": []
- },
- {
-  "id": "4ad149eed1",
-  "time": "2026-12-26T03:30:07+00:00",
-  "title": "北 해커들, 제미나이·챗GPT 등 美 AI로 암호화폐 등 훔쳐",
-  "ko": "北 해커들, 제미나이·챗GPT 등 美 AI로 암호화폐 등 훔쳐",
-  "lang": "ko",
-  "outlet": "뉴시스",
-  "url": "https://www.newsis.com/view/NISX20261226_0003924313",
-  "section": "ai",
-  "people": [],
-  "flash": false,
-  "official": false,
-  "also": []
- },
- {
-  "id": "1c822c626a",
-  "time": "2026-12-26T03:30:01+00:00",
-  "title": "외신이 본 '올 한해 대한한국'…\"AI 열풍 속 코스피는 반년 새 43% 하락\"",
-  "ko": "외신이 본 '올 한해 대한한국'…\"AI 열풍 속 코스피는 반년 새 43% 하락\"",
-  "lang": "ko",
-  "outlet": "한국경제",
-  "url": "https://www.hankyung.com/article/202612240831i",
-  "section": "ai",
-  "people": [],
-  "flash": false,
-  "official": false,
-  "also": []
- },
- {
-  "id": "405556b8d1",
-  "time": "2026-12-26T03:20:09+00:00",
-  "title": "Xi-Trump-Putin trilateral to AI in maths: top 10 SCMP expert interviews in 2026",
-  "ko": "Xi-Trump-Putin trilateral to AI in maths: top 10 SCMP expert interviews in 2026",
-  "lang": "en",
-  "outlet": "South China Morning Post",
-  "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOVE9EZnlMOEpRcHk3ai1oa1oxaTM0aXloRHBLM0JSV3JsZWpicWd2aDdKMEQ0R0RKMTBjbXpCY1ZYbVltOEZPWXA0M2lOazlqay1zajlObl9Kb09NMmdYOGg4M3VhY0RwekYxMW1rcF9PQ3JtZDJZWEhIUnpxeU9DZU9HYlNseTZpUHRiV1Vkc2Y3QjNfT3FPbGlLNy1VeVJlNU9Jbkx0MUlEZTFSZlNKazVRSFZBR2Nr0gG4AUFVX3lxTE9PdGZ0NXAtb1JZQ1M3cjNoeWlRanYycmhHMGpocTVqZDdEU0VURElvMC1VR24wUEJtdDZOVEhZV0N5MUxHVS1Bc0wxaGtQVUhoSVRZemxHN1g4MFdKMVZmMlE0eE9nTGdrMWkyUDh4MzZpOE5yTUZVNWpId013RkNBcTV6S0I1WTN1SUU3MDZ2dGRTYTRyVHEtYkRRRmhjdU1sTlVJVEd5TzVoeFlIRFZWRWt6dzE5T28?oc=5",
-  "section": "ai",
-  "people": [
-   "트럼프"
-  ],
-  "flash": false,
-  "official": false,
-  "also": []
- },
- {
-  "id": "39b1efa012",
-  "time": "2026-12-26T02:56:34+00:00",
-  "title": "\"AI에 목소리 빼앗길라\"…독일 성우들, 넷플릭스와 갈등",
-  "ko": "\"AI에 목소리 빼앗길라\"…독일 성우들, 넷플릭스와 갈등",
-  "lang": "ko",
-  "outlet": "연합뉴스",
-  "url": "https://www.yna.co.kr/view/AKR20261226029500009",
-  "section": "ai",
-  "people": [],
   "flash": false,
   "official": false,
   "also": []
