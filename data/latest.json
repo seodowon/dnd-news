@@ -1,372 +1,20 @@
 {
- "date": "2026-12-28",
- "generated_at": "2026-12-28T07:47:27.757171+09:00",
+ "date": "2026-12-29",
+ "generated_at": "2026-12-29T11:36:17.005115+09:00",
  "mode": "draft",
  "articles": [
   {
-   "headline": "SK하이닉스, HBM4E 8단 조기 양산",
+   "headline": "\"코스피 7,764 돼야 개미 본전…29조원 손실\"",
    "dek": "",
    "key_points": [],
    "body": [],
    "tags": [],
-   "section": "ai",
-   "importance": 10,
+   "section": "kr",
+   "importance": 8,
    "outlets": [
-    "AI타임스",
-    "SBS",
     "경향신문",
     "매일경제",
-    "블로터",
-    "서울신문",
-    "연합뉴스",
-    "전자신문",
-    "조선일보",
-    "한겨레",
-    "한국경제"
-   ],
-   "official": false,
-   "draft": true,
-   "sources": [
-    {
-     "n": 1,
-     "outlet": "한겨레",
-     "title": "SK하이닉스, 차세대 메모리 ‘HBM4E’ 8단 양산 개시",
-     "url": "https://www.hani.co.kr/arti/economy/marketing/1293787.html",
-     "published": "2026-12-27T22:47:24.474439+00:00"
-    },
-    {
-     "n": 2,
-     "outlet": "AI타임스",
-     "title": "SK하이닉스, 7세대 HBM4E 8단 조기 양산...삼성 추격에 대응",
-     "url": "https://www.aitimes.com/news/articleView.html?idxno=218902",
-     "published": "2026-12-27T16:05:00+00:00"
-    },
-    {
-     "n": 3,
-     "outlet": "조선일보",
-     "title": "삼성 추격에 ‘맞불’… 하이닉스, 7세대 HBM4E 양산 시작",
-     "url": "https://www.chosun.com/economy/tech_it/2026/12/28/2WDVIPBJSVFNHMXPIRJSOKE5PQ/",
-     "published": "2026-12-27T15:31:00+00:00"
-    },
-    {
-     "n": 4,
-     "outlet": "경향신문",
-     "title": "하이닉스, 차세대 ‘HBM4E’ 업계 첫 양산",
-     "url": "https://www.khan.co.kr/article/202612271949035/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
-     "published": "2026-12-27T10:49:03+00:00"
-    },
-    {
-     "n": 5,
-     "outlet": "블로터",
-     "title": "SK하이닉스, HBM4E 조기 양산…빅테크 수요 대응",
-     "url": "https://www.bloter.net/news/articleView.html?idxno=682466",
-     "published": "2026-12-27T10:07:23+00:00"
-    },
-    {
-     "n": 6,
-     "outlet": "매일경제",
-     "title": "하이닉스 HBM4E 승부수 … 12단 대신 8단 '조기 양산'",
-     "url": "https://www.mk.co.kr/news/business/12243742",
-     "published": "2026-12-27T08:19:21+00:00"
-    }
-   ],
-   "factcheck": null,
-   "score": 128,
-   "rank": 1,
-   "slug": "01"
-  },
-  {
-   "headline": "[속보] 트럼프 \"대중 반도체 수출통제법 서명 않겠다…미중관계 타격\"",
-   "dek": "",
-   "key_points": [],
-   "body": [],
-   "tags": [],
-   "section": "people",
-   "importance": 10,
-   "outlets": [
-    "SBS",
-    "뉴스1",
-    "매일경제",
     "서울경제",
-    "아시아경제",
-    "연합뉴스",
-    "이투데이",
-    "파이낸셜뉴스",
-    "한국경제",
-    "헤럴드경제"
-   ],
-   "official": false,
-   "draft": true,
-   "sources": [
-    {
-     "n": 1,
-     "outlet": "연합뉴스",
-     "title": "말 바꾼 트럼프 \"대중 칩통제법 서명않겠다\"…발효는 허용 방침(종합)",
-     "url": "https://www.yna.co.kr/view/AKR20261228008751071",
-     "published": "2026-12-27T22:36:52+00:00"
-    },
-    {
-     "n": 2,
-     "outlet": "매일경제",
-     "title": "트럼프 “대중 칩통제법 서명하지 않겠다…발효는 허용”",
-     "url": "https://www.mk.co.kr/news/world/12243829",
-     "published": "2026-12-27T22:07:19+00:00"
-    },
-    {
-     "n": 3,
-     "outlet": "아시아경제",
-     "title": "[속보]트럼프 \"대중 반도체 수출통제법 서명 안 하지만 발표 허용\"",
-     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9xZlVha2pwbnA3RDV1UEdvYlNaWmVyQzNMYmd2Y1BFYmpUTldlSG9oN0JvVUx3azk2N0hnV3hTczNiTlVuZWdCanhFNlJ5RVdyYWo4bW5HNEZLMlU5NmN0YQ?oc=5",
-     "published": "2026-12-27T21:51:53+00:00"
-    },
-    {
-     "n": 4,
-     "outlet": "연합뉴스",
-     "title": "트럼프 \"대중 반도체 수출통제법 서명 않고 발효 허용\"",
-     "url": "https://www.yna.co.kr/view/AKR20261228008700071",
-     "published": "2026-12-27T21:51:45+00:00"
-    },
-    {
-     "n": 5,
-     "outlet": "서울경제",
-     "title": "[속보] 트럼프 “대중 반도체 수출통제법 서명 않겠다…미중관계 타격”",
-     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5TUkc5UkxtMi1SQTQ5UVBYNnZ6TzRBNXRScEk1eDlZZXFNYmY4TmpJT2loMnpSdEZSZ2tYRDVsQkszTjhHQ3c4RDZXVU43eTV0dXfSAVNBVV95cUxPX1YyaUtZc1k3MjhBSkJvZmZoVlVaV2hZa0h2STJnM0FiRU1nWDFZYXk1RFVuUUdNV0U0MkE5akozc0NVZDA3VG5VOUg2NHJHc2NMSQ?oc=5",
-     "published": "2026-12-27T21:48:58+00:00"
-    },
-    {
-     "n": 6,
-     "outlet": "이투데이",
-     "title": "[속보] 트럼프 \"대중 반도체 수출통제법 발효는 허용\"⋯거부권 안쓸듯",
-     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE0tMTFoWTBJWGNDaFNqby1NbFkyNnh0TnhkbnRjbXI4ck1mWkRaMzBpSnliZG9KbEpUeTdQMVpuSExCRXNhODhyZnMxSDlTUi1ScjZISA?oc=5",
-     "published": "2026-12-27T21:48:00+00:00"
-    }
-   ],
-   "factcheck": null,
-   "score": 128,
-   "rank": 2,
-   "slug": "02"
-  },
-  {
-   "headline": "Trump says he won’t sign chips export control bill but it can become law without him",
-   "dek": "",
-   "key_points": [],
-   "body": [],
-   "tags": [],
-   "section": "people",
-   "importance": 7,
-   "outlets": [
-    "AP",
-    "Axios",
-    "BBC",
-    "CBS News",
-    "CNN",
-    "Forbes",
-    "NBC News",
-    "New York Times",
-    "Politico",
-    "Reuters",
-    "South China Morning Post",
-    "The Hill"
-   ],
-   "official": false,
-   "draft": true,
-   "sources": [
-    {
-     "n": 1,
-     "outlet": "BBC",
-     "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
-     "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
-     "published": "2026-12-27T22:45:37+00:00"
-    },
-    {
-     "n": 2,
-     "outlet": "CBS News",
-     "title": "Trump says he won't sign chip export bill, but will allow it to move forward",
-     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPNGdqNFQtUHdTc0FINnJDUkZmcGNyQnh6QU0za3RqYkNOVEViQjA0bS01S0Z2TFpyNnJLczhhUDR0REt0QWNFb0dWWDE0eURnMVktRnJzUmxiTjF5aXdxT1FuRHM2T3NQN3dlbHFzLUR1dG5SSUlVNGl0RklHWGo1YnNlX0ZGLUF1Wk9uZ1hiT1pvdw?oc=5",
-     "published": "2026-12-27T22:22:30+00:00"
-    },
-    {
-     "n": 3,
-     "outlet": "New York Times",
-     "title": "Trump Says He Will Not Sign A.I. Chip Bill",
-     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxORzBnZDVRRnQzV1A2U2Q5V0NkcW14NUZLX2ktY1pyekxXclpYMk16dkxDOFJGMzY2RWdNaXBYMjNFdU52WExWMmdOeXAzY3dUNUJpSWJVN0tMbWRrWHNLdmNRNy1tZlFwVjFTUmhXZ3pfRklwYUg0TkFrbXFDZ1Y0OXUyS29FSWZDUm5YR2V6OFVZaElnVlMtTA?oc=5",
-     "published": "2026-12-27T22:19:55+00:00"
-    },
-    {
-     "n": 4,
-     "outlet": "Forbes",
-     "title": "Trump Walks Back Support For AI Chip Control Bill—Says He Will Not Sign It",
-     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNR3Y2d1NyWi1fcDFwTU9xb1h3bXp0T0NZblprNTZFb05vczV6bC16Uk56SmpVVGlzQ1B3ZmRxVUxUZTM1TU95QVFsOWVGZWZxc3FWZDNsZnF6eXhrWThBZXpSZmItVEhZWDB3LTZ4R3lacnVSMjg4X0NlWEdRb1ZCN3picGtRb2pLM3lRckNRT3JZSFlMTlN5VG9WLXBBLXFKMDJSaTdLWGpidzJiaHRyYnQ2UTJJd1BESXRfN3Y5UEY0dw?oc=5",
-     "published": "2026-12-27T22:10:08+00:00"
-    },
-    {
-     "n": 5,
-     "outlet": "South China Morning Post",
-     "title": "Breaking | Trump won’t sign ‘misguided’ China chip bill but will let it become law",
-     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPOXBtekt3RVNVMzFwTjBFQ2x6R1ZocjFZeFUzRXFEWlp5eFF5NU1QVVE5b0ljQlV0dmFSNHgzc2NIdndVNV94NmpYOW15ZG9icU81Y0F4NzdGMWsyaGtFN0RCQ3kxNHNuWU1DYVZFYXEwRnpzMXdNM0x1YXRSYldoUlBWLUJKYTFzZEVGZWxjQzcyZXh6WUdHQlN2S3h6SlpHeU5MamU3R2J2UEpveHNWZ0RzRU1rWDBfQ3NNRjB2X19tNXdG0gHEAUFVX3lxTFB0VkYybUNVbjg1b2k1eEdaVGhYems3YkVMcXVVUl9sSVdveHp1SUkySDVmRjgyMWp3UC1FbEVDVjBEV3Q5VDctakpWYUljX0otMTJ6VTNCT3ZVX1BZNFBoQTV6RXdMU3c4dmY0dTF2TVI1WFdTb3JfaG1SRkhjTVVfeTVsalp4MXFuR0VLanJ6WS1CSXB6Z2tWX1FTQzFpV0x5Nm1lUnllQkw2R1JwVVhQY3o4dHhmUkxpeG9vajcxWFptMkI?oc=5",
-     "published": "2026-12-27T22:04:26+00:00"
-    },
-    {
-     "n": 6,
-     "outlet": "AP",
-     "title": "Trump says he won’t sign chips export control bill but it can become law without him",
-     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPa3RMaS1tNHR6NmJWeVp1WGo2SXlDZ2hLcGZCalhITFhoWDNKdlBRVjhkUzBxOGppLVEyQnJNc3VQYU4tM3FHZUdFc2ZEc3FzTUxzeGF2aWxzN2pMTzR0ZjhNWTJFVFpZQmtMTG5ZZXBqR1RGU0JXLVlBRHlRWnZyaG15QVJwaXZXazhYS0dNZzJaQWFSMUh3QQ?oc=5",
-     "published": "2026-12-27T22:04:00+00:00"
-    }
-   ],
-   "factcheck": null,
-   "score": 98,
-   "rank": 3,
-   "slug": "03"
-  },
-  {
-   "headline": "Trump seeks to ban Somalis from sending money from US to Somalia",
-   "dek": "",
-   "key_points": [],
-   "body": [],
-   "tags": [],
-   "section": "people",
-   "importance": 5,
-   "outlets": [
-    "Al Jazeera",
-    "Axios",
-    "CNN",
-    "Reuters",
-    "South China Morning Post",
-    "The Hill",
-    "Wall Street Journal",
-    "Washington Post"
-   ],
-   "official": false,
-   "draft": true,
-   "sources": [
-    {
-     "n": 1,
-     "outlet": "Washington Post",
-     "title": "Trump says he will ban remittances to Somalia from U.S.-based migrants",
-     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPVE0tN2x6MTFDYmE3Qk4wQmlOMkJLNFJabFBfamRudFQzUnhwV3hQb0tvR0pSOHhJRzF2Mm5pZW1CeFExWE42RGlrbEtZX3ZPNlJWc1dydHBja3d1SzQzWXFzLTh4QjBNYkprQWtUTXZkbEdvbUtONlpTTDBDVWpHZzdiTDFidmwyalNlbW1aZktXdmVKTW9PU0VXU3lQSnBRS3h3MHVzY1hHblYzc0E1bE5B?oc=5",
-     "published": "2026-12-27T22:20:00+00:00"
-    },
-    {
-     "n": 2,
-     "outlet": "The Hill",
-     "title": "Trump announces plan to ban money transfers from US to Somalia, citing alleged welfare fraud",
-     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQTnJUdHF5czdGVUlfTEtRTmVVa3BJZmNQNVVXb1NOTUMzbU15NW02U0FjRU5VYXRla01TeHZPbF9LTEU1UFp4LVV4T1h4SWlEQ0RxdmVaZXJoVjRQSjdoOHp1UXF2VlViNXRfeEEydmhPQzljT1U0Yl9WOW9XU3hHTThyckhMTFY1d1QweVBIRdIBlAFBVV95cUxPUzItaTEyaHI0cmFzcFJEazhETDY1aUZUYlc1ZU94dDA2SjNzRVJPVXYtUnRDa29RUkc1Szd1WUN4aUhkN2hrNExycVBYeVl3WHZQNUJLZ1lRd0xQYWhDRUF2ZGRfR3ptQ21pTFRxeEJZcndsMFMwOUdVaG5CNE5CYV93a2pvd0FSUGEtaUI4QUJLbXRi?oc=5",
-     "published": "2026-12-27T21:11:00+00:00"
-    },
-    {
-     "n": 3,
-     "outlet": "Reuters",
-     "title": "Trump seeks to ban remittances from US to Somalia",
-     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxORy04X1FzeGQ2cGNlNllDM195ejBrbHZPV09rd0FyckFFOHI3WG44Nl9wVldaeGt5UWpIaGVlY25DNkM1VnBPcHJmNGZOLVlEaXZTS0U5RjlZT3Z6VHpNRXViSi01bGhPSVZsOUpRempjcTJOaXVlMlo0NGhuYWhQdWxCejQ3TUt3dy1CWENtS2pmZXI2QzR1MThsd084ejh6YTkw?oc=5",
-     "published": "2026-12-27T20:49:32+00:00"
-    },
-    {
-     "n": 4,
-     "outlet": "Al Jazeera",
-     "title": "Trump threatens US remittance ban to stop alleged Somali ‘scammers’",
-     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNWi16TUdSWGJrRXU0bzM3OWtuSmMzanROaFEwdVJZdGRsQ1Y3cnpxcXktQzlGQV9PeUl6WVA1WHdXQUJ3aEdmc3RCRDE0S3c3cWRkYWh2Qk45azlVTGpuVHNPUnAwYm9SQXBNSHExcU9MSUIzSlFSdGlXcWcxVjRfcEdSeXRoQmdsaFNobzh5NGo5LTBLYkRVSkRIZVd0aTRWWms5MDk3OVM5MG_SAbABQVVfeXFMTjZEdWJqcU9vZ0Q0V0RlanJ3RDh2NDNqN1B2bjVEUTBGUVJVMFRaYXVqeXBBWTRyU3p2V3lPaEU5S2V6SDloOXE0MGRld3hMaHpkSk41Mm9QM3cycU5aRjEzNlJzMERrSkJBSlpoaUVENlc2VWZ2aUplZi0xaVhwczg4bmlESGJ1M2xRYVNva19VQ3N4RW9va1FHRGJWMGF2dUJld0pQc0Vuekc3aFd0VEc?oc=5",
-     "published": "2026-12-27T20:47:04+00:00"
-    },
-    {
-     "n": 5,
-     "outlet": "Wall Street Journal",
-     "title": "Trump Plans Ban on Money Sent to Somalia",
-     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPcGpmYmdpa0JOT1hPU2FkVDNFeVhpMGk4MmNRV2xYU2R4aEFrZFB5ZTN3bmFCVnkxYVhzVWxfeDZRVUFNbGZuZWFhMU5RSWlfZ05Qd0pXTWFKY2EzLVdiUUloR2o4Q2ZyYUFkWW1NLWFUTFQ5TTNUVEV6V3JWNTVTM1p1RE5fOWRsOXRSZUdn?oc=5",
-     "published": "2026-12-27T20:39:00+00:00"
-    },
-    {
-     "n": 6,
-     "outlet": "Axios",
-     "title": "Trump wants to stop Americans from sending money to Somalia",
-     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5WWnZYcFlqZk1TMDR4NmdsaXpLVDVjOWpaS1l5ZlNPeU5qWnNoSTJXS0E5MzJiX1FkMTdmV0tDS3dJYjkwRUhhdTlTNVNidHF0MlAwY0ZMUjhUQjBfeTZsZlZiRjA2TjR2R1IxSkVtN1U2YUlKVjdITXAyaHA?oc=5",
-     "published": "2026-12-27T20:35:24+00:00"
-    }
-   ],
-   "factcheck": null,
-   "score": 78,
-   "rank": 4,
-   "slug": "04"
-  },
-  {
-   "headline": "Lawmakers warn Trump against military action in Cuba as U.S. flexes muscle",
-   "dek": "",
-   "key_points": [],
-   "body": [],
-   "tags": [],
-   "section": "people",
-   "importance": 5,
-   "outlets": [
-    "ABC News",
-    "Al Jazeera",
-    "NBC News",
-    "NPR",
-    "New York Times",
-    "Reuters",
-    "TechCrunch",
-    "Wall Street Journal"
-   ],
-   "official": false,
-   "draft": true,
-   "sources": [
-    {
-     "n": 1,
-     "outlet": "TechCrunch",
-     "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
-     "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
-     "published": "2026-12-27T22:15:00+00:00"
-    },
-    {
-     "n": 2,
-     "outlet": "Reuters",
-     "title": "US Democrats, some Republicans warn against Trump attack on Cuba",
-     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPaEcxNjRUNGtmeW1Hc3pBMFZNV29hQlU3Vk1XSW92SmFaS2R3QVZCN0ZFRDJNbGlZQTZzZ3ZfSDdSWGxKMlhNS2s4UEpXVEZXOFFwOVlTelJWRERybDEzRXVoWWZFX0pINVBiNVQ3cHJEY3hIMXI0dzhyZTMxWGpfZWctd3NVQ0Jva0Jpb191dkp2UE0zSkI4SVZxVXpWX25MMllBRnNzTVY?oc=5",
-     "published": "2026-12-27T22:09:43+00:00"
-    },
-    {
-     "n": 3,
-     "outlet": "Wall Street Journal",
-     "title": "Trump Warns Chinese Invasion of Taiwan ‘Inevitable’ After Congress Passes Chip Bill",
-     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOREJRNHRtRFUtZlJPOUI0YUxTTzFaU1RuRkgxQTMzVUhQRlI3MjJZXzAxY2xQVDNtOUFWalZWOWdVR2NrQm5zbmhWeW5fNjZGLThHYWpUd29CVWFMUFNsS21hSUVhNmQ3cW1SNUE4S01ValcyZzhNWUdqZWxTamZYUnJtWGFQMUtRblFCOXJWcXJuV1ZZNlZ4cFdXVEwwV2NsTTRqSGVyOEZYTU1ZWk1VZ2x4UloyOVJ4MFU4dVpqVQ?oc=5",
-     "published": "2026-12-27T21:53:00+00:00"
-    },
-    {
-     "n": 4,
-     "outlet": "New York Times",
-     "title": "Lawmakers Warn Trump Against Military Action in Cuba",
-     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1pbVNaRGVMbGZKWVpYWDJma2FicWV5X3BwTlFseHZlaVdzVndZajdGa0NsYkdfdDhIU3ZkY2ZsanNLUGI3S21WakQ4VUZ0YVZuYlVIbVVuM2ZuajZGU0xCWGpBbWZPdEpzOXMyMVZCdVZCM29RVGhzVw?oc=5",
-     "published": "2026-12-27T21:29:11+00:00"
-    },
-    {
-     "n": 5,
-     "outlet": "NPR",
-     "title": "Lawmakers warn Trump not to attack Cuba as US flexes its muscle",
-     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPRXBCYm4xQmxXdDlNaERPSm9rZnlvY05mNTJ2cXRhVDAtQmk0anFSclBWVmt6c3VGUkNkSEI2UEFHbnRGVmV5Nmtlai1MeUNqanZ2cm5wdnFwNHRiMzZfMGVRM0pvZWhmVlhZUWctSHZJelRRRW5vNzBSR2hORDRBNGFxVktockU3VUZDQ1JwbmxZUV9qOS1kQ25Ed29XS3NENWd1dU1QWThYeXJT?oc=5",
-     "published": "2026-12-27T21:12:10+00:00"
-    },
-    {
-     "n": 6,
-     "outlet": "NBC News",
-     "title": "Democrats tell Trump not to take military action against Cuba",
-     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNMi1WN05JNWhWRDAzMUFfZzVGenBMR1R6UFFUa1E0djZMcTVPSXpPVUdtUDhkZFZyWVh3MWV1bEJrRFJjNG9JMUdrSXhrQTBwSFFGaktmUFdkUTZSNnZzbUpLeFFwOVlMSm9Eem1UQlVSVGhPTEdNU2dpQ0tudVVpUzRPa1hsZ19uWkZTajNJLVdfRWlkVm9Mcl9mSUxkdEdxOFhmOTI0Q0treGNGU08wVQ?oc=5",
-     "published": "2026-12-27T19:45:48+00:00"
-    }
-   ],
-   "factcheck": null,
-   "score": 78,
-   "rank": 5,
-   "slug": "05"
-  },
-  {
-   "headline": "李대통령, 한은 노조위원장에 \"세종 갈 이유 스스로 밝혀…선비정신 발휘하길\"",
-   "dek": "",
-   "key_points": [],
-   "body": [],
-   "tags": [],
-   "section": "money",
-   "importance": 6,
-   "outlets": [
-    "매일경제",
     "연합뉴스",
     "조선일보",
     "파이낸셜뉴스"
@@ -376,38 +24,353 @@
    "sources": [
     {
      "n": 1,
-     "outlet": "파이낸셜뉴스",
-     "title": "李대통령, 한은 노조위원장에 \"세종 갈 이유 스스로 밝혀…선비정신 발휘하길\"",
-     "url": "https://www.fnnews.com/news/202612272140275927",
-     "published": "2026-12-27T12:45:39+00:00"
+     "outlet": "매일경제",
+     "title": "개미 본전은 코스피 7764...산타랠리도 실종",
+     "url": "https://www.mk.co.kr/news/economy/12244874",
+     "published": "2026-12-29T01:27:54+00:00"
     },
     {
      "n": 2,
+     "outlet": "파이낸셜뉴스",
+     "title": "\"코스피 7764 돼야 본전\"…고점에 산 개미, 외국인 48조 벌 때 29조 잃었다",
+     "url": "https://www.fnnews.com/news/202612290707020930",
+     "published": "2026-12-29T00:14:16+00:00"
+    },
+    {
+     "n": 3,
+     "outlet": "서울경제",
+     "title": "개인 올해 코스피서 29조 잃었다…본전 찾으려면 7764까지 올라야 [마켓시그널]",
+     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9qWmpUVkdYd1NWRzFCVFFnZ1FCSm1ZWXBUbDZFSFh5OVhiQllsR2RhbFN5YVZnbVZHZ0hzWG9Oa3NQSmw5MXJIVl9hb1gyLWhqMmfSAVNBVV95cUxNUmhhQ1ZrMjR5VlI1dzM1ZkdsdkxEcnZKTlFGdjBmbWNPQi1BQ3lybWhTM3RLbW84S21LSUswRGJSNG9kVmJFVDVTYXN0Z2FQdDN0TQ?oc=5",
+     "published": "2026-12-29T00:13:49+00:00"
+    },
+    {
+     "n": 4,
+     "outlet": "연합뉴스",
+     "title": "\"코스피 7,764 돼야 개미 본전…29조원 손실\"",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBwMHpUZ2V0bnE0RDhNcFkzaEduaUpoOFNadXN5RG9LeS1Sa2xJalgteWJVZ2ZiS3g3Qk9Fa2Q3bjhvc29mWVhYUkhoWm5pNlpGakJLWF9RaUg1NGVXcGJzOTFmaTRObmM?oc=5",
+     "published": "2026-12-29T00:04:00+00:00"
+    },
+    {
+     "n": 5,
      "outlet": "조선일보",
-     "title": "李대통령 “한은 노조위원장, 세종 이전 선비정신 제대로 발휘해 달라”",
-     "url": "https://www.chosun.com/economy/economy_general/2026/12/27/MUZTMNRWGI3TSZBVMFQWCZRXMI/",
-     "published": "2026-12-27T12:03:03+00:00"
+     "title": "코스피 7764까지 올라야 개미 본전...고점에 물려 29조원 손실 추정",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOSzRnQXA5UWZtUGhmelYtNWYxTTRuUVFXUldsZjdZZXd6M1g1MG1LN01mblVyNWx5dXgyTk9ZNVAwcmlTQmZjRXZEX1dmQU9DVHVGQkYwTHR6cC10b1docEI1akgwOTJtcHJYc0tWcGs4Mm1Yb1N5SW10MTNjX1hIbQ?oc=5",
+     "published": "2026-12-28T23:22:00+00:00"
+    },
+    {
+     "n": 6,
+     "outlet": "경향신문",
+     "title": "얼어붙은 내 주식에 언제 볕 들까…리더스인덱스, “코스피 7764까지 올라야 본전”",
+     "url": "https://www.khan.co.kr/article/202612290727001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
+     "published": "2026-12-28T22:27:00+00:00"
+    }
+   ],
+   "factcheck": null,
+   "score": 102,
+   "rank": 1,
+   "slug": "01"
+  },
+  {
+   "headline": "[속보] 코스피, 0.82% 오른 5,181.18 개장",
+   "dek": "",
+   "key_points": [],
+   "body": [],
+   "tags": [],
+   "section": "kr",
+   "importance": 8,
+   "outlets": [
+    "뉴스핌",
+    "매일경제",
+    "서울경제",
+    "연합뉴스",
+    "전자신문",
+    "파이낸셜뉴스"
+   ],
+   "official": false,
+   "draft": true,
+   "sources": [
+    {
+     "n": 1,
+     "outlet": "뉴스핌",
+     "title": "코스피, 0.82% 오른 5181.18 개장",
+     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9nN1VEcGR1VmVSUG1HeUVVdE41NHlnR3RTb1dGc0I4SU1tdjNVWi13MnY4MW9hblFJbDJLeFVLQ1RmaXI1d1dnZ0kwVUJKeFBqS0hIbk1MMHlZcGNt?oc=5",
+     "published": "2026-12-29T00:26:00+00:00"
+    },
+    {
+     "n": 2,
+     "outlet": "전자신문",
+     "title": "美 쿠바 공습에 뉴욕 증시 하락…코스피, 0.82% 상승 5181.18 개장",
+     "url": "https://www.etnews.com/20261229000090",
+     "published": "2026-12-29T00:24:09+00:00"
     },
     {
      "n": 3,
      "outlet": "연합뉴스",
-     "title": "李대통령 \"한은 노조위원장, 선비정신으로 지방 이전 앞장서길\"",
-     "url": "https://www.yna.co.kr/view/AKR20261227060600001",
-     "published": "2026-12-27T11:46:27+00:00"
+     "title": "코스피, 0.82% 오른 5,181.18 개장…코스닥도 강세",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5GdlBWOGIwVVlUMktPNmo1SE9aaXYxeU1OaXNoYklVQmY1NVdwYTFjdjZETlBmOW9zeXRVc1JUN1hsMFVCS3c1alpkNXQyTU1JZE5kYVBPdnhVWWRWZlpVRi1xT0thdUk?oc=5",
+     "published": "2026-12-29T00:11:00+00:00"
     },
     {
      "n": 4,
-     "outlet": "파이낸셜뉴스",
-     "title": "이 대통령 \"한은 노조위원장, 세종 가야 할 이유 스스로 밝혀\"",
-     "url": "https://www.fnnews.com/news/202612272029071870",
-     "published": "2026-12-27T11:35:13+00:00"
+     "outlet": "서울경제",
+     "title": "코스피, 0.82% 오른 5180선 출발",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE94dkpkSGMxSE1CT2Y5cWdLSE81bTBGZDhJVmtwOVlPQnI2bnVNazhqRnh4cDlSZU1wRkY4V1NNRUljekdPaThEZ1NvaVljbGtMUzVNdkZONWhMc0FVTUlEUU5hNUg?oc=5",
+     "published": "2026-12-29T00:10:07+00:00"
     },
     {
      "n": 5,
-     "outlet": "매일경제",
-     "title": "李대통령, 한은 노조위원장 발언에 “세종 이전 이유 스스로 밝혀” 직격",
-     "url": "https://www.mk.co.kr/news/economy/12243798",
-     "published": "2026-12-27T11:31:48+00:00"
+     "outlet": "연합뉴스",
+     "title": "[속보] 코스피, 0.82% 오른 5,181.18 개장",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5QVDJfXzRLc3Z2cGNzWkVMYlUwcmt0MGtlUi1vLWtPMy1jYWs3elZRRzg1dWIzaWdFQU54b2N4bmRsR0NtcUlXZ1pTMlNFY1hOb1ItbE5qRG91dUNzajd2NTB6ZkthUUE?oc=5",
+     "published": "2026-12-29T00:10:00+00:00"
+    },
+    {
+     "n": 6,
+     "outlet": "연합뉴스",
+     "title": "[속보] 코스피 0.82% 오른 5181.18 출발…코스닥 0.52% ↑",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1Ickpmb3F0LWVtT2VIZWJXVmMwVk1TY2lpNjIxcHRCSDZJMmZuSnRTaUlhSjk1bFZ5SW9oWHBjM1dSNGFiR3JNeU5VYUNVdjNGNWtOcHhrblhQZWN0eFZ4OTNnZ3JpTk0?oc=5",
+     "published": "2026-12-29T00:10:00+00:00"
+    }
+   ],
+   "factcheck": null,
+   "score": 102,
+   "rank": 2,
+   "slug": "02"
+  },
+  {
+   "headline": "뉴욕증시, 美쿠바 공습·반도체 규제에 하락…나스닥 0.4%↓(종합)",
+   "dek": "",
+   "key_points": [],
+   "body": [],
+   "tags": [],
+   "section": "ai",
+   "importance": 8,
+   "outlets": [
+    "SBS",
+    "뉴시스",
+    "문화일보",
+    "연합뉴스",
+    "이데일리",
+    "한국경제"
+   ],
+   "official": false,
+   "draft": true,
+   "sources": [
+    {
+     "n": 1,
+     "outlet": "연합뉴스",
+     "title": "뉴욕증시, 美쿠바 공습·반도체 규제에 하락…나스닥 0.4%↓(종합)",
+     "url": "https://www.yna.co.kr/view/AKR20261229010351072",
+     "published": "2026-12-28T22:14:29+00:00"
+    },
+    {
+     "n": 2,
+     "outlet": "한국경제",
+     "title": "美 쿠바 공습·대중 반도체 규제에 기술주 약세…나스닥 0.38%↓ [뉴욕증시 브리핑]",
+     "url": "https://www.hankyung.com/article/2026122971546",
+     "published": "2026-12-28T22:03:49+00:00"
+    },
+    {
+     "n": 3,
+     "outlet": "문화일보",
+     "title": "[속보]美, 쿠바 공습에 뉴욕증시 일제 하락…나스닥 0.4%↓",
+     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5HeklxWmRYYjcyTHZ6eDd2QTRpbUtvX3o4bGJ5U2VCRWZvUHVTby1jZHN6SXVRbTJ0bnZPcGQ0WW90STlmT3RldVQ2dWVhcEZs?oc=5",
+     "published": "2026-12-28T21:51:19+00:00"
+    },
+    {
+     "n": 4,
+     "outlet": "이데일리",
+     "title": "[속보] 쿠바 공습·中 반도체 규제에 뉴욕증시 하락…나스닥 0.37%↓",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPUG5xMkYwcGJzQWZxeW1JOWo5bnFGN3NnTnZFcHNscW5RLVQzcWMwSGdiVUNfdllfOUJ2MzJZalRhbkhmYjBmR05YTGtteFFTNXFBMHY5X25PWU5fN3l3aDEyVWdSVE5KOHZic0ZxdDlENmJYTm9BLUZJVERXTHNIXw?oc=5",
+     "published": "2026-12-28T21:26:46+00:00"
+    },
+    {
+     "n": 5,
+     "outlet": "뉴시스",
+     "title": "뉴욕증시, 칩 통제법·쿠바 공습 속 하락 마감…나스닥 0.38%↓",
+     "url": "https://www.newsis.com/view/NISX20261229_0003926757",
+     "published": "2026-12-28T21:23:40+00:00"
+    },
+    {
+     "n": 6,
+     "outlet": "SBS",
+     "title": "[속보] 쿠바 공습·대중 규제에 뉴욕증시 하락 마감…나스닥 -0.38%",
+     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5OV19kVTltSFZOQmh0NFBaYjNTd0ZaeHNIZ3VZdlpIUjZmR3JDeHlMQU5iM1JVWWpTbkpaNV9objlDaFFtRFVWNzNZdXBRWWdkMDJWZURzVF_SAVhBVV95cUxOTldfZFU5bUhWTkJodDRQWmIzU3dGWnhzSGd1WXZaSFI2ZkdyQ3h5TEFOYjNSVVlqU25KWjVfaG45Q2hRbURVVjczWXVwUVlnZDAyVmVEc1Rf?oc=5",
+     "published": "2026-12-28T21:03:00+00:00"
+    }
+   ],
+   "factcheck": null,
+   "score": 102,
+   "rank": 3,
+   "slug": "03"
+  },
+  {
+   "headline": "Trump offers scattered rationale in defending Cuba strikes",
+   "dek": "",
+   "key_points": [],
+   "body": [],
+   "tags": [],
+   "section": "people",
+   "importance": 7,
+   "outlets": [
+    "ABC News",
+    "Axios",
+    "CNBC",
+    "NBC News",
+    "NPR",
+    "Politico",
+    "Reuters",
+    "Semafor",
+    "The Guardian",
+    "The Hill",
+    "Wall Street Journal"
+   ],
+   "official": false,
+   "draft": true,
+   "sources": [
+    {
+     "n": 1,
+     "outlet": "ABC News",
+     "title": "Democrats vow to quickly restrain Trump on Cuba once they take power in Congress",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQZVNvdWtvbDZJYzZ6WjV6QkluVEduUHZ5XzBTUWx1UGYzdS1XYXdZc21ub1NiTFRNS1JDSGJ0Y3lpOFY5ZzBaY1cwc3RuNUNfeEZkb1JQQno0V0xsTENiUDdGUi0wVm1fOU56dW9qdkVLX1Rya2t6Wk9rSWFBdWhWeFpOcWNLSzFFZk82Z3lMWlBPTWpiSy1PRW41X0dRY0hT0gGmAUFVX3lxTE9nNlZ0V0RmeW5KdGdYbUdXeE9sdVl0bUZEd1hZYTJNZ3V6aHlVWW1HNHEzQlBzWmtBNjlnQzlMcTdJTnJJR21nV0Y3VTlaUmlKQV9qVEp5S1RiRkt5dkhiOVBCbW9mZjRzeEJvdFdVQm5tN0VRbmR3RUgtTWlDQVc0ODNqQ0l5amt6M2hLbWt2ZkhIcVliR3ZReWlEQ1ZpZE9nc0ZpS1E?oc=5",
+     "published": "2026-12-29T01:48:17+00:00"
+    },
+    {
+     "n": 2,
+     "outlet": "Politico",
+     "title": "Potential 2028 Democrats seize on Trump’s Cuba strikes",
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNX20xaHFlNVpDOGMzMmloTExBYTQtZVQzSHNlZ2pTNmd0c3dKTnVub05fWmJ2aEhOSnd4NGdxQ0VkMFFrUDB4RXc0M2JoVm9xMTIzcGdsYUM5M3hWSXJYVUxUb3lKMlBPU0YwV3RJWHlENnVmbTB4dHFBZUtGdjlva3E2U3hzZVBoTmFzMVU4dXl1elE?oc=5",
+     "published": "2026-12-29T01:30:00+00:00"
+    },
+    {
+     "n": 3,
+     "outlet": "NBC News",
+     "title": "Trump offers scattered rationale in defending Cuba strikes",
+     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQakt3Rkd1LUJoTW5ITFhjcXJNREtfQVdlZlNENE5mTHh2RWk3cUw4bl9jUEI2UnNrMF9NQjVtSmNnWVVWVm9RTGdIUzB5OXhZeFgza2wwNThTRnhDUlg5MnFlUnVEczFOMFBPUlFOVDEwZG9HWWFQTzZZT2J6Z2JDN1c5Q2djS2dkdEVMcURwaW1qbHlRQUxYVHVwLTJXRGQxR3E3SzRnelp3YmFsTHJvV1dmdHctVDdtQjk4?oc=5",
+     "published": "2026-12-29T00:03:00+00:00"
+    },
+    {
+     "n": 4,
+     "outlet": "Axios",
+     "title": "Inside Democrats' game plan to fight Trump on Cuba",
+     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOc2xZV2ZBUlFWeWhVMGFNRUZ0SEJuR0wtYkd2cW1KYVR2TWJLTmZnc1U3dTNadUFMQThQX2RhdDhDNUI4Z3hYQmU1eFJqYUNoR3kzb3lPWmQwdC1MaktZQjFtY3d2eU1ta1hFNXVfN1NCTEFzRjNON2V0NklaeDBJemRZMl8yR0dLUlE?oc=5",
+     "published": "2026-12-28T23:46:33+00:00"
+    },
+    {
+     "n": 5,
+     "outlet": "The Hill",
+     "title": "Le Pen criticizes Cuba strikes; Trump lashes out at Macron",
+     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPTGVvVGFTaFhjYjlKTXhxakwtVzdHZUJFR2twV2g2Q01RN2Z3VkhDZEhRYUNNREYxa3R2SnFLc1lHazdtNTIwdWtSSUIzcU5fd3R4a280dzloZnYyLUV2MWJ6ZThnUXdHTzJYT1E3cHVmdnJnV2piaE9NeVg3Z0htNFROa2lLTWRE0gGOAUFVX3lxTFBmMHVMNDZzbzk1eWVlYXZYa0YteUlzdUpWQzVySnVlWDczQUVZOG1LSHlRTUNLWWt6UHNodkhKMmswYWlUWFFHM3dsbjRPbXF1Yk56Q2tfb3FUc0ZXVE5qdU96bDY1YXl0aVJnek03ejVfV1Vlc2psZ3lISkd0M0llV2UtYXlrV1RlTDl4ZlE?oc=5",
+     "published": "2026-12-28T20:10:00+00:00"
+    },
+    {
+     "n": 6,
+     "outlet": "Wall Street Journal",
+     "title": "Trump’s Rationale That Cuba Posed Drone Threat to U.S. Draws Scrutiny",
+     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNWnpHUHU1SFZYNlIxMlJoVENqdHo0WXhsT0VJZWljY19UamxKaEwzQkFMajN6bWJPUDN0eUROQ3dUNTlXZV9aT0NNYnd4bXdhYmsweVk1akNNZHYtaTRRRklaWjZKbGFWVjYzQTl6WjVOTFlzbmJOcXhKd240RklubW1iSk5xQk9CaW1tTHBUSkwzSzE2OVpta192QlYwdDdRRWJEVTNmdWlZbnBSSzVhdmFtUS0tMU56bk5lS0xyU2w?oc=5",
+     "published": "2026-12-28T19:49:00+00:00"
+    }
+   ],
+   "factcheck": null,
+   "score": 98,
+   "rank": 4,
+   "slug": "04"
+  },
+  {
+   "headline": "‘AI 부정행위’ 세무사 수석 여자친구 압수수색…공범 정황 포착",
+   "dek": "",
+   "key_points": [],
+   "body": [],
+   "tags": [],
+   "section": "ai",
+   "importance": 6,
+   "outlets": [
+    "뉴시스",
+    "동아일보",
+    "연합뉴스",
+    "파이낸셜뉴스"
+   ],
+   "official": false,
+   "draft": true,
+   "sources": [
+    {
+     "n": 1,
+     "outlet": "파이낸셜뉴스",
+     "title": "'AI 부정행위' 세무사 수석 합격자 여자친구 압수수색…공범 정황 포착",
+     "url": "https://www.fnnews.com/news/202612291103250874",
+     "published": "2026-12-29T02:17:55+00:00"
+    },
+    {
+     "n": 2,
+     "outlet": "연합뉴스",
+     "title": "경찰, '세무사 수석' 여자친구 압수수색…부정행위 도운 혐의",
+     "url": "https://www.yna.co.kr/view/AKR20261229076800004",
+     "published": "2026-12-29T02:06:50+00:00"
+    },
+    {
+     "n": 3,
+     "outlet": "뉴시스",
+     "title": "경찰, 'AI 커닝' 세무사 수석 여자친구 압수수색…공범 의심",
+     "url": "https://www.newsis.com/view/NISX20261229_0003927303",
+     "published": "2026-12-29T02:00:01+00:00"
+    },
+    {
+     "n": 4,
+     "outlet": "동아일보",
+     "title": "‘AI 부정행위’ 세무사 수석 여자친구 압수수색…공범 정황 포착",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0wU2FPRnlBSmdIRXFHM0JJZXhEcE85ci1TZ0I3dFR5VzB1d1o3NWYtcUUtX1BqYmlSZUkzR0lJNmE2dU1VMUpTRXZpQWVCWi1NVWV0T1ZfOTF5RF9YV3U2cjlJZHpTdjM0MllocGRxcUpoSVdGelHSAWZBVV95cUxNeWI0ZjlpcU5HMzFtYTVTQy1aQVdDRVBrTmgyWXE1R1cxTWNVaUZ2d3lKMThnMUlpb05UMXQyNDdUQ2t3UGR4RjBMcDYzOVJDM2VuNWIxVjdsemNKYUlPU1RCV0lwU3c?oc=5",
+     "published": "2026-12-29T01:54:51+00:00"
+    }
+   ],
+   "factcheck": null,
+   "score": 76,
+   "rank": 5,
+   "slug": "05"
+  },
+  {
+   "headline": "싱가포르, 엔비디아 칩 밀수 의혹 메가스피드 기소",
+   "dek": "",
+   "key_points": [],
+   "body": [],
+   "tags": [],
+   "section": "ai",
+   "importance": 6,
+   "outlets": [
+    "AI타임스",
+    "뉴시스",
+    "연합뉴스",
+    "한국경제"
+   ],
+   "official": false,
+   "draft": true,
+   "sources": [
+    {
+     "n": 1,
+     "outlet": "한국경제",
+     "title": "엔비디아 서버 2300억원어치 넘겼나…싱가포르, 메가스피드 첫 기소",
+     "url": "https://www.hankyung.com/article/202612297574i",
+     "published": "2026-12-29T00:27:25+00:00"
+    },
+    {
+     "n": 2,
+     "outlet": "AI타임스",
+     "title": "싱가포르, 메가스피드 첫 형사기소...엔비디아 서버 576대 불법 이전 혐의",
+     "url": "https://www.aitimes.com/news/articleView.html?idxno=218941",
+     "published": "2026-12-28T17:15:02+00:00"
+    },
+    {
+     "n": 3,
+     "outlet": "연합뉴스",
+     "title": "싱가포르, 엔비디아 칩 밀수 의혹 메가스피드 기소",
+     "url": "https://www.yna.co.kr/view/AKR20261228124400009",
+     "published": "2026-12-28T07:05:03+00:00"
+    },
+    {
+     "n": 4,
+     "outlet": "뉴시스",
+     "title": "싱가포르, 엔비디아 칩 中 우회 수출 의혹 메가스피드 기소",
+     "url": "https://www.newsis.com/view/NISX20261228_0003925829",
+     "published": "2026-12-28T04:56:46+00:00"
     }
    ],
    "factcheck": null,
@@ -416,58 +379,116 @@
    "slug": "06"
   },
   {
-   "headline": "코인베이스 성탄절에 해킹당해…1천억원대 유출 추정",
+   "headline": "코스닥 새내기株 12년 만에 최소…올해 코스닥 신규상장 65곳",
    "dek": "",
    "key_points": [],
    "body": [],
    "tags": [],
-   "section": "crypto",
+   "section": "kr",
    "importance": 6,
    "outlets": [
-    "SBS",
-    "연합뉴스",
-    "한국경제",
-    "헤럴드경제"
+    "이데일리",
+    "전자신문",
+    "조선일보",
+    "한국경제"
    ],
    "official": false,
    "draft": true,
    "sources": [
     {
      "n": 1,
-     "outlet": "헤럴드경제",
-     "title": "코인베이스, 성탄절에 해킹당했다…1158억원 유출 추정",
-     "url": "https://biz.heraldcorp.com/article/10980852",
-     "published": "2026-12-27T12:02:55+00:00"
+     "outlet": "조선일보",
+     "title": "코스닥 새내기株 12년 만에 최소…올해 코스닥 신규상장 65곳",
+     "url": "https://www.chosun.com/economy/stock-finance/2026/12/29/GY3DSZDBMZTDKOJQMQYDGNRYGI/",
+     "published": "2026-12-29T02:15:04+00:00"
     },
     {
      "n": 2,
-     "outlet": "SBS",
-     "title": "코인베이스 성탄절에 해킹당해…1천억 원대 유출 추정",
-     "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008911229",
-     "published": "2026-12-27T05:56:00+00:00"
+     "outlet": "이데일리",
+     "title": "올해 코스닥 신규상장 65곳…한파 속 AI·방산은 약진",
+     "url": "http://www.edaily.co.kr/news/newspath.asp?newsid=02879846645683440",
+     "published": "2026-12-29T00:46:33+00:00"
     },
     {
      "n": 3,
      "outlet": "한국경제",
-     "title": "코인베이스, 크리스마스 자금 유출…\"피해액 1158억원 추산\"",
-     "url": "https://www.hankyung.com/article/2026122738337",
-     "published": "2026-12-27T03:09:35+00:00"
+     "title": "올해 코스닥 신규상장 65곳…2014년 이후 최소",
+     "url": "https://www.hankyung.com/article/2026122976266",
+     "published": "2026-12-29T00:39:25+00:00"
     },
     {
      "n": 4,
-     "outlet": "연합뉴스",
-     "title": "코인베이스 성탄절에 해킹당해…1천억원대 유출 추정",
-     "url": "https://www.yna.co.kr/view/AKR20261227026900002",
-     "published": "2026-12-27T02:55:12+00:00"
+     "outlet": "전자신문",
+     "title": "코스닥 신규상장 12년 만에 최저…AI·방산은 바이오 추월",
+     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBYeDdxbE45Ni1DRFRvUTBOX1hVbklicTdjcmpMdDJUS0RYWXdhck9DLVFzU2lvdTM1SnJyMURvMVZiNGg5TUlGbHFjaUQ2dw?oc=5",
+     "published": "2026-12-29T00:24:03+00:00"
     }
    ],
    "factcheck": null,
-   "score": 76,
+   "score": 74,
    "rank": 7,
    "slug": "07"
   },
   {
-   "headline": "[단독] 삼성전자도 뚫렸다, 반도체 협력사 ‘해킹’ 여파…개인정보 1625건 유출",
+   "headline": "코스피, 1% 반등하며 5200선…삼전닉스도 강세",
+   "dek": "",
+   "key_points": [],
+   "body": [],
+   "tags": [],
+   "section": "kr",
+   "importance": 6,
+   "outlets": [
+    "매일경제",
+    "아시아경제",
+    "파이낸셜뉴스",
+    "한국경제"
+   ],
+   "official": false,
+   "draft": true,
+   "sources": [
+    {
+     "n": 1,
+     "outlet": "파이낸셜뉴스",
+     "title": "반도체주 회복세에…코스피 5200선 터치 [fn오전시황]",
+     "url": "https://www.fnnews.com/news/202612291105290616",
+     "published": "2026-12-29T02:11:42+00:00"
+    },
+    {
+     "n": 2,
+     "outlet": "한국경제",
+     "title": "코스피, 개인 매수에 강세…5200선 등락",
+     "url": "https://www.hankyung.com/article/2026122979866",
+     "published": "2026-12-29T01:56:45+00:00"
+    },
+    {
+     "n": 3,
+     "outlet": "아시아경제",
+     "title": "코스피, 1% 반등하며 5200선…삼전닉스도 강세",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9iVHVHY0RHWE9PRms3OEx3d29IWFNWdEQ5bHRIT25SN0xUc1pLdllNRHNVNmxRNFpxVFNqaUZLNW5MZmo2bmlJUnprNElNUHhQWW9JdXVGVmdMakF1U1Z6UA?oc=5",
+     "published": "2026-12-29T01:04:11+00:00"
+    },
+    {
+     "n": 4,
+     "outlet": "매일경제",
+     "title": "배당락에도 삼전닉스 반등…코스피 장중 5200선 회복",
+     "url": "https://www.mk.co.kr/news/stock/12244780",
+     "published": "2026-12-29T00:26:01+00:00"
+    },
+    {
+     "n": 5,
+     "outlet": "매일경제",
+     "title": "기관 1.9조 샀지만 삼전닉스 때문에…코스피, 5200선 내줘",
+     "url": "https://www.mk.co.kr/news/stock/12244208",
+     "published": "2026-12-28T06:57:46+00:00"
+    }
+   ],
+   "factcheck": null,
+   "score": 74,
+   "rank": 8,
+   "slug": "08"
+  },
+  {
+   "headline": "’쿠바 공습’ 악재에도…코스피, 장 초반 상승세",
    "dek": "",
    "key_points": [],
    "body": [],
@@ -475,7 +496,371 @@
    "section": "ai",
    "importance": 5,
    "outlets": [
-    "경향신문",
+    "YTN",
+    "연합뉴스",
+    "이데일리"
+   ],
+   "official": false,
+   "draft": true,
+   "sources": [
+    {
+     "n": 1,
+     "outlet": "연합뉴스",
+     "title": "’쿠바 공습’ 악재에도…코스피, 장 초반 상승세",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB3ci1kcFotSElOcGpiR3AtZ1h6Vm1lUTBrWHlxWjBVRkZrVXcyS0tWLTkySlJmdzVEZXlOTmdWYVRKSzdPYzY4T3RvUUZTdGhCbm9TeW9xeElXZGREZURwSm5tUGM2Rkk?oc=5",
+     "published": "2026-12-29T01:38:00+00:00"
+    },
+    {
+     "n": 2,
+     "outlet": "YTN",
+     "title": "코스피 상승 출발...쿠바 공습·반도체 악재에도 오름세",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE02UlJmMjZUNEJoSkZEUy1fQllqeHFwaFNLOHc4LUw2RVlvWFpPY0VvTVpraWJyS3lBZ3NtcFdvbnZRbDlyMVY0RkNtcF9rc0sxblZQZjNkb3J2TzFYeld4SzR1cFZVemZJWTNUZmNwRQ?oc=5",
+     "published": "2026-12-29T01:23:00+00:00"
+    },
+    {
+     "n": 3,
+     "outlet": "이데일리",
+     "title": "[속보]美 반도체법·쿠바 공습에도 코스피 1%대 상승",
+     "url": "http://www.edaily.co.kr/news/newspath.asp?newsid=02735526645683440",
+     "published": "2026-12-29T00:04:16+00:00"
+    }
+   ],
+   "factcheck": null,
+   "score": 63,
+   "rank": 9,
+   "slug": "09"
+  },
+  {
+   "headline": "[속보] 李대통령 “국민과 약속 지키는데 방해와 장애물 너무 많아”",
+   "dek": "",
+   "key_points": [],
+   "body": [],
+   "tags": [],
+   "section": "money",
+   "importance": 5,
+   "outlets": [
+    "매일경제",
+    "연합뉴스",
+    "중앙일보"
+   ],
+   "official": false,
+   "draft": true,
+   "sources": [
+    {
+     "n": 1,
+     "outlet": "연합뉴스",
+     "title": "李대통령 \"국민과 약속 지키는데 방해 많아…돌멩이 도움 필요\"",
+     "url": "https://www.yna.co.kr/view/AKR20261229046300001",
+     "published": "2026-12-29T00:54:45+00:00"
+    },
+    {
+     "n": 2,
+     "outlet": "중앙일보",
+     "title": "[속보] 이 대통령 \"국민과 약속 지키는데 방해 너무 많아”...한은 사태 관련 호소",
+     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE13aEJRV20zY1BTR0wxWFhDcHQteUs4cDQ0bm10NUEzN25XeWxrRmRqRFdUcnA5YnNkUUxyT3BmS1JUNHJVVFZHV1pNSmJEX0J2R01RRzZISnN6Q1VvOVpPWlh3?oc=5",
+     "published": "2026-12-29T00:08:00+00:00"
+    },
+    {
+     "n": 3,
+     "outlet": "매일경제",
+     "title": "[속보] 李대통령 “국민과 약속 지키는데 방해와 장애물 너무 많아”",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE40aU1WVXc3cVVqSUx6eHRmRzdWaEdQal9zaW9FRkdSd2NCZ3huOUF4NFdDeTY1ZXF0THZ3V1gzZlFkM1ZVY2szalFNTUkxdEs2Zl9xQVpB?oc=5",
+     "published": "2026-12-29T00:05:54+00:00"
+    }
+   ],
+   "factcheck": null,
+   "score": 63,
+   "rank": 10,
+   "slug": "10"
+  },
+  {
+   "headline": "美국방부, CXMT 中군사기업 명단서 제외…메모리주 약세",
+   "dek": "",
+   "key_points": [],
+   "body": [],
+   "tags": [],
+   "section": "ai",
+   "importance": 5,
+   "outlets": [
+    "연합뉴스",
+    "전자신문",
+    "한국경제"
+   ],
+   "official": false,
+   "draft": true,
+   "sources": [
+    {
+     "n": 1,
+     "outlet": "한국경제",
+     "title": "美 국방부, 中 D램 기업 CXMT 군사기업 명단서 제외",
+     "url": "https://www.hankyung.com/article/202612297541i",
+     "published": "2026-12-29T00:50:20+00:00"
+    },
+    {
+     "n": 2,
+     "outlet": "전자신문",
+     "title": "美 국방부, 中 CXMT '군사기업' 명단서 제외…K-메모리 견제 변수 부상",
+     "url": "https://www.etnews.com/20261229000050",
+     "published": "2026-12-28T22:47:29+00:00"
+    },
+    {
+     "n": 3,
+     "outlet": "한국경제",
+     "title": "CXMT 中군사기업 명단서 제외, 쿠바 공습…반도체주 약세[월가 업&다운]",
+     "url": "https://www.hankyung.com/article/202612297135i",
+     "published": "2026-12-28T21:50:22+00:00"
+    },
+    {
+     "n": 4,
+     "outlet": "연합뉴스",
+     "title": "美국방부, CXMT 中군사기업 명단서 제외…메모리주 약세",
+     "url": "https://www.yna.co.kr/view/AKR20261229010200009",
+     "published": "2026-12-28T21:22:41+00:00"
+    }
+   ],
+   "factcheck": null,
+   "score": 63,
+   "rank": 11,
+   "slug": "11"
+  },
+  {
+   "headline": "한화시스템, 유·무인 복합체계 이끌 '자율 전투 AI' 개발 착수",
+   "dek": "",
+   "key_points": [],
+   "body": [],
+   "tags": [],
+   "section": "ai",
+   "importance": 5,
+   "outlets": [
+    "연합뉴스",
+    "전자신문",
+    "조선일보"
+   ],
+   "official": false,
+   "draft": true,
+   "sources": [
+    {
+     "n": 1,
+     "outlet": "전자신문",
+     "title": "한화시스템, 자율 전투 AI 개발 착수…유·무인 복합체계 이끈다",
+     "url": "https://www.etnews.com/20261229000136",
+     "published": "2026-12-29T00:46:56+00:00"
+    },
+    {
+     "n": 2,
+     "outlet": "조선일보",
+     "title": "한화시스템, ‘자율전투 AI’ 개발 착수… 무인차·드론이 스스로 판단해 임무 수행",
+     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOdlJWdjQ1SjZxRzZjWkhSc2xZV1ZCSVNDMVRQakNEUEVKcGg4ZG84SEE2WjFQeHlxWEk1aEZnVFJUMmplTmlvdmw1VENvX1k1QWZQaDhKcjhaQmN3VGctZFBFVi04cGpPdFQ4RkFLT3F6bmx4MnZxU2Q4NzBiWTdGUXAyUXHSAZgBQVVfeXFMTWcxMHdmeUMyZ2hHQ2hJWVhDckhOQVBuVDBNclkwZ2UtNEhPQzdVczZpSVJwbjhvcUNzN2EwcXItS0p4b0QyZ0NiNHBIVDVMQnVEVExUUTBmOFhtcEpwQzdBVmNIVW5WX0Y3OTNndFc5SDZGcHRIeGNRZ3BQTC1rd0FUYWs4cDhfVmpJYkNWQ0k5Ukg4enFCcG4?oc=5",
+     "published": "2026-12-29T00:44:00+00:00"
+    },
+    {
+     "n": 3,
+     "outlet": "연합뉴스",
+     "title": "한화시스템, 유·무인 복합체계 이끌 '자율 전투 AI' 개발 착수",
+     "url": "https://www.yna.co.kr/view/AKR20261229035200003",
+     "published": "2026-12-29T00:05:59+00:00"
+    }
+   ],
+   "factcheck": null,
+   "score": 63,
+   "rank": 12,
+   "slug": "12"
+  },
+  {
+   "headline": "트럼프, 쿠바 군사시설 기습 공격",
+   "dek": "",
+   "key_points": [],
+   "body": [],
+   "tags": [],
+   "section": "people",
+   "importance": 5,
+   "outlets": [
+    "연합뉴스",
+    "전자신문",
+    "한국경제"
+   ],
+   "official": false,
+   "draft": true,
+   "sources": [
+    {
+     "n": 1,
+     "outlet": "한국경제",
+     "title": "트럼프, 쿠바 군사시설 기습 공격",
+     "url": "https://www.hankyung.com/article/202612297038i",
+     "published": "2026-12-28T15:53:28+00:00"
+    },
+    {
+     "n": 2,
+     "outlet": "전자신문",
+     "title": "[속보] 트럼프 “쿠바 군사시설 정밀 타격…공격용 무기 제거”",
+     "url": "https://www.etnews.com/20261228000404",
+     "published": "2026-12-28T07:41:09+00:00"
+    },
+    {
+     "n": 3,
+     "outlet": "연합뉴스",
+     "title": "[속보] 트럼프 \"쿠바 군사시설·아바나 군 조선소 파괴\"",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1ZaXcyd2dJUWE2eS1lUDctVm16eHZuVGxxdnd2OXROdHdvYmloR19hekk4b09WdzFHbndPdDBDWXZoSHJCckZFV3k0Q2dyOGUwc3FLN1poMDc3MzDSAWBBVV95cUxNOThFX0E5V0EtQUZQdlBfOEdjbG1fS1R0NUZJVFpBVmU3VkVpR3NIelRCTzBZOWlweTVzbnZFRXJyYkJRbTVBVW9vMWVwSURuamhBbDU1OHFkRVJVTEpYbDM?oc=5",
+     "published": "2026-12-28T07:13:33+00:00"
+    }
+   ],
+   "factcheck": null,
+   "score": 63,
+   "rank": 13,
+   "slug": "13"
+  },
+  {
+   "headline": "[속보] 트럼프 \"쿠바 반격은 어리석은 짓…추가 공격은 불필요\"",
+   "dek": "",
+   "key_points": [],
+   "body": [],
+   "tags": [],
+   "section": "people",
+   "importance": 5,
+   "outlets": [
+    "연합뉴스",
+    "파이낸셜뉴스",
+    "한국경제"
+   ],
+   "official": false,
+   "draft": true,
+   "sources": [
+    {
+     "n": 1,
+     "outlet": "파이낸셜뉴스",
+     "title": "[속보] 트럼프 \"쿠바, 美에 반격은 어리석은 짓… 압도적인 공격 마주할 것\"",
+     "url": "https://www.fnnews.com/news/202612290010207688",
+     "published": "2026-12-28T15:10:31+00:00"
+    },
+    {
+     "n": 2,
+     "outlet": "한국경제",
+     "title": "[속보] 트럼프 \"쿠바 반격은 어리석은 짓…추가 공격은 불필요\"",
+     "url": "https://www.hankyung.com/article/2026122870267",
+     "published": "2026-12-28T15:00:13+00:00"
+    },
+    {
+     "n": 3,
+     "outlet": "연합뉴스",
+     "title": "[속보] 트럼프 \"쿠바 반격은 어리석은 짓…추가 공격은 불필요\"",
+     "url": "https://www.yna.co.kr/view/AKR20261228174700071",
+     "published": "2026-12-28T14:58:44+00:00"
+    }
+   ],
+   "factcheck": null,
+   "score": 63,
+   "rank": 14,
+   "slug": "14"
+  },
+  {
+   "headline": "[속보] 트럼프 \"미국 본토에 대한 직접적 위협에 쿠바 공습\"",
+   "dek": "",
+   "key_points": [],
+   "body": [],
+   "tags": [],
+   "section": "people",
+   "importance": 5,
+   "outlets": [
+    "연합뉴스",
+    "중앙일보",
+    "한국경제"
+   ],
+   "official": false,
+   "draft": true,
+   "sources": [
+    {
+     "n": 1,
+     "outlet": "한국경제",
+     "title": "[속보] 트럼프 \"미국 본토에 대한 직접적 위협에 쿠바 공습\"",
+     "url": "https://www.hankyung.com/article/2026122870247",
+     "published": "2026-12-28T14:59:21+00:00"
+    },
+    {
+     "n": 2,
+     "outlet": "연합뉴스",
+     "title": "[속보] 트럼프 \"미국 본토에 대한 직접적 위협에 쿠바 공습\"",
+     "url": "https://www.yna.co.kr/view/AKR20261228174600071",
+     "published": "2026-12-28T14:56:48+00:00"
+    },
+    {
+     "n": 3,
+     "outlet": "중앙일보",
+     "title": "[속보] 트럼프 “쿠바 공습 완전한 성공…美 본토에 직접적 위협”",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBNYXBTVVRIdnIxbmlIV0tDcTZhcmpmVFpWYnRqcUtsTFBPQ19ZVjIwb0VMZUVXWmFXcmVEX0VOdVVuWEREbU1MSHNzdTU5ZXBHMm1VaVVB?oc=5",
+     "published": "2026-12-28T14:55:00+00:00"
+    },
+    {
+     "n": 4,
+     "outlet": "연합뉴스",
+     "title": "[속보] 트럼프, 기자회견 시작…\"쿠바 공습 완전한 성공\"",
+     "url": "https://www.yna.co.kr/view/AKR20261228174300071",
+     "published": "2026-12-28T14:53:38+00:00"
+    },
+    {
+     "n": 5,
+     "outlet": "연합뉴스",
+     "title": "[속보] 트럼프 \"쿠바 공습, 완전히 성공적\"",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9JQ180cHR1TVlyeFdCZV9VX05KZElVb1ZvR2FseXR6Ump1Y2ZCYlk4eXdWSTByb19YV2dpdjdBYWdwVGRWV1BWeGZhU2VYV1lfWTAweHhBem1raDNlNmUzUGFUQjhLMnc?oc=5",
+     "published": "2026-12-28T07:13:00+00:00"
+    }
+   ],
+   "factcheck": null,
+   "score": 63,
+   "rank": 15,
+   "slug": "15"
+  },
+  {
+   "headline": "포스코인터, 인니 가스전 인수로 LNG 밸류체인 강화-하나",
+   "dek": "",
+   "key_points": [],
+   "body": [],
+   "tags": [],
+   "section": "crypto",
+   "importance": 5,
+   "outlets": [
+    "매일경제",
+    "이데일리",
+    "한국경제"
+   ],
+   "official": false,
+   "draft": true,
+   "sources": [
+    {
+     "n": 1,
+     "outlet": "이데일리",
+     "title": "포스코인터, 인니 가스전 인수로 LNG 밸류체인 강화-하나",
+     "url": "http://www.edaily.co.kr/news/newspath.asp?newsid=02492806645683440",
+     "published": "2026-12-28T23:04:07+00:00"
+    },
+    {
+     "n": 2,
+     "outlet": "매일경제",
+     "title": "하나증권 “포스코인터, 가스전 지분 인수로 밸류체인 강화”…투자의견 ‘매수’",
+     "url": "https://www.mk.co.kr/news/stock/12244722",
+     "published": "2026-12-28T22:52:26+00:00"
+    },
+    {
+     "n": 3,
+     "outlet": "한국경제",
+     "title": "\"포스코인터내셔널, 인니 가스전 인수로 LNG 사업 강화\"-하나",
+     "url": "https://www.hankyung.com/article/2026122972056",
+     "published": "2026-12-28T22:31:15+00:00"
+    }
+   ],
+   "factcheck": null,
+   "score": 61,
+   "rank": 16,
+   "slug": "16"
+  },
+  {
+   "headline": "한은·예보 등 6개 기관 노조, 31일 지방 이전 반대 공동집회(종합2보)",
+   "dek": "",
+   "key_points": [],
+   "body": [],
+   "tags": [],
+   "section": "money",
+   "importance": 4,
+   "outlets": [
     "연합뉴스",
     "한겨레"
    ],
@@ -485,370 +870,16 @@
     {
      "n": 1,
      "outlet": "한겨레",
-     "title": "[단독] 삼성전자도 뚫렸다, 반도체 협력사 ‘해킹’ 여파…개인정보 1625건 유출",
-     "url": "https://www.hani.co.kr/arti/economy/economy_general/1293821.html",
-     "published": "2026-12-27T22:47:24.473867+00:00"
+     "title": "한은·예보 등 6곳 노조, 31일 광화문서 ‘지방 이전 반대’ 공동집회",
+     "url": "https://www.hani.co.kr/arti/economy/economy_general/1293910.html",
+     "published": "2026-12-29T02:36:11.777473+00:00"
     },
     {
      "n": 2,
      "outlet": "연합뉴스",
-     "title": "삼성전자 DS부문 임직원 개인정보 유출…협력사 해킹 여파",
-     "url": "https://www.yna.co.kr/view/AKR20261227055200001",
-     "published": "2026-12-27T10:10:56+00:00"
-    },
-    {
-     "n": 3,
-     "outlet": "경향신문",
-     "title": "삼성전자, 협력사 해킹에 개인정보 1600여건 유출···개보위 조사 착수",
-     "url": "https://www.khan.co.kr/article/202612271749001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
-     "published": "2026-12-27T08:49:00+00:00"
-    }
-   ],
-   "factcheck": null,
-   "score": 63,
-   "rank": 8,
-   "slug": "08"
-  },
-  {
-   "headline": "'AI 대부' 힌턴 \"내년에 '체르노빌' 같은 AI 대재앙 가능성\"",
-   "dek": "",
-   "key_points": [],
-   "body": [],
-   "tags": [],
-   "section": "ai",
-   "importance": 5,
-   "outlets": [
-    "SBS",
-    "연합뉴스",
-    "파이낸셜뉴스"
-   ],
-   "official": false,
-   "draft": true,
-   "sources": [
-    {
-     "n": 1,
-     "outlet": "SBS",
-     "title": "'AI 대부' 힌턴 \"'체르노빌' 같은 AI 대재앙 가능성\"",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE8wcUktQ0tLNUpUN2VLQ0wxM0dLY0ZtVDJzZHVDMVU4ODFFXzlyVzZhR01zcjdLVTVJLXMyN3hZM2c4TllNVHlpWUd0TGh2U2RuT1ZyeENIdi1zWHBjYVlmMkpWalRFMFNubFE?oc=5",
-     "published": "2026-12-27T22:02:23+00:00"
-    },
-    {
-     "n": 2,
-     "outlet": "파이낸셜뉴스",
-     "title": "'AI 대부' 힌턴 \"내년에 '체르노빌' 같은 AI 대재앙 가능성\"",
-     "url": "https://www.fnnews.com/news/202612280632001072",
-     "published": "2026-12-27T21:44:22+00:00"
-    },
-    {
-     "n": 3,
-     "outlet": "연합뉴스",
-     "title": "'AI 대부' 힌턴 \"내년에 '체르노빌' 같은 AI 대재앙 가능성\"",
-     "url": "https://www.yna.co.kr/view/AKR20261228004700091",
-     "published": "2026-12-27T20:49:06+00:00"
-    }
-   ],
-   "factcheck": null,
-   "score": 63,
-   "rank": 9,
-   "slug": "09"
-  },
-  {
-   "headline": "트럼프 \"반도체 수출통제법으로 중국의 대만 공격 불가피해져\"",
-   "dek": "",
-   "key_points": [],
-   "body": [],
-   "tags": [],
-   "section": "ai",
-   "importance": 5,
-   "outlets": [
-    "뉴시스",
-    "이데일리",
-    "한국경제"
-   ],
-   "official": false,
-   "draft": true,
-   "sources": [
-    {
-     "n": 1,
-     "outlet": "뉴시스",
-     "title": "트럼프 \"반도체 수출통제법으로 중국의 대만 공격 불가피해져\"",
-     "url": "https://www.newsis.com/view/NISX20261228_0003925047",
-     "published": "2026-12-27T21:54:13+00:00"
-    },
-    {
-     "n": 2,
-     "outlet": "이데일리",
-     "title": "트럼프 \"반도체 수출통제법, 중국의 대만 공격 초래할 것\"",
-     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOZFl3OV9aQ0RiZ0gzd3M5OWZtWDZ6VTQ1azJXeXNXYWgxRGJmczdEMlhBeVdHYW01N2tRTkxSWTJpSWRaS013ano5bzFiS0h2VnEwVW1mZFlPMTR0c21RelRQUzJtSkk1a0pmcmphbDBJbXpQd054NlhNUGFrbjZsdQ?oc=5",
-     "published": "2026-12-27T21:28:28+00:00"
-    },
-    {
-     "n": 3,
-     "outlet": "한국경제",
-     "title": "\"中, 대만 공격 불가피\"…트럼프, 美 반도체 수출통제법에 '불만'",
-     "url": "https://www.hankyung.com/article/2026122845027",
-     "published": "2026-12-27T21:22:21+00:00"
-    }
-   ],
-   "factcheck": null,
-   "score": 63,
-   "rank": 10,
-   "slug": "10"
-  },
-  {
-   "headline": "오픈AI 사장 \"AI코드도 개발자 책임…정부·민간 안보표준 시급\"",
-   "dek": "",
-   "key_points": [],
-   "body": [],
-   "tags": [],
-   "section": "ai",
-   "importance": 5,
-   "outlets": [
-    "YTN",
-    "연합뉴스",
-    "파이낸셜뉴스"
-   ],
-   "official": false,
-   "draft": true,
-   "sources": [
-    {
-     "n": 1,
-     "outlet": "YTN",
-     "title": "오픈AI 사장 \"AI가 생성한 코드도 개발자 책임\"",
-     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE05SGFYM1Fwbml6eWlWYzlSWVRiV3o3UDJNaFI3TEhKWUFTbVNwS3pkRm5kZDFFVnM1amJwMktraFJrY2pxMF9jdzVNamFRVUpqNi1SeVRuMWdpS0dPUjZHNFE5YUl0QjNsZEVzc1FHVVdVcGp2TUE?oc=5",
-     "published": "2026-12-27T21:05:00+00:00"
-    },
-    {
-     "n": 2,
-     "outlet": "파이낸셜뉴스",
-     "title": "\"AI코드 개발자 책임…정부·민간 안보 표준 시급\"....오픈AI 사장",
-     "url": "https://www.fnnews.com/news/202612280547070412",
-     "published": "2026-12-27T20:58:25+00:00"
-    },
-    {
-     "n": 3,
-     "outlet": "연합뉴스",
-     "title": "오픈AI 사장 \"AI코드도 개발자 책임…정부·민간 안보표준 시급\"",
-     "url": "https://www.yna.co.kr/view/AKR20261228002100091",
-     "published": "2026-12-27T19:01:36+00:00"
-    }
-   ],
-   "factcheck": null,
-   "score": 63,
-   "rank": 11,
-   "slug": "11"
-  },
-  {
-   "headline": "한은 \"내년 물가·성장·금융안정 종합 고려해 기준금리 결정\"",
-   "dek": "",
-   "key_points": [],
-   "body": [],
-   "tags": [],
-   "section": "money",
-   "importance": 5,
-   "outlets": [
-    "SBS",
-    "연합뉴스",
-    "조선일보"
-   ],
-   "official": false,
-   "draft": true,
-   "sources": [
-    {
-     "n": 1,
-     "outlet": "SBS",
-     "title": "한은 \"내년 물가·성장·금융안정 종합 고려해 기준금리 결정\"",
-     "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008911237",
-     "published": "2026-12-27T05:43:00+00:00"
-    },
-    {
-     "n": 2,
-     "outlet": "조선일보",
-     "title": "한은 “내년 물가 2% 상회… 성장·금융안정까지 고려해 금리 결정”",
-     "url": "https://www.chosun.com/economy/economy_general/2026/12/27/GJRDEMZZGVSTMNBWMVSWINDEMI/",
-     "published": "2026-12-27T04:29:56+00:00"
-    },
-    {
-     "n": 3,
-     "outlet": "연합뉴스",
-     "title": "한은 \"내년 물가·성장·금융안정 종합 고려해 기준금리 결정\"",
-     "url": "https://www.yna.co.kr/view/AKR20261226048700002",
-     "published": "2026-12-27T03:00:01+00:00"
-    }
-   ],
-   "factcheck": null,
-   "score": 63,
-   "rank": 12,
-   "slug": "12"
-  },
-  {
-   "headline": "강남미래교육센터, 로봇·천문·AI 방학특강 수강생 모집",
-   "dek": "",
-   "key_points": [],
-   "body": [],
-   "tags": [],
-   "section": "ai",
-   "importance": 4,
-   "outlets": [
-    "매일경제",
-    "연합뉴스"
-   ],
-   "official": false,
-   "draft": true,
-   "sources": [
-    {
-     "n": 1,
-     "outlet": "연합뉴스",
-     "title": "강남미래교육센터, 로봇·천문·AI 방학특강 수강생 모집",
-     "url": "https://www.yna.co.kr/view/AKR20261228010800004",
-     "published": "2026-12-27T22:08:22+00:00"
-    },
-    {
-     "n": 2,
-     "outlet": "매일경제",
-     "title": "강남미래교육센터, 로봇·천문·AI 방학특강 수강생 모집",
-     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1Xd0ZuOFZFNFpIbXhzTHhsUTVnWGJYZzFKdElnYk9EYjZtZFE3RHVSRVRFZ1NFVWhTbnZ1VUxQeTBiQTJXVGRmUDc5c01rOWwtS2c?oc=5",
-     "published": "2026-12-27T22:08:22+00:00"
-    }
-   ],
-   "factcheck": null,
-   "score": 50,
-   "rank": 13,
-   "slug": "13"
-  },
-  {
-   "headline": "내년 5대 사이버위협은…AI 자율해킹 확산하고 섀도AI 위험도",
-   "dek": "",
-   "key_points": [],
-   "body": [],
-   "tags": [],
-   "section": "ai",
-   "importance": 4,
-   "outlets": [
-    "매일경제",
-    "연합뉴스"
-   ],
-   "official": false,
-   "draft": true,
-   "sources": [
-    {
-     "n": 1,
-     "outlet": "연합뉴스",
-     "title": "내년 5대 사이버위협은…AI 자율해킹 확산하고 섀도AI 위험도",
-     "url": "https://www.yna.co.kr/view/AKR20261225051100017",
-     "published": "2026-12-27T21:30:01+00:00"
-    },
-    {
-     "n": 2,
-     "outlet": "매일경제",
-     "title": "내년 5대 사이버위협은…AI 자율해킹 확산하고 섀도AI 위험도",
-     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE8tN2hqcTRMQ19XN0VMSjVaLXEtTG1ZNFhlYkdfc01rMWtOZE5wd0VOYTVEaVZJSG9neWZtNS1IRUxGcXJBWTZFdEl4S0VIOENrdHc?oc=5",
-     "published": "2026-12-27T21:30:01+00:00"
-    }
-   ],
-   "factcheck": null,
-   "score": 50,
-   "rank": 14,
-   "slug": "14"
-  },
-  {
-   "headline": "트럼프 \"미국서 소말리아로 송금 금지\"…행정명령 예고",
-   "dek": "",
-   "key_points": [],
-   "body": [],
-   "tags": [],
-   "section": "people",
-   "importance": 4,
-   "outlets": [
-    "YTN",
-    "연합뉴스"
-   ],
-   "official": false,
-   "draft": true,
-   "sources": [
-    {
-     "n": 1,
-     "outlet": "YTN",
-     "title": "'마가'도 쿠바 공격 반대...트럼프 \"소말리아로 송금 금지\"",
-     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9KQjVCR1Ytc0doUUQzYXVZUV91RlZ4bW5uaUQwRm9ZU3JqcGxISnhRZmpmSURZblNlb0pNOHdkS2FNX3UtVHZud3BIX2pmZFp5VjNsT2FacGxhX3kzbWc?oc=5",
-     "published": "2026-12-27T21:07:00+00:00"
-    },
-    {
-     "n": 2,
-     "outlet": "연합뉴스",
-     "title": "트럼프 \"미국서 소말리아로 송금 금지\"…행정명령 예고",
-     "url": "https://www.yna.co.kr/view/AKR20261228001800071",
-     "published": "2026-12-27T18:30:42+00:00"
-    }
-   ],
-   "factcheck": null,
-   "score": 50,
-   "rank": 15,
-   "slug": "15"
-  },
-  {
-   "headline": "천안 반도체 검사공장 신축 현장서 노동자 2명 추락해 사망",
-   "dek": "",
-   "key_points": [],
-   "body": [],
-   "tags": [],
-   "section": "ai",
-   "importance": 4,
-   "outlets": [
-    "연합뉴스",
-    "헤럴드경제"
-   ],
-   "official": false,
-   "draft": true,
-   "sources": [
-    {
-     "n": 1,
-     "outlet": "헤럴드경제",
-     "title": "천안 공장 신축현장서 계단 구조물 붕괴…19m 추락 노동자 2명 사망",
-     "url": "https://biz.heraldcorp.com/article/10980986",
-     "published": "2026-12-27T18:57:22+00:00"
-    },
-    {
-     "n": 2,
-     "outlet": "연합뉴스",
-     "title": "천안 반도체 검사공장 신축 현장서 노동자 2명 추락해 사망",
-     "url": "https://www.yna.co.kr/view/AKR20261227036800063",
-     "published": "2026-12-27T05:33:43+00:00"
-    }
-   ],
-   "factcheck": null,
-   "score": 50,
-   "rank": 16,
-   "slug": "16"
-  },
-  {
-   "headline": "이재용, 새해 첫 사장단 만찬 소집…신년 경영메시지 주목",
-   "dek": "",
-   "key_points": [],
-   "body": [],
-   "tags": [],
-   "section": "people",
-   "importance": 4,
-   "outlets": [
-    "서울신문",
-    "연합뉴스"
-   ],
-   "official": false,
-   "draft": true,
-   "sources": [
-    {
-     "n": 1,
-     "outlet": "서울신문",
-     "title": "이재용, 새해 첫 일정은 사장단 만찬·현장 경영",
-     "url": "https://www.seoul.co.kr/news/newsView.php?id=20261228032001",
-     "published": "2026-12-27T14:39:54+00:00"
-    },
-    {
-     "n": 2,
-     "outlet": "연합뉴스",
-     "title": "이재용, 새해 첫 사장단 만찬 소집…신년 경영메시지 주목",
-     "url": "https://www.yna.co.kr/view/AKR20261223171700003",
-     "published": "2026-12-26T21:03:00+00:00"
+     "title": "한은·예보 등 6개 기관 노조, 31일 지방 이전 반대 공동집회(종합2보)",
+     "url": "https://www.yna.co.kr/view/AKR20261228044652002",
+     "published": "2026-12-28T06:41:29+00:00"
     }
    ],
    "factcheck": null,
@@ -857,33 +888,33 @@
    "slug": "17"
   },
   {
-   "headline": "국내서도 미공개 연구 AI 유출 의혹…과학계 덮친 'AI 딜레마'",
+   "headline": "외환당국·국민연금, 외환스와프 내년 말까지 연장",
    "dek": "",
    "key_points": [],
    "body": [],
    "tags": [],
-   "section": "ai",
+   "section": "money",
    "importance": 4,
    "outlets": [
-    "연합뉴스",
-    "헤럴드경제"
+    "뉴시스",
+    "한겨레"
    ],
    "official": false,
    "draft": true,
    "sources": [
     {
      "n": 1,
-     "outlet": "헤럴드경제",
-     "title": "AI에 넣은 미공개 연구, 새어 나갔나…국내서도 유출 의혹 제기",
-     "url": "https://biz.heraldcorp.com/article/10980814",
-     "published": "2026-12-27T10:48:47+00:00"
+     "outlet": "한겨레",
+     "title": "외환당국-국민연금, 외환스와프 650억달러 계약 1년 연장",
+     "url": "https://www.hani.co.kr/arti/economy/finance/1293963.html",
+     "published": "2026-12-29T02:36:11.777010+00:00"
     },
     {
      "n": 2,
-     "outlet": "연합뉴스",
-     "title": "국내서도 미공개 연구 AI 유출 의혹…과학계 덮친 'AI 딜레마'",
-     "url": "https://www.yna.co.kr/view/AKR20261224165100017",
-     "published": "2026-12-26T23:00:05+00:00"
+     "outlet": "뉴시스",
+     "title": "외환당국·국민연금, 외환스와프 내년 말까지 연장",
+     "url": "https://www.newsis.com/view/NISX20261228_0003925971",
+     "published": "2026-12-28T05:18:14+00:00"
     }
    ],
    "factcheck": null,
@@ -892,40 +923,33 @@
    "slug": "18"
   },
   {
-   "headline": "삼성전자, 가정용 히트펌프 ‘EHS 올인원’ 국내 출시",
+   "headline": "美 쿠바 공습 직전 폴리마켓서 수상한 베팅…내부자 거래 의혹",
    "dek": "",
    "key_points": [],
    "body": [],
    "tags": [],
-   "section": "ai",
+   "section": "money",
    "importance": 4,
    "outlets": [
-    "경향신문",
-    "연합뉴스"
+    "뉴시스",
+    "전자신문"
    ],
    "official": false,
    "draft": true,
    "sources": [
     {
      "n": 1,
-     "outlet": "경향신문",
-     "title": "실외기 한 대로 냉난방 동시에…삼성전자 ‘EHS 올인원’ 국내 출시",
-     "url": "https://www.khan.co.kr/article/202612271945035/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
-     "published": "2026-12-27T10:45:03+00:00"
+     "outlet": "전자신문",
+     "title": "美 쿠바 공습 직전 폴리마켓서 '수상한 베팅'…신규 계정 61개, 1시간내 베팅해 14만달러 수익",
+     "url": "https://www.etnews.com/20261229000241",
+     "published": "2026-12-29T02:22:47+00:00"
     },
     {
      "n": 2,
-     "outlet": "경향신문",
-     "title": "삼성전자, 가정용 히트펌프 ‘EHS 올인원’ 국내 출시",
-     "url": "https://www.khan.co.kr/article/202612271315001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
-     "published": "2026-12-27T04:15:00+00:00"
-    },
-    {
-     "n": 3,
-     "outlet": "연합뉴스",
-     "title": "삼성전자, 고효율 가정용 히트펌프 EHS 올인원 국내 출시",
-     "url": "https://www.yna.co.kr/view/AKR20261227015300003",
-     "published": "2026-12-27T01:00:02+00:00"
+     "outlet": "뉴시스",
+     "title": "美 쿠바 공습 직전 폴리마켓서 수상한 베팅…내부자 거래 의혹",
+     "url": "https://www.newsis.com/view/NISX20261229_0003926900",
+     "published": "2026-12-29T00:03:49+00:00"
     }
    ],
    "factcheck": null,
@@ -934,33 +958,40 @@
    "slug": "19"
   },
   {
-   "headline": "자영업자 빚 1천100조 육박…금리 0.25%p 오르면 이자 1.9조↑",
+   "headline": "李대통령 \"AI, 핵무기에 비교하기도…독자적 생태계 만들어야\"",
    "dek": "",
    "key_points": [],
    "body": [],
    "tags": [],
-   "section": "money",
+   "section": "ai",
    "importance": 4,
    "outlets": [
     "연합뉴스",
-    "헤럴드경제"
+    "파이낸셜뉴스"
    ],
    "official": false,
    "draft": true,
    "sources": [
     {
      "n": 1,
-     "outlet": "헤럴드경제",
-     "title": "자영업자 빚 1097조…금리 0.25%p 오르면 이자만 1조9000억원↑",
-     "url": "https://biz.heraldcorp.com/article/10980781",
-     "published": "2026-12-27T09:55:44+00:00"
+     "outlet": "연합뉴스",
+     "title": "李대통령 \"AI, 핵무기에 비교하기도…독자적 생태계 만들어야\"",
+     "url": "https://www.yna.co.kr/view/AKR20261229076000001",
+     "published": "2026-12-29T02:20:36+00:00"
     },
     {
      "n": 2,
      "outlet": "연합뉴스",
-     "title": "자영업자 빚 1천100조 육박…금리 0.25%p 오르면 이자 1.9조↑",
-     "url": "https://www.yna.co.kr/view/AKR20261226047400002",
-     "published": "2026-12-26T21:33:00+00:00"
+     "title": "李대통령 \"AI, 핵무기에 비교하기도…독자적 생태계 만들어야\"",
+     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5iUU1XNWdWdHZ5MmhqcmJORW9ScHU4RDBpZTZnbVp6bm9UUV9xVXN6V1F4Z0dONW9ubmYtck1UWGNKMGp0SnIzeUVxQzh4ejljeC1YYUhaOGdnOTlNdDFSWWpkaXUyd1BtTlc0aUJBV09VWGlLTDlR?oc=5",
+     "published": "2026-12-29T02:20:36+00:00"
+    },
+    {
+     "n": 3,
+     "outlet": "파이낸셜뉴스",
+     "title": "李대통령 \"AI 역량 없으면 AI 지배받아…독자 생태계 만들어야\"",
+     "url": "https://www.fnnews.com/news/202612291037571093",
+     "published": "2026-12-29T01:41:39+00:00"
     }
    ],
    "factcheck": null,
@@ -970,164 +1001,164 @@
   }
  ],
  "market": {
-  "fetched_at": "2026-12-28T07:47:29.325485+09:00",
+  "fetched_at": "2026-12-29T11:36:18.361204+09:00",
   "groups": {
    "지수": [
     {
      "ticker": "^KS11",
      "name": "코스피",
-     "value": 5246.43017578125,
-     "change": 22.990234375,
-     "pct": 0.44013589957752064,
-     "date": "2026-12-24"
+     "value": 5208.77978515625,
+     "change": 69.68994140625,
+     "pct": 1.356075560558745,
+     "date": "2026-12-29"
     },
     {
      "ticker": "^KQ11",
      "name": "코스닥",
-     "value": 737.22998046875,
-     "change": -3.300048828125,
-     "pct": -0.4456333568617521,
-     "date": "2026-12-24"
+     "value": 749.3300170898438,
+     "change": 11.6300048828125,
+     "pct": 1.5765222570646609,
+     "date": "2026-12-29"
     },
     {
      "ticker": "^GSPC",
      "name": "S&P 500",
-     "value": 7430.93017578125,
-     "change": 52.490234375,
-     "pct": 0.7114001711992834,
-     "date": "2026-12-24"
+     "value": 7418.97021484375,
+     "change": -11.9599609375,
+     "pct": -0.16094836924291922,
+     "date": "2026-12-28"
     },
     {
      "ticker": "^IXIC",
      "name": "나스닥",
-     "value": 25187.150390625,
-     "change": 158.189453125,
-     "pct": 0.6320256502857502,
-     "date": "2026-12-24"
+     "value": 25090.630859375,
+     "change": -96.51953125,
+     "pct": -0.38320941334405445,
+     "date": "2026-12-28"
     },
     {
      "ticker": "^DJI",
      "name": "다우",
-     "value": 50539.1484375,
-     "change": 432.6875,
-     "pct": 0.8635363422288211,
-     "date": "2026-12-24"
+     "value": 50481.921875,
+     "change": -57.2265625,
+     "pct": -0.11323214630489797,
+     "date": "2026-12-28"
     },
     {
      "ticker": "^SOX",
      "name": "필라델피아 반도체",
-     "value": 9743.25,
-     "change": -88.01953125,
-     "pct": -0.8953017814252617,
-     "date": "2026-12-24"
+     "value": 9825.07421875,
+     "change": 81.82421875,
+     "pct": 0.8398041592897698,
+     "date": "2026-12-28"
     },
     {
      "ticker": "^N225",
      "name": "닛케이 225",
-     "value": 60245.0390625,
-     "change": -370.3515625,
-     "pct": -0.610986019691262,
-     "date": "2026-12-25"
+     "value": 60478.87109375,
+     "change": 531.6015625,
+     "pct": 0.8867819446269909,
+     "date": "2026-12-29"
     },
     {
      "ticker": "000001.SS",
      "name": "상하이종합",
-     "value": 3557.737060546875,
-     "change": -25.987060546875,
-     "pct": -0.725141212570346,
-     "date": "2026-12-25"
+     "value": 3547.606689453125,
+     "change": -6.063232421875,
+     "pct": -0.1706188969479716,
+     "date": "2026-12-29"
     }
    ],
    "환율·금리": [
     {
      "ticker": "KRW=X",
      "name": "원/달러",
-     "value": 1332.780029296875,
-     "change": -3.469970703125,
-     "pct": -0.2596797532740891,
-     "date": "2026-12-27"
+     "value": 1332.1700439453125,
+     "change": -1.0799560546875,
+     "pct": -0.08100176671198556,
+     "date": "2026-12-29"
     },
     {
      "ticker": "JPYKRW=X",
      "name": "원/100엔",
-     "value": 821.1000442504883,
-     "change": -4.660511016845703,
-     "pct": -0.5643901233980508,
-     "date": "2026-12-27"
+     "value": 816.6999816894531,
+     "change": -5.622196197509766,
+     "pct": -0.6836975030828585,
+     "date": "2026-12-29"
     },
     {
      "ticker": "EURKRW=X",
      "name": "원/유로",
-     "value": 1425.699951171875,
-     "change": -0.81005859375,
-     "pct": -0.0567860434349865,
-     "date": "2026-12-27"
+     "value": 1421.5,
+     "change": -6.0,
+     "pct": -0.4203152364273155,
+     "date": "2026-12-29"
     },
     {
      "ticker": "DX-Y.NYB",
      "name": "달러인덱스",
-     "value": 106.05999755859375,
-     "change": -0.31000518798828125,
-     "pct": -0.29144042491645594,
-     "date": "2026-12-24"
+     "value": 106.39700317382812,
+     "change": 0.337005615234375,
+     "pct": 0.31774997453510867,
+     "date": "2026-12-28"
     },
     {
      "ticker": "^TNX",
      "name": "미 국채 10년(%)",
-     "value": 5.0279998779296875,
-     "change": 0.0,
-     "pct": 0.0,
-     "date": "2026-12-24"
+     "value": 5.0360002517700195,
+     "change": 0.008000373840332031,
+     "pct": 0.15911642869064213,
+     "date": "2026-12-28"
     },
     {
      "ticker": "^VIX",
      "name": "VIX 변동성",
-     "value": 14.819999694824219,
-     "change": -0.8600006103515625,
-     "pct": -5.484697663352001,
-     "date": "2026-12-24"
+     "value": 15.430000305175781,
+     "change": 0.6100006103515625,
+     "pct": 4.116063582407503,
+     "date": "2026-12-28"
     }
    ],
    "원자재": [
     {
      "ticker": "CL=F",
      "name": "WTI 원유",
-     "value": 80.62999725341797,
-     "change": -0.660003662109375,
-     "pct": -0.8119124796113875,
-     "date": "2026-12-24"
+     "value": 80.66999816894531,
+     "change": -0.26000213623046875,
+     "pct": -0.32126792938346194,
+     "date": "2026-12-28"
     },
     {
      "ticker": "BZ=F",
      "name": "브렌트유",
-     "value": 87.94000244140625,
-     "change": -2.7099990844726562,
-     "pct": -2.989519072097313,
-     "date": "2026-12-24"
+     "value": 88.68000030517578,
+     "change": -2.1200027465820312,
+     "pct": -2.3348047085126056,
+     "date": "2026-12-28"
     },
     {
      "ticker": "GC=F",
      "name": "금",
-     "value": 3651.5,
-     "change": 32.89990234375,
-     "pct": 0.9091886767222279,
-     "date": "2026-12-24"
+     "value": 3618.10009765625,
+     "change": -28.599853515625,
+     "pct": -0.7842667041041973,
+     "date": "2026-12-28"
     },
     {
      "ticker": "SI=F",
      "name": "은",
-     "value": 42.810001373291016,
-     "change": 1.3490028381347656,
-     "pct": 3.253667026352236,
-     "date": "2026-12-24"
+     "value": 42.290000915527344,
+     "change": -0.13399887084960938,
+     "pct": -0.31585628777189845,
+     "date": "2026-12-28"
     },
     {
      "ticker": "HG=F",
      "name": "구리",
-     "value": 5.512499809265137,
-     "change": 0.10150003433227539,
-     "pct": 1.8758092506764967,
-     "date": "2026-12-24"
+     "value": 5.459000110626221,
+     "change": 0.004000186920166016,
+     "pct": 0.07333065034120789,
+     "date": "2026-12-28"
     }
    ]
   },
@@ -1135,40 +1166,40 @@
    {
     "name": "비트코인",
     "id": "bitcoin",
-    "usd": 49454,
-    "krw": 65956196,
-    "pct": 0.5963975836308988
+    "usd": 49019,
+    "krw": 65305920,
+    "pct": 0.800703652918478
    },
    {
     "name": "이더리움",
     "id": "ethereum",
-    "usd": 1581.78,
-    "krw": 2109607,
-    "pct": 0.5635839469797561
+    "usd": 1576.63,
+    "krw": 2100478,
+    "pct": 1.0026070174470407
    },
    {
     "name": "솔라나",
     "id": "solana",
-    "usd": 59.96,
-    "krw": 79971,
-    "pct": 0.20119574314478883
+    "usd": 60.18,
+    "krw": 80173,
+    "pct": 1.4403855048303338
    },
    {
     "name": "리플",
     "id": "ripple",
-    "usd": 0.794944,
-    "krw": 1060.21,
-    "pct": -0.9155623614885233
+    "usd": 0.770206,
+    "krw": 1026.11,
+    "pct": -1.6418588429283332
    }
   ],
-  "kimchi_premium": 1.1859823563280303,
+  "kimchi_premium": 0.9806133240439996,
   "flows": null
  },
  "stats": {
-  "collected": 1259,
-  "outlets": 60,
-  "verified_stories": 27,
+  "collected": 1955,
+  "outlets": 63,
+  "verified_stories": 69,
   "dropped_by_factcheck": 0,
-  "seconds": 7
+  "seconds": 9
  }
 }
