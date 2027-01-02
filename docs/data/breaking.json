@@ -1,5 +1,401 @@
 [
  {
+  "id": "700b1cc391",
+  "time": "2027-01-02T10:01:20+00:00",
+  "title": "Trump Accounts Have Parents Balancing Their Wallets and Their Politics",
+  "ko": "Trump Accounts Have Parents Balancing Their Wallets and Their Politics",
+  "lang": "en",
+  "outlet": "New York Times",
+  "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE94TnZBWXh4SV8ybk05NV9JbGl2c2UxSGNfek5tRjNLTERpLXptSmxHbEZuYnlNX2xURk9QaEdoU0VTcnRhTnBXUHBxaHlVMS1HLU0wMzY3NFNLX3MtRmxBeUp0LVNjelJnU096YWZRcklYb2ZIQ0NsdUVCUjFUZw?oc=5",
+  "section": "people",
+  "people": [
+   "트럼프"
+  ],
+  "flash": false,
+  "official": false,
+  "also": []
+ },
+ {
+  "id": "ee8559d0b5",
+  "time": "2027-01-02T10:00:00+00:00",
+  "title": "이재용 회장, 삼성 사장단 50여명과 신년 만찬…새해 첫 경영 구상",
+  "ko": "이재용 회장, 삼성 사장단 50여명과 신년 만찬…새해 첫 경영 구상",
+  "lang": "ko",
+  "outlet": "뉴시스",
+  "url": "https://www.newsis.com/view/NISX20270102_0003932610",
+  "section": "people",
+  "people": [
+   "이재용"
+  ],
+  "flash": false,
+  "official": false,
+  "also": []
+ },
+ {
+  "id": "de62b958de",
+  "time": "2027-01-02T09:58:27+00:00",
+  "title": "[美 이란 재공격]쿠바 이어 이란 공습한 트럼프…가디언 \"그저 광기일 수도\"",
+  "ko": "[美 이란 재공격]쿠바 이어 이란 공습한 트럼프…가디언 \"그저 광기일 수도\"",
+  "lang": "ko",
+  "outlet": "뉴시스",
+  "url": "https://www.newsis.com/view/NISX20270102_0003932775",
+  "section": "people",
+  "people": [
+   "트럼프"
+  ],
+  "flash": false,
+  "official": false,
+  "also": []
+ },
+ {
+  "id": "09ac784618",
+  "time": "2027-01-02T09:54:11+00:00",
+  "title": "[美 이란공격 재개] \"트럼프, 참모·빈살만 만류에도 공습 강행\"",
+  "ko": "[美 이란공격 재개] \"트럼프, 참모·빈살만 만류에도 공습 강행\"",
+  "lang": "ko",
+  "outlet": "연합뉴스",
+  "url": "https://www.yna.co.kr/view/AKR20270102066800009",
+  "section": "people",
+  "people": [
+   "트럼프"
+  ],
+  "flash": false,
+  "official": false,
+  "also": []
+ },
+ {
+  "id": "76daa988f8",
+  "time": "2027-01-02T09:37:00+00:00",
+  "title": "\"코스피 아직 바닥 아냐…가을 무렵 주식 비중 50% 이상으로\"",
+  "ko": "\"코스피 아직 바닥 아냐…가을 무렵 주식 비중 50% 이상으로\"",
+  "lang": "ko",
+  "outlet": "뉴시스",
+  "url": "https://www.newsis.com/view/NISX20270102_0003932684",
+  "section": "kr",
+  "people": [],
+  "flash": false,
+  "official": false,
+  "also": []
+ },
+ {
+  "id": "19b711bad6",
+  "time": "2027-01-02T09:19:41+00:00",
+  "title": "[美 이란 재공격]임웅순 \"충돌 장기화 가능성 배제 못해…유가 상승·공급망 불안 우려\"(종합)",
+  "ko": "[美 이란 재공격]임웅순 \"충돌 장기화 가능성 배제 못해…유가 상승·공급망 불안 우려\"(종합)",
+  "lang": "ko",
+  "outlet": "뉴시스",
+  "url": "https://www.newsis.com/view/NISX20270102_0003932766",
+  "section": "money",
+  "people": [],
+  "flash": false,
+  "official": false,
+  "also": []
+ },
+ {
+  "id": "549580d3ad",
+  "time": "2027-01-02T09:16:30+00:00",
+  "title": "여자농구 삼성생명, 공동 1위 등극…신한은행은 3연패 탈출(종합)",
+  "ko": "여자농구 삼성생명, 공동 1위 등극…신한은행은 3연패 탈출(종합)",
+  "lang": "ko",
+  "outlet": "뉴시스",
+  "url": "https://www.newsis.com/view/NISX20270102_0003932672",
+  "section": "money",
+  "people": [],
+  "flash": false,
+  "official": false,
+  "also": []
+ },
+ {
+  "id": "34d8c27c23",
+  "time": "2027-01-02T09:14:16+00:00",
+  "title": "With strikes on Cuba and Iran Trump looks past risks to his legacy",
+  "ko": "With strikes on Cuba and Iran Trump looks past risks to his legacy",
+  "lang": "en",
+  "outlet": "Reuters",
+  "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQdzZIemdQR0c3TGhkcmlCV1EyVVhRX2QzeTJDakVyaThjVXZHSE11RjZLcFZ6bWZ1VkFMamNEV2U0WUYzZHhaNjFqYkljM2lHXzN1NXlBSmp5MDc4M2M3WEtVNW1vbWdVbFN5MHRZMWkyVVg1NWhQUGJhaHJMVzBBcTlRM1ItZDFHUXZxUElnNXFZS2QzWW9rNjJpRzRGZmVSNC04?oc=5",
+  "section": "people",
+  "people": [
+   "트럼프"
+  ],
+  "flash": false,
+  "official": false,
+  "also": []
+ },
+ {
+  "id": "d62481e5f6",
+  "time": "2027-01-02T09:10:06+00:00",
+  "title": "[여자농구 인천전적] 신한은행 75-74 하나은행",
+  "ko": "[여자농구 인천전적] 신한은행 75-74 하나은행",
+  "lang": "ko",
+  "outlet": "연합뉴스",
+  "url": "https://www.yna.co.kr/view/AKR20270102065300007",
+  "section": "money",
+  "people": [],
+  "flash": false,
+  "official": false,
+  "also": []
+ },
+ {
+  "id": "01fbfa8b26",
+  "time": "2027-01-02T09:01:19+00:00",
+  "title": "Abdul El-Sayed criticises Trump Iran strikes, calls to end war",
+  "ko": "Abdul El-Sayed criticises Trump Iran strikes, calls to end war",
+  "lang": "en",
+  "outlet": "Al Jazeera",
+  "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPVVZObWh4VW5DMkJQdUVWRjI3ZXE5Z0lwajU4NmlYQXpYZFJwaUF1bHZWT3ljZ0dSRmpvOHhJZzQ0NkxvNEFmd1JRNzJVVS1scTFoSDFxMkM1RGJyWXQwbThZMnd2T2pYWUJRcFZWeHM4M2FGbGotbVh3dkZ5bGlTMC1qZHpBRThYY3k1akpUalN2M1BTamVsVTgxTWtKbUZzMjJuWjV0NDA2WjBqNHpDTNIBtgFBVV95cUxQSVI4U2hId3Q3Q2RLM2pBT0VCaER3SkdkSGhGbFFjZlJIYUVYdFZsclh6cmFPS2lQbkhGVkRrRFBBaEhNUHBXQ2MzRzZRdzVtWXhEZE9kODJqWGFBSXBLeGxoTUZOaTZxY1o5UmpTWFRiV1B2WWdFdllRUHJpekZmUU5oYmVmOTR4anVqY1VYcXhOLVVVcGlYZFdrZVpVTnNWcEloMVJTQ1VIVkdsR21yNjhHdFZaUQ?oc=5",
+  "section": "people",
+  "people": [
+   "트럼프"
+  ],
+  "flash": false,
+  "official": false,
+  "also": []
+ },
+ {
+  "id": "8f74616b52",
+  "time": "2027-01-02T09:01:00+00:00",
+  "title": "Strikes on Cuba and Iran prove the dangers of Trump’s lame-duck presidency",
+  "ko": "Strikes on Cuba and Iran prove the dangers of Trump’s lame-duck presidency",
+  "lang": "en",
+  "outlet": "The Guardian",
+  "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPUWZqVHdHQ2dnLXJDY2x3TUhyTmd4ZnNkTC1ld1NwZzd0WGl4X1FBaEtVUWRnUXFMel8ydW94N0V1N0g2azRRc3FVSjE5cUk0bkJISGg5czZteG1zNmRlRlBSZVlsR0ZobUNGSTY3NlZSbTRqc25KdnB5TnFyTzZpdkhhZ1dGRHBaYjRDR2pSc2ZrZTJFZVpoejRJVFVHOVlfT1NUSUlIaTFxazkzUVd6NEFoeE0wQ2Joc2lRRmRGbnk?oc=5",
+  "section": "people",
+  "people": [
+   "트럼프"
+  ],
+  "flash": false,
+  "official": false,
+  "also": []
+ },
+ {
+  "id": "8c475c7f44",
+  "time": "2027-01-02T08:16:10+00:00",
+  "title": "[속보] 정부 “국제유가 급등시, 휘발유 최고가격제 재도입 검토”",
+  "ko": "[속보] 정부 “국제유가 급등시, 휘발유 최고가격제 재도입 검토”",
+  "lang": "ko",
+  "outlet": "매일경제",
+  "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9kQjBtTmV6WTlYLVhzNlliWUFqLWw1Q1lMZE5nVl9xbEt6U2daU1FvSDc5OG1qQUhiVlprY1RJekZrcHpWOGdWT3JHX3cycXRiMGc?oc=5",
+  "section": "money",
+  "people": [],
+  "flash": true,
+  "official": false,
+  "also": [
+   "뉴스핌",
+   "서울신문",
+   "아시아경제",
+   "아이뉴스24"
+  ]
+ },
+ {
+  "id": "d16ae933d3",
+  "time": "2027-01-02T08:13:04+00:00",
+  "title": "트럼프 \"필요 시 B-2 투입…이란 공격 끝나려면 멀었다\" [미, 이란戰 재개]",
+  "ko": "트럼프 \"필요 시 B-2 투입…이란 공격 끝나려면 멀었다\" [미, 이란戰 재개]",
+  "lang": "ko",
+  "outlet": "파이낸셜뉴스",
+  "url": "https://www.fnnews.com/news/202701021705424049",
+  "section": "people",
+  "people": [
+   "트럼프"
+  ],
+  "flash": false,
+  "official": false,
+  "also": []
+ },
+ {
+  "id": "19b984ae78",
+  "time": "2027-01-02T08:01:00+00:00",
+  "title": "\"日, AI 교육수요 폭발\"…팀스파르타, 수주액 '껑충'",
+  "ko": "\"日, AI 교육수요 폭발\"…팀스파르타, 수주액 '껑충'",
+  "lang": "ko",
+  "outlet": "뉴시스",
+  "url": "https://www.newsis.com/view/NISX20261230_0003929729",
+  "section": "ai",
+  "people": [],
+  "flash": false,
+  "official": false,
+  "also": []
+ },
+ {
+  "id": "dcc35fdd32",
+  "time": "2027-01-02T08:00:38+00:00",
+  "title": "트럼프, 이란 공습 재개로 의회 장악 민주당과 '정면충돌' 예고",
+  "ko": "트럼프, 이란 공습 재개로 의회 장악 민주당과 '정면충돌' 예고",
+  "lang": "ko",
+  "outlet": "파이낸셜뉴스",
+  "url": "https://www.fnnews.com/news/202701021653002590",
+  "section": "people",
+  "people": [
+   "트럼프"
+  ],
+  "flash": false,
+  "official": false,
+  "also": []
+ },
+ {
+  "id": "01f6ec0e79",
+  "time": "2027-01-02T07:51:33+00:00",
+  "title": "[속보] 정부 “국제유가 급등시, 휘발유 최고가격제 재도입 검토”",
+  "ko": "[속보] 정부 “국제유가 급등시, 휘발유 최고가격제 재도입 검토”",
+  "lang": "ko",
+  "outlet": "헤럴드경제",
+  "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBpbkhuUTE4LVdNM2liX3JDN2RjbGxwTHJ5aHdSNEx0R2lNOExUcWlBNlNtWnBVZXlGODJjcDZZdF9YWGJobWpPX0FKa2JSZmJDa2sydi1Zdw?oc=5",
+  "section": "money",
+  "people": [],
+  "flash": true,
+  "official": false,
+  "also": [
+   "뉴스핌",
+   "매일경제",
+   "서울신문",
+   "아시아경제"
+  ]
+ },
+ {
+  "id": "8a5679c4e9",
+  "time": "2027-01-02T07:45:47+00:00",
+  "title": "[美 이란공격 재개] 정부 \"국제유가 급등시 휘발유 최고가격제 재도입\"(종합)",
+  "ko": "[美 이란공격 재개] 정부 \"국제유가 급등시 휘발유 최고가격제 재도입\"(종합)",
+  "lang": "ko",
+  "outlet": "연합뉴스",
+  "url": "https://www.yna.co.kr/view/AKR20270102058252003",
+  "section": "money",
+  "people": [],
+  "flash": false,
+  "official": false,
+  "also": [
+   "아시아경제",
+   "아이뉴스24"
+  ]
+ },
+ {
+  "id": "1b88f44a6c",
+  "time": "2027-01-02T07:39:59+00:00",
+  "title": "[속보] 휘발유 최고가격제 풀자마자 이란 공습…정부 “국제유가 급등시 재도입”",
+  "ko": "[속보] 휘발유 최고가격제 풀자마자 이란 공습…정부 “국제유가 급등시 재도입”",
+  "lang": "ko",
+  "outlet": "서울신문",
+  "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBIUDJwa01KUEdCcjJ4YUFxWTBtM3JtRTZlZTJRSWRna193Nk81ZWJjNnpwOXZuckJZWjZkZ202QWZIU2ZWUkc1eFJFSEZmcTVHUF81dy1oM1ZrZFRnMUpRS1A5aUpCd1BHSVVjYklOMA?oc=5",
+  "section": "money",
+  "people": [],
+  "flash": true,
+  "official": false,
+  "also": [
+   "매일경제",
+   "아시아경제",
+   "아이뉴스24",
+   "파이낸셜뉴스"
+  ]
+ },
+ {
+  "id": "82b5f79541",
+  "time": "2027-01-02T07:34:05+00:00",
+  "title": "[속보] 정부 \"국제유가 급등시 휘발유 최고가격제 재도입 검토\"",
+  "ko": "[속보] 정부 \"국제유가 급등시 휘발유 최고가격제 재도입 검토\"",
+  "lang": "ko",
+  "outlet": "아시아경제",
+  "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9YWjFQTUFLWWJnRFBkV0I5a2dfY3pJbE16NkZIZlBLa0FPbmdvYUlhLWU0QnVsSlRZZVBtTVFKOWdpWVZvbzBKaGJJdkhOMU1NVmp0ZDJSV0FlUHktMHM0NA?oc=5",
+  "section": "money",
+  "people": [],
+  "flash": true,
+  "official": false,
+  "also": [
+   "뉴스핌",
+   "매일경제",
+   "서울신문",
+   "아이뉴스24"
+  ]
+ },
+ {
+  "id": "e7207cc71a",
+  "time": "2027-01-02T07:32:29+00:00",
+  "title": "Congress vs Trump: the battle begins",
+  "ko": "Congress vs Trump: the battle begins",
+  "lang": "en",
+  "outlet": "Financial Times",
+  "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNMmptUUNXRWpETmVnenBPMlE1UHhVdjJwZlZENTZLNHlUYWRENUNqVVIwelpqMkFXcURKRERrM29GVGFsUnUwTVJGWFhkcG02cUViTjVRallPRHNRZTliWFdGR0JuX3VSeGl4UjdZd1NtNnVjTmVCLUk1S2xoeVNPWWp1cmw?oc=5",
+  "section": "people",
+  "people": [
+   "트럼프"
+  ],
+  "flash": false,
+  "official": false,
+  "also": []
+ },
+ {
+  "id": "ffc6be2a2b",
+  "time": "2027-01-02T07:32:07+00:00",
+  "title": "[속보] 정부 \"국제유가 급등시 휘발유 최고가격제 재도입 검토\"",
+  "ko": "[속보] 정부 \"국제유가 급등시 휘발유 최고가격제 재도입 검토\"",
+  "lang": "ko",
+  "outlet": "아이뉴스24",
+  "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE52dWtmRXFJZFVuUjd0Yk5senl6THE5RGhQZmVOanc5LU1VT2pMUXNOVnZ4NUpSZTFiYWFPenE4T3JTSk03QUlrMFBidUg?oc=5",
+  "section": "money",
+  "people": [],
+  "flash": true,
+  "official": false,
+  "also": [
+   "뉴스핌",
+   "매일경제",
+   "서울신문",
+   "아시아경제"
+  ]
+ },
+ {
+  "id": "c6f3c7b956",
+  "time": "2027-01-02T07:31:51+00:00",
+  "title": "Burnham urged alternative to Iran strikes in Trump call, No 10 says",
+  "ko": "Burnham urged alternative to Iran strikes in Trump call, No 10 says",
+  "lang": "en",
+  "outlet": "BBC",
+  "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9tdjgyWVBKbktuYXQxaUlWOWdHbm8tMm8yVnpiVy02ZEVhTTliaXRZVHF0RmVQVTFyY183ZXBMV1hLWlpTZ1p3WXAyaEJHbWNWTmJlblFfc0ljbmc?oc=5",
+  "section": "people",
+  "people": [
+   "트럼프"
+  ],
+  "flash": false,
+  "official": false,
+  "also": []
+ },
+ {
+  "id": "ecb8989bd6",
+  "time": "2027-01-02T07:31:00+00:00",
+  "title": "[속보] 박동일 산업부 차관 \"국제유가 급등 시 휘발유 최고가격 재도입 검토\"",
+  "ko": "[속보] 박동일 산업부 차관 \"국제유가 급등 시 휘발유 최고가격 재도입 검토\"",
+  "lang": "ko",
+  "outlet": "뉴스핌",
+  "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFB5ZFJieXRyRV9UY2hHZjZGejA2cjBxb0RncWNYeE0ycm4tampKUV9lZWJSdGZmWW9BMWtXdlZyOFFvN25XbnZzeldHYmIwdlNjbldPM3JNTXFQTERm?oc=5",
+  "section": "money",
+  "people": [],
+  "flash": true,
+  "official": false,
+  "also": [
+   "매일경제",
+   "아시아경제",
+   "아이뉴스24",
+   "파이낸셜뉴스"
+  ]
+ },
+ {
+  "id": "5c6faad0c3",
+  "time": "2027-01-02T07:25:14+00:00",
+  "title": "[속보] 정부 ″국제유가 급등시 휘발유 최고가격제 재도입 검토″",
+  "ko": "[속보] 정부 ″국제유가 급등시 휘발유 최고가격제 재도입 검토″",
+  "lang": "ko",
+  "outlet": "파이낸셜뉴스",
+  "url": "https://www.fnnews.com/news/202701021624032335",
+  "section": "money",
+  "people": [],
+  "flash": true,
+  "official": false,
+  "also": [
+   "뉴스핌",
+   "매일경제",
+   "서울신문",
+   "아시아경제"
+  ]
+ },
+ {
   "id": "b9a4070351",
   "time": "2027-01-02T03:00:00+00:00",
   "title": "[현장] \"삼전·닉스 덕에 큰 수혜\"…日최대 반도체 전시회서 '시선 집중' [한일 경제협력, 새로운 미래로⑦]",
@@ -5947,370 +6343,6 @@
   "url": "https://www.yna.co.kr/view/AKR20261231132400017",
   "section": "ai",
   "people": [],
-  "flash": false,
-  "official": false,
-  "also": []
- },
- {
-  "id": "2cf7737a63",
-  "time": "2026-12-31T15:00:00+00:00",
-  "title": "서동주, 비트코인 3배 벌어 산 美 집값 폭락 \"손해 막심했다\"",
-  "ko": "서동주, 비트코인 3배 벌어 산 美 집값 폭락 \"손해 막심했다\"",
-  "lang": "ko",
-  "outlet": "뉴시스",
-  "url": "https://www.newsis.com/view/NISX20261231_0003931974",
-  "section": "crypto",
-  "people": [],
-  "flash": false,
-  "official": false,
-  "also": []
- },
- {
-  "id": "7af943365e",
-  "time": "2026-12-31T15:00:00+00:00",
-  "title": "[신년사] 허진규 일진그룹 회장 \"전기·철강 다시 앞서야…각고면려로 AI 역량 강화·신사업 확장\"",
-  "ko": "[신년사] 허진규 일진그룹 회장 \"전기·철강 다시 앞서야…각고면려로 AI 역량 강화·신사업 확장\"",
-  "lang": "ko",
-  "outlet": "뉴시스",
-  "url": "https://www.newsis.com/view/NISX20261231_0003931790",
-  "section": "ai",
-  "people": [],
-  "flash": false,
-  "official": false,
-  "also": []
- },
- {
-  "id": "2f94c7256a",
-  "time": "2026-12-31T15:00:00+00:00",
-  "title": "배경훈 부총리 \"AI·과학기술 강국 도약, 국민 체감 성과로 이어갈 것\"[신년사]",
-  "ko": "배경훈 부총리 \"AI·과학기술 강국 도약, 국민 체감 성과로 이어갈 것\"[신년사]",
-  "lang": "ko",
-  "outlet": "뉴시스",
-  "url": "https://www.newsis.com/view/NISX20261231_0003931665",
-  "section": "ai",
-  "people": [],
-  "flash": false,
-  "official": false,
-  "also": []
- },
- {
-  "id": "629e78c087",
-  "time": "2026-12-31T15:00:00+00:00",
-  "title": "코스피 7000 돌파 첫 분기점은 1월 말…\"기업 실적이 관건\"",
-  "ko": "코스피 7000 돌파 첫 분기점은 1월 말…\"기업 실적이 관건\"",
-  "lang": "ko",
-  "outlet": "뉴시스",
-  "url": "https://www.newsis.com/view/NISX20261231_0003930586",
-  "section": "kr",
-  "people": [],
-  "flash": false,
-  "official": false,
-  "also": []
- },
- {
-  "id": "730c905e1b",
-  "time": "2026-12-31T15:00:00+00:00",
-  "title": "\"주도주는 따로 있다\"…외국인 리턴 신호는 '금리·자사주'",
-  "ko": "\"주도주는 따로 있다\"…외국인 리턴 신호는 '금리·자사주'",
-  "lang": "ko",
-  "outlet": "뉴시스",
-  "url": "https://www.newsis.com/view/NISX20261230_0003928637",
-  "section": "money",
-  "people": [],
-  "flash": false,
-  "official": false,
-  "also": []
- },
- {
-  "id": "dc07e402a5",
-  "time": "2026-12-31T15:00:00+00:00",
-  "title": "\"韓 반도체, 골든타임 2년 남았다…생존 전략은 '메모리 + α'\"",
-  "ko": "\"韓 반도체, 골든타임 2년 남았다…생존 전략은 '메모리 + α'\"",
-  "lang": "ko",
-  "outlet": "뉴시스",
-  "url": "https://www.newsis.com/view/NISX20261229_0003927564",
-  "section": "ai",
-  "people": [],
-  "flash": false,
-  "official": false,
-  "also": []
- },
- {
-  "id": "e3882a8f37",
-  "time": "2026-12-31T15:00:00+00:00",
-  "title": "\"전쟁·금리 변수에 증시 출렁…긴축 종료 시 코스피 8000 가능\"",
-  "ko": "\"전쟁·금리 변수에 증시 출렁…긴축 종료 시 코스피 8000 가능\"",
-  "lang": "ko",
-  "outlet": "뉴시스",
-  "url": "https://www.newsis.com/view/NISX20261228_0003926123",
-  "section": "kr",
-  "people": [],
-  "flash": false,
-  "official": false,
-  "also": []
- },
- {
-  "id": "55b43392e7",
-  "time": "2026-12-31T15:00:00+00:00",
-  "title": "\"2027년 코스피 전고점 뚫는다…단 빠져나올 기회는 한 번뿐\"",
-  "ko": "\"2027년 코스피 전고점 뚫는다…단 빠져나올 기회는 한 번뿐\"",
-  "lang": "ko",
-  "outlet": "뉴시스",
-  "url": "https://www.newsis.com/view/NISX20261228_0003925947",
-  "section": "kr",
-  "people": [],
-  "flash": false,
-  "official": false,
-  "also": []
- },
- {
-  "id": "ccc57f8eb4",
-  "time": "2026-12-31T15:00:00+00:00",
-  "title": "Trump’s wars stretch US power worldwide",
-  "ko": "Trump’s wars stretch US power worldwide",
-  "lang": "en",
-  "outlet": "Politico",
-  "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPTDZidEp2cXJoRjJCa0NIYzVpcW5nTTc5WFJWcWt5bVljTEFHYzFBSm90dlQ0WnZJOXRlQkoyYWFJUmMzdWhTaktmS0VKSDFaYWt6aWhkcDVWSllGeWt1RzRyVjRxdTJRamxORDVROFF4SURhRHh5d1dHUHp6UWJGQVcwMXpySmxfNUNNOXpucnpsQQ?oc=5",
-  "section": "people",
-  "people": [
-   "트럼프"
-  ],
-  "flash": false,
-  "official": false,
-  "also": []
- },
- {
-  "id": "a0b5715ec4",
-  "time": "2026-12-31T14:59:18+00:00",
-  "title": "Trump notifies Congress of Cuba strikes, says attack was limited and planned",
-  "ko": "Trump notifies Congress of Cuba strikes, says attack was limited and planned",
-  "lang": "en",
-  "outlet": "Washington Post",
-  "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPdFR6MUZzOHpaenh0M2FXamkxY0Y1Tzd6UzdnNEpLc2I1cDc5OWdqel9DWk1fOFY3dXNJZUtpZGRCRFI0aUJ2QlFsbEZsc1pQdHpERnZGeGZONi1OTVpMTEtydjB4MnlJOGJhb1JEeHRsMUFBcFdjQTZIeXAyU3hjNHo2Mk1hVUNELU5MN0F6aUdjNVExT0RRRTBrY0pnSUhXLUpGa0lPN0s3cFVEV0pPTWQxTXd2SUFCcGxQVg?oc=5",
-  "section": "people",
-  "people": [
-   "트럼프"
-  ],
-  "flash": false,
-  "official": false,
-  "also": []
- },
- {
-  "id": "4bce543ae2",
-  "time": "2026-12-31T14:58:20+00:00",
-  "title": "Opinion | The 10 worst things Trump did in 2026",
-  "ko": "Opinion | The 10 worst things Trump did in 2026",
-  "lang": "en",
-  "outlet": "Washington Post",
-  "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNOUY0SlYwM19rcVNxVVhYV3hzMXNVZ29PdWJKOV9EcTJrZGZFekhUYUVtX3lad0UwMVhxS1lkaVFxeUUxQk44blB2bjdXMlRNTTVUYmxINmNQZ2FIZnd4SG9RR3hza1ZSRzJnYUJzazZKcFZDZDB5TFp5QTN2Y3YxY3lDTFc3MHlQdHp1SDFqVHRyV0FXLUlN?oc=5",
-  "section": "people",
-  "people": [
-   "트럼프"
-  ],
-  "flash": false,
-  "official": false,
-  "also": []
- },
- {
-  "id": "216d4d6b05",
-  "time": "2026-12-31T14:55:35+00:00",
-  "title": "뉴욕증시, 인플레 우려에 하락 출발",
-  "ko": "뉴욕증시, 인플레 우려에 하락 출발",
-  "lang": "ko",
-  "outlet": "연합뉴스",
-  "url": "https://www.yna.co.kr/view/AKR20261231169400009",
-  "section": "global",
-  "people": [],
-  "flash": false,
-  "official": false,
-  "also": []
- },
- {
-  "id": "3c74e9b609",
-  "time": "2026-12-31T14:50:39+00:00",
-  "title": "Copper prices jump after Trump tariff announcement",
-  "ko": "Copper prices jump after Trump tariff announcement",
-  "lang": "en",
-  "outlet": "Axios",
-  "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1qeTB0N1ByUVZ2eDdPZTE0MktRZkxCSU1kNVhaZ256UF8zQ0tMTTJhXzEwUDk1SV9KeWdYOG5uZ1FoNEVOb2E1ZlBHVEJCN2I0QjI0QUdWTEJfdTFta090a3daYWFNdw?oc=5",
-  "section": "money",
-  "people": [
-   "트럼프"
-  ],
-  "flash": false,
-  "official": false,
-  "also": []
- },
- {
-  "id": "4fa8c64dd6",
-  "time": "2026-12-31T14:47:00+00:00",
-  "title": "Watch live: NCPC weighs Trump’s DC projects in final meeting of 2026",
-  "ko": "Watch live: NCPC weighs Trump’s DC projects in final meeting of 2026",
-  "lang": "en",
-  "outlet": "The Hill",
-  "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNR1JsQ2FPaWl4cWRLVU5iWklxSzlCd182ZVlydUVtNDdfYzNtSmF6WHhMR3NGUjlDTHJYY2NuR2tWeWkxaUlaRDhfSVV2SXZiZmhTRTE1cTRrVG0wdUJ4Rm5YMmwtRXQ0azdXU0VyR2NpTWJQVkl1eFpNcmVCZjBkY0N4VkV2WkJFYWphaUVYSHAwMTlkbXpIRVk4cUV5b01iMzJMVGJyVVNsUmJ5U3dqUFJwNTZIY0xsM3ZkVktlQW1VZFotNUg3RGlIcFBnMzRMUXJBM01wUEVOMTQ3TzhIN9IB5gFBVV95cUxNZDBDRjN2Mk5Ia0lFVjVjc1FjeUVlYVg4bFJ2YkpHOC1IcDBQNjZMUFExYS1OSkFHSU9NeDNwTjdUTnM1NXdja01GRDc5alpoZ1NxVVUxeXo4cXVzQW5TOGZFR0NsVkJ3bXpHVGVpVHhiUFBiUllEM0ZyUlJOaWJaeVFFQjN0U1hQbnA5Uk1hX1BsQ0pDVDBtZGRybTNWNEV1Q0paTnpQQnVqWUR3TTh5cDlSMHFvaEx5VUdsWUVxcVN1aGt0SF9QVnYtZHBBWlRQMktGSG5DZ0V0MjFEVXJ3T1lFOElyZw?oc=5",
-  "section": "people",
-  "people": [
-   "트럼프"
-  ],
-  "flash": false,
-  "official": false,
-  "also": []
- },
- {
-  "id": "715acafa58",
-  "time": "2026-12-31T14:44:10+00:00",
-  "title": "Oil rises as Trump considers new strikes on Iran",
-  "ko": "Oil rises as Trump considers new strikes on Iran",
-  "lang": "en",
-  "outlet": "Financial Times",
-  "url": "https://www.ft.com/content/8926a9f4-670c-436a-afd2-c8eab8d94893?syn-25a6b1a6=1",
-  "section": "money",
-  "people": [
-   "트럼프"
-  ],
-  "flash": false,
-  "official": false,
-  "also": [
-   "Wall Street Journal"
-  ]
- },
- {
-  "id": "446df28c1f",
-  "time": "2026-12-31T14:37:10+00:00",
-  "title": "How Trump immigration policies hit the economy: Fewer jobs, struggling businesses",
-  "ko": "How Trump immigration policies hit the economy: Fewer jobs, struggling businesses",
-  "lang": "en",
-  "outlet": "Washington Post",
-  "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNenRXV21nRDBoODd3NmtWT091SWNZaUxBT0xxYlBCZXhsT2h5WFhBcEdULTFJSVl3UWpWODJoZG9IbklDekthOVZuR1FPdWdHYnA2b2FmTmVaSFB6ZjBIT19MWU5iMEZKeGtmWjJVcTdQeXdtV2dmY0l0R2hCVHFSdUtRZWZncDZSSWR2aXZISzZkcHg1a3l1ZUM4aE9VVm4tUDlELS1XNVptRzdqeUlYbHR3?oc=5",
-  "section": "people",
-  "people": [
-   "트럼프"
-  ],
-  "flash": false,
-  "official": false,
-  "also": []
- },
- {
-  "id": "0f6d7d6c92",
-  "time": "2026-12-31T14:31:21+00:00",
-  "title": "[속보]뉴욕증시, 올해 마지막 거래일 하락 출발…나스닥 0.18%↓",
-  "ko": "[속보]뉴욕증시, 올해 마지막 거래일 하락 출발…나스닥 0.18%↓",
-  "lang": "ko",
-  "outlet": "뉴시스",
-  "url": "https://www.newsis.com/view/NISX20261231_0003932019",
-  "section": "global",
-  "people": [],
-  "flash": true,
-  "official": false,
-  "also": []
- },
- {
-  "id": "33766f96a6",
-  "time": "2026-12-31T14:22:13+00:00",
-  "title": "US intelligence has not found that Cuba is developing missiles cited by Trump, sources say",
-  "ko": "US intelligence has not found that Cuba is developing missiles cited by Trump, sources say",
-  "lang": "en",
-  "outlet": "Reuters",
-  "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNOUktZmdQSmhkaWVwa2NCY3hCYzFGaGhlNnYwSW1TN0hISGduRjBIRzNkLTVyNGU0NWNkWlAydGRsVEFYTG9SbjdoMjJsOUg5QTRqdHVZS0lRYXFjUnl5VG1PYWJ3WW5Ga0dMaFlLanFPdXRzOUduWXl6cjhIS0JIck8wOWVSdEpRZEhvcUdadEFVdHVXOGt6Zms0c2VGcWtQS3dEWXdJY3FMTzRRR29GNTk1T0RGQVkybWtaRERFcmtnR1RiVDdkNUlFajh5RU82eEtxWXJzTQ?oc=5",
-  "section": "people",
-  "people": [
-   "트럼프"
-  ],
-  "flash": false,
-  "official": false,
-  "also": []
- },
- {
-  "id": "9c639e95d2",
-  "time": "2026-12-31T14:14:00+00:00",
-  "title": "Sound smart this holiday season with these conversation starters around AI, wealth and more",
-  "ko": "Sound smart this holiday season with these conversation starters around AI, wealth and more",
-  "lang": "en",
-  "outlet": "MarketWatch",
-  "url": "https://www.marketwatch.com/story/sound-smart-at-your-holiday-table-with-these-conversation-starters-around-ai-wealth-and-more-0300d163?mod=mw_rss_topstories",
-  "section": "ai",
-  "people": [],
-  "flash": false,
-  "official": false,
-  "also": []
- },
- {
-  "id": "5b9c956994",
-  "time": "2026-12-31T14:08:24+00:00",
-  "title": "트럼프 이란 재공격 검토…국제유가 5% 급등",
-  "ko": "트럼프 이란 재공격 검토…국제유가 5% 급등",
-  "lang": "ko",
-  "outlet": "파이낸셜뉴스",
-  "url": "https://www.fnnews.com/news/202612312306579087",
-  "section": "money",
-  "people": [
-   "트럼프"
-  ],
-  "flash": false,
-  "official": false,
-  "also": []
- },
- {
-  "id": "0238a38d00",
-  "time": "2026-12-31T14:02:00+00:00",
-  "title": "There is no justification for Trump’s attack on Cuba | Kenneth Roth",
-  "ko": "There is no justification for Trump’s attack on Cuba | Kenneth Roth",
-  "lang": "en",
-  "outlet": "The Guardian",
-  "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPZXMtSlR3Q251SEVRRTZSTjVFWUxRN2F0WkpLSW5lcGJ5Tk5MY0xDSTAwVE1EQUtwVS10MkNlR3VFbTk3TEZUT1prNzNZb0pCNFpjT2o0VGVrS3NjY1NsZ1lSN1kzajJOWlBldkFiYlJ2SnFHaTFBSjVSMVBPaUE0bUJXREM?oc=5",
-  "section": "people",
-  "people": [
-   "트럼프"
-  ],
-  "flash": false,
-  "official": false,
-  "also": []
- },
- {
-  "id": "2d2664962f",
-  "time": "2026-12-31T13:48:30+00:00",
-  "title": "Trump Signs Chinese Car Ban Bill in Fresh Threat to Trade Ties",
-  "ko": "Trump Signs Chinese Car Ban Bill in Fresh Threat to Trade Ties",
-  "lang": "en",
-  "outlet": "Bloomberg",
-  "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQd0FnSV9XVXljUURKN1ZpSlRzZjNRNXVEcHFYaGx3WFlpenBMZUczbzdtRlNMV1BfdXJRN1l0U0JUVzloaEs0VEtMOVhHVXZQVUthUXNPUmRqVjZncVFIUlVDWWxvaTEtajJWN2JfVzJkNEhnQWk2NzBNS3lGSUZaaWhvUGw5U3FKa2wyT2RZSE5waDEtVlpGTmN2VG1NcTRhbFY1b01TS1U3NmNERjBzamtZOA?oc=5",
-  "section": "people",
-  "people": [
-   "트럼프"
-  ],
-  "flash": false,
-  "official": false,
-  "also": []
- },
- {
-  "id": "e5f5d9f768",
-  "time": "2026-12-31T13:46:15+00:00",
-  "title": "Why was JD Vance missing when Trump announced the Cuba strikes?",
-  "ko": "Why was JD Vance missing when Trump announced the Cuba strikes?",
-  "lang": "en",
-  "outlet": "Al Jazeera",
-  "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPRHEzekJxaWxXTEVBYkprNTZqdnVMQUtCZV9jNF81bmJ6S19VakY5b1lLRm51emNNc1RzV1pPREo2VTF6MTc2S1NGdHplWjVMWGhyWVNGcFQzMFd6NS1tdHljSzB4YVUxSDlJWmp6b0x5N1hZbTgwczFiUGEyVTNBclROYmgzZXVLOUpQc2NaMFFMRHRLTUlZUUNfbnhvSmNhQXVzeGlCUdIBrAFBVV95cUxONjRtc2VRaEhOaDRmcUNZWGRFVkx3TVRsbUJFSlpTUnhFMEhDWnRuejB1ejltZUxJQ3N2WU5fYksyY1J0emFWaEo2dUZUWTFnNU8wUncyQ2tFdFpYc0ltZXZZTFhSXzVzcHJPcENJQ0tTM3BTd2hUWkVlODhqbk5VbDZjbHozZC1GeEJ5MHlhZ2l2LXB2TWs1RVBUV2VodUNNcVZqb2hsRG1HM3Z0?oc=5",
-  "section": "people",
-  "people": [
-   "트럼프"
-  ],
-  "flash": false,
-  "official": false,
-  "also": []
- },
- {
-  "id": "418a892e6d",
-  "time": "2026-12-31T13:41:48+00:00",
-  "title": "트럼프, 美서 소말리아로 송금 금지…\"테러 자금 차단\"",
-  "ko": "트럼프, 美서 소말리아로 송금 금지…\"테러 자금 차단\"",
-  "lang": "ko",
-  "outlet": "뉴시스",
-  "url": "https://www.newsis.com/view/NISX20261231_0003931998",
-  "section": "money",
-  "people": [
-   "트럼프"
-  ],
   "flash": false,
   "official": false,
   "also": []
