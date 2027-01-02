@@ -1,5 +1,730 @@
 [
  {
+  "id": "0b2c9e52e3",
+  "time": "2027-01-02T00:27:00+00:00",
+  "title": "[美 이란공격 재개] 英총리, 공습직전 트럼프와 통화…무력 외 대안 촉구",
+  "ko": "[美 이란공격 재개] 英총리, 공습직전 트럼프와 통화…무력 외 대안 촉구",
+  "lang": "ko",
+  "outlet": "연합뉴스",
+  "url": "https://www.yna.co.kr/view/AKR20270102022900009",
+  "section": "people",
+  "people": [
+   "트럼프"
+  ],
+  "flash": false,
+  "official": false,
+  "also": []
+ },
+ {
+  "id": "4b9348b245",
+  "time": "2027-01-02T00:22:35+00:00",
+  "title": "[신년사] SK 곽노정 CEO \"AI가 세상 바꾸는 속도보다 더 빨리 변해야\"",
+  "ko": "[신년사] SK 곽노정 CEO \"AI가 세상 바꾸는 속도보다 더 빨리 변해야\"",
+  "lang": "ko",
+  "outlet": "연합뉴스",
+  "url": "https://www.yna.co.kr/view/AKR20270102022600003",
+  "section": "ai",
+  "people": [],
+  "flash": false,
+  "official": false,
+  "also": []
+ },
+ {
+  "id": "a08b558889",
+  "time": "2027-01-02T00:20:45+00:00",
+  "title": "英 총리, 美 공습 직전 트럼프와 통화 “다른 대안 고려”",
+  "ko": "英 총리, 美 공습 직전 트럼프와 통화 “다른 대안 고려”",
+  "lang": "ko",
+  "outlet": "뉴시스",
+  "url": "https://www.newsis.com/view/NISX20270102_0003932550",
+  "section": "people",
+  "people": [
+   "트럼프"
+  ],
+  "flash": false,
+  "official": false,
+  "also": []
+ },
+ {
+  "id": "616907e66e",
+  "time": "2027-01-02T00:20:05+00:00",
+  "title": "[속보]민주 상원대표 \"모든 헌법수단 동원해 트럼프 이란전쟁 제어\"",
+  "ko": "[속보]민주 상원대표 \"모든 헌법수단 동원해 트럼프 이란전쟁 제어\"",
+  "lang": "ko",
+  "outlet": "뉴시스",
+  "url": "https://www.newsis.com/view/NISX20270102_0003932547",
+  "section": "people",
+  "people": [
+   "트럼프"
+  ],
+  "flash": true,
+  "official": false,
+  "also": []
+ },
+ {
+  "id": "d8dbe231fa",
+  "time": "2027-01-02T00:18:25+00:00",
+  "title": "[속보]\"이란 공습 작전, 3~7일 지속될 듯…트럼프 목표달성 선언까지\"",
+  "ko": "[속보]\"이란 공습 작전, 3~7일 지속될 듯…트럼프 목표달성 선언까지\"",
+  "lang": "ko",
+  "outlet": "뉴시스",
+  "url": "https://www.newsis.com/view/NISX20270102_0003932546",
+  "section": "people",
+  "people": [
+   "트럼프"
+  ],
+  "flash": true,
+  "official": false,
+  "also": []
+ },
+ {
+  "id": "dfd0992b52",
+  "time": "2027-01-02T00:10:55+00:00",
+  "title": "[속보] 트럼프 “현대전 유례 찾기 힘든 규모로 이란 타격”",
+  "ko": "[속보] 트럼프 “현대전 유례 찾기 힘든 규모로 이란 타격”",
+  "lang": "ko",
+  "outlet": "매일경제",
+  "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9KX3A5QkEzSnh6VXpzcEpOTHhUNmNEZHdsOVBmTXF3dGo5VU5WdUZ2RnE2OXdkRDdza2EyZ3AyajRWTEtXUnhTZWJ3c1FzdzMzRWgyMW93?oc=5",
+  "section": "people",
+  "people": [
+   "트럼프"
+  ],
+  "flash": true,
+  "official": false,
+  "also": [
+   "뉴스1",
+   "연합뉴스",
+   "중앙일보"
+  ]
+ },
+ {
+  "id": "fd2ab82052",
+  "time": "2027-01-02T00:06:56+00:00",
+  "title": "트럼프 \"현대전 사상 유례 찾기 힘든 규모로 이란 타격\"(종합)",
+  "ko": "트럼프 \"현대전 사상 유례 찾기 힘든 규모로 이란 타격\"(종합)",
+  "lang": "ko",
+  "outlet": "연합뉴스",
+  "url": "https://www.yna.co.kr/view/AKR20270102018451071",
+  "section": "people",
+  "people": [
+   "트럼프"
+  ],
+  "flash": false,
+  "official": false,
+  "also": [
+   "매일경제",
+   "중앙일보"
+  ]
+ },
+ {
+  "id": "7be2cce1b5",
+  "time": "2027-01-02T00:03:01+00:00",
+  "title": "호남 반도체산단 북측에 44만평 규모 배후도시 구상",
+  "ko": "호남 반도체산단 북측에 44만평 규모 배후도시 구상",
+  "lang": "ko",
+  "outlet": "연합뉴스",
+  "url": "https://www.yna.co.kr/view/AKR20261231122600054",
+  "section": "ai",
+  "people": [],
+  "flash": false,
+  "official": false,
+  "also": []
+ },
+ {
+  "id": "816bd62dc1",
+  "time": "2027-01-02T00:03:00+00:00",
+  "title": "경남교육청, 초중고 잇는 'AI·디지털 문해력 교육과정' 개발",
+  "ko": "경남교육청, 초중고 잇는 'AI·디지털 문해력 교육과정' 개발",
+  "lang": "ko",
+  "outlet": "연합뉴스",
+  "url": "https://www.yna.co.kr/view/AKR20261231128700052",
+  "section": "ai",
+  "people": [],
+  "flash": false,
+  "official": false,
+  "also": []
+ },
+ {
+  "id": "cb40bbca80",
+  "time": "2027-01-02T00:03:00+00:00",
+  "title": "[트럼프 성명 전문] 트럼프 “이란, 이슬람 테러의 전세계적 근원, 암 제거해야”",
+  "ko": "[트럼프 성명 전문] 트럼프 “이란, 이슬람 테러의 전세계적 근원, 암 제거해야”",
+  "lang": "ko",
+  "outlet": "뉴시스",
+  "url": "https://www.newsis.com/view/NISX20270102_0003932517",
+  "section": "people",
+  "people": [
+   "트럼프"
+  ],
+  "flash": false,
+  "official": false,
+  "also": []
+ },
+ {
+  "id": "dea62aa2bd",
+  "time": "2027-01-02T00:01:01+00:00",
+  "title": "[속보]트럼프 \"이란 보복하면 에너지·기반 시설 공격\"",
+  "ko": "[속보]트럼프 \"이란 보복하면 에너지·기반 시설 공격\"",
+  "lang": "ko",
+  "outlet": "뉴시스",
+  "url": "https://www.newsis.com/view/NISX20270102_0003932539",
+  "section": "people",
+  "people": [
+   "트럼프"
+  ],
+  "flash": true,
+  "official": false,
+  "also": []
+ },
+ {
+  "id": "6180ec145b",
+  "time": "2027-01-02T00:00:02+00:00",
+  "title": "[IPO챗] 새해 첫 주 제이앤티지 등 3개사 기관 수요예측",
+  "ko": "[IPO챗] 새해 첫 주 제이앤티지 등 3개사 기관 수요예측",
+  "lang": "ko",
+  "outlet": "연합뉴스",
+  "url": "https://www.yna.co.kr/view/AKR20261231144300008",
+  "section": "global",
+  "people": [],
+  "flash": false,
+  "official": false,
+  "also": []
+ },
+ {
+  "id": "07a6335c5e",
+  "time": "2027-01-02T00:00:01+00:00",
+  "title": "[코인인사이트] 거래도 상담도 멈췄다…'개점휴업' 코인 거래소",
+  "ko": "[코인인사이트] 거래도 상담도 멈췄다…'개점휴업' 코인 거래소",
+  "lang": "ko",
+  "outlet": "연합뉴스",
+  "url": "https://www.yna.co.kr/view/AKR20270101059600002",
+  "section": "kr",
+  "people": [],
+  "flash": false,
+  "official": false,
+  "also": []
+ },
+ {
+  "id": "f111ab8626",
+  "time": "2027-01-02T00:00:00+00:00",
+  "title": "말 못 할 고민까지 털어놨는데…AI는 법적 비밀 보장해줄까",
+  "ko": "말 못 할 고민까지 털어놨는데…AI는 법적 비밀 보장해줄까",
+  "lang": "ko",
+  "outlet": "뉴시스",
+  "url": "https://www.newsis.com/view/NISX20261231_0003931116",
+  "section": "ai",
+  "people": [],
+  "flash": false,
+  "official": false,
+  "also": []
+ },
+ {
+  "id": "9eb8f5b589",
+  "time": "2027-01-01T23:56:26+00:00",
+  "title": "[속보]트럼프, \"이란 기화 펜타닐 살포 음모\" 주장",
+  "ko": "[속보]트럼프, \"이란 기화 펜타닐 살포 음모\" 주장",
+  "lang": "ko",
+  "outlet": "뉴시스",
+  "url": "https://www.newsis.com/view/NISX20270102_0003932534",
+  "section": "people",
+  "people": [
+   "트럼프"
+  ],
+  "flash": true,
+  "official": false,
+  "also": []
+ },
+ {
+  "id": "b3fd526543",
+  "time": "2027-01-01T23:52:51+00:00",
+  "title": "[속보]사우디 왕세자, 트럼프에 이란 공격 만류",
+  "ko": "[속보]사우디 왕세자, 트럼프에 이란 공격 만류",
+  "lang": "ko",
+  "outlet": "뉴시스",
+  "url": "https://www.newsis.com/view/NISX20270102_0003932529",
+  "section": "people",
+  "people": [
+   "트럼프"
+  ],
+  "flash": true,
+  "official": false,
+  "also": []
+ },
+ {
+  "id": "3097440573",
+  "time": "2027-01-01T23:52:13+00:00",
+  "title": "[속보] 트럼프, 이란 공격 재개 공식 확인…NYT “공습, 이란 최고지도자 은신처 겨냥”",
+  "ko": "[속보] 트럼프, 이란 공격 재개 공식 확인…NYT “공습, 이란 최고지도자 은신처 겨냥”",
+  "lang": "ko",
+  "outlet": "문화일보",
+  "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5WcEdaNzRlQmV0d2FqX3NpV0pOTWNCY1VEQmUwTW5XUVMtd1ZyeGJ2a1RmN2NpYmZFSUt5dVFVa05lSnYzd3dzei1VVUNsSUlN?oc=5",
+  "section": "people",
+  "people": [
+   "트럼프"
+  ],
+  "flash": true,
+  "official": false,
+  "also": []
+ },
+ {
+  "id": "b2bdc90fe8",
+  "time": "2027-01-01T23:49:41+00:00",
+  "title": "트럼프, 이란 공습 공식화…\"오랜 기다림은 끝났다\"",
+  "ko": "트럼프, 이란 공습 공식화…\"오랜 기다림은 끝났다\"",
+  "lang": "ko",
+  "outlet": "파이낸셜뉴스",
+  "url": "https://www.fnnews.com/news/202701020845219779",
+  "section": "people",
+  "people": [
+   "트럼프"
+  ],
+  "flash": false,
+  "official": false,
+  "also": []
+ },
+ {
+  "id": "cd9865e5d5",
+  "time": "2027-01-01T23:48:45+00:00",
+  "title": "Trump threatens Iran obliteration as war reignites",
+  "ko": "Trump threatens Iran obliteration as war reignites",
+  "lang": "en",
+  "outlet": "Axios",
+  "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBkcVhES05HN3lHeFBfZWJoQ2UtbHlrS3pOaTI2Qmd3TXpCMVVBRGo0SkNJR3k0ejViY1Y3U2ZTbWxvWXAxbFFKZ21jb2xWd1VkbmlpdTB2cEo1cmNXUE9faHpLdno5SDN1ajdJ?oc=5",
+  "section": "people",
+  "people": [
+   "트럼프"
+  ],
+  "flash": false,
+  "official": false,
+  "also": []
+ },
+ {
+  "id": "a608414f0b",
+  "time": "2027-01-01T23:48:30+00:00",
+  "title": "[속보] 트럼프 “이란, 이슬람 테러의 전세계적 근원”",
+  "ko": "[속보] 트럼프 “이란, 이슬람 테러의 전세계적 근원”",
+  "lang": "ko",
+  "outlet": "뉴시스",
+  "url": "https://www.newsis.com/view/NISX20270102_0003932528",
+  "section": "people",
+  "people": [
+   "트럼프"
+  ],
+  "flash": true,
+  "official": false,
+  "also": []
+ },
+ {
+  "id": "42a7a88e08",
+  "time": "2027-01-01T23:45:41+00:00",
+  "title": "Trump Cites Iran’s Conduct and Diplomatic Failures in Announcing the New Strikes",
+  "ko": "Trump Cites Iran’s Conduct and Diplomatic Failures in Announcing the New Strikes",
+  "lang": "en",
+  "outlet": "New York Times",
+  "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQM3EtUmwyVDBIOTZ6d0VJWWt4Z1luVnExeWFGM2JpcE5vVWw1U2ZTWlpsTFJHY2xsZVU1b2pwX24xb1EyZlNpTTAwY0Q2ODZrZjZRcGxUckdwcjByWDZBcHpuV3IyR3A1N045SW1vSHJoU2s0ZllrWmNWc0pJOTd0cDRpS0xxMEtkeHlBS1F3ZHJibmM2dFFDMFQ2OA?oc=5",
+  "section": "people",
+  "people": [
+   "트럼프"
+  ],
+  "flash": false,
+  "official": false,
+  "also": []
+ },
+ {
+  "id": "1bd473c37d",
+  "time": "2027-01-01T23:44:06+00:00",
+  "title": "[속보] 트럼프 \"이란, 펜타닐 살포 계획 등 화학무기 급속한 개발\"",
+  "ko": "[속보] 트럼프 \"이란, 펜타닐 살포 계획 등 화학무기 급속한 개발\"",
+  "lang": "ko",
+  "outlet": "뉴시스",
+  "url": "https://www.newsis.com/view/NISX20270102_0003932525",
+  "section": "people",
+  "people": [
+   "트럼프"
+  ],
+  "flash": true,
+  "official": false,
+  "also": []
+ },
+ {
+  "id": "ee2757013b",
+  "time": "2027-01-01T23:42:58+00:00",
+  "title": "Trump says US and Israel have resumed strikes on Iran",
+  "ko": "Trump says US and Israel have resumed strikes on Iran",
+  "lang": "en",
+  "outlet": "Al Jazeera",
+  "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOQjkxY2ppQ0JveGVZSWcyeTNLYW1JNVMwa2V5Q1U3ZlVXQ2VoWG1IdlNicDlxWk96ME1vWkw5ZTJSSDBEQmxuNGhVVzA1cVAyZ1B6R1FLZmEydjJ2dF9zVjNuTUlFSFJfNVRsSjlfbHI3dzFNckk2eWNhTHE1RjhQdVAtWkZvb0ZoODg2NnZqRGJic2V3N3VjVm5PTEtjd2VIUXNZMWlR0gGrAUFVX3lxTE5wN3JIcUR0RUV2bFNkX1JmY0hRUEpGTTN5WERKNWpKTURUdHU1alRneVpIY3lCSFNWMW03X0RzVG0yY3lNTzM3TEh1dWsxV3FFMUpDaEhHWFF0SUhQRi1KaC15V0dKMjIyYjMyNXFkVGRQeXlqNVc0ODhvdTdUOHdFal8tV2E3UWJ0SHkxNHJyeFlsdFlPWGpwMHV6dF85aVc0MW95bmUwZFRtNA?oc=5",
+  "section": "people",
+  "people": [
+   "트럼프"
+  ],
+  "flash": false,
+  "official": false,
+  "also": []
+ },
+ {
+  "id": "8d9fa0d456",
+  "time": "2027-01-01T23:39:26+00:00",
+  "title": "트럼프. \"현대 거의 볼 수 없는 수준의 군사 공격 했다\"",
+  "ko": "트럼프. \"현대 거의 볼 수 없는 수준의 군사 공격 했다\"",
+  "lang": "ko",
+  "outlet": "뉴시스",
+  "url": "https://www.newsis.com/view/NISX20270102_0003932516",
+  "section": "people",
+  "people": [
+   "트럼프"
+  ],
+  "flash": false,
+  "official": false,
+  "also": []
+ },
+ {
+  "id": "258ff84e9c",
+  "time": "2027-01-01T23:36:35+00:00",
+  "title": "트럼프 \"이란은 결코 핵무기 못 가져\"…새해 첫날 이란 공격 지시",
+  "ko": "트럼프 \"이란은 결코 핵무기 못 가져\"…새해 첫날 이란 공격 지시",
+  "lang": "ko",
+  "outlet": "파이낸셜뉴스",
+  "url": "https://www.fnnews.com/news/202701020833186693",
+  "section": "people",
+  "people": [
+   "트럼프"
+  ],
+  "flash": false,
+  "official": false,
+  "also": []
+ },
+ {
+  "id": "0b932abcba",
+  "time": "2027-01-01T23:31:43+00:00",
+  "title": "Trump says US struck Iran in missile, aerial and drone attack",
+  "ko": "Trump says US struck Iran in missile, aerial and drone attack",
+  "lang": "en",
+  "outlet": "Reuters",
+  "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQeGhzNktlaTl1TWk2MS1ITzhhQjBIcGJraTR0SF94aVhuNmwzOHU3VGk4cm4tME1UVW0ya1dnYUhNU0tDSUp1eWhNc0dsY2ZvVmpIYl9JREpmWi1NNHBXNXhhV1hGYjkwY29FX0pyY2xrMWZxdjZxLUZBMFNfZ3FwU0RvU2xoZlR4UjY3SVhPZ25CS0JvaHp1OFUxUnBGdVVoOUUwbGw0M1daU0E?oc=5",
+  "section": "people",
+  "people": [
+   "트럼프"
+  ],
+  "flash": false,
+  "official": false,
+  "also": []
+ },
+ {
+  "id": "4011f3fa2d",
+  "time": "2027-01-01T23:30:16+00:00",
+  "title": "[속보]트럼프, 이란 혁명수비대 \"반드시 제거돼야 하는 암이다\"",
+  "ko": "[속보]트럼프, 이란 혁명수비대 \"반드시 제거돼야 하는 암이다\"",
+  "lang": "ko",
+  "outlet": "뉴시스",
+  "url": "https://www.newsis.com/view/NISX20270102_0003932512",
+  "section": "people",
+  "people": [
+   "트럼프"
+  ],
+  "flash": true,
+  "official": false,
+  "also": []
+ },
+ {
+  "id": "c51962b8fe",
+  "time": "2027-01-01T23:30:02+00:00",
+  "title": "\"이런 종목도 있어?\"…고수들이 한달만에 '130% 수익률' 챙긴 비결 [액티브 ETF로 보는 최신 트렌드]",
+  "ko": "\"이런 종목도 있어?\"…고수들이 한달만에 '130% 수익률' 챙긴 비결 [액티브 ETF로 보는 최신 트렌드]",
+  "lang": "ko",
+  "outlet": "한국경제",
+  "url": "https://www.hankyung.com/article/202612313423i",
+  "section": "money",
+  "people": [],
+  "flash": false,
+  "official": false,
+  "also": []
+ },
+ {
+  "id": "c845e1bb6e",
+  "time": "2027-01-01T23:29:19+00:00",
+  "title": "트럼프, 새해 첫날 이란 공습 재개…테헤란 등 주요도시 폭발음(종합)",
+  "ko": "트럼프, 새해 첫날 이란 공습 재개…테헤란 등 주요도시 폭발음(종합)",
+  "lang": "ko",
+  "outlet": "연합뉴스",
+  "url": "https://www.yna.co.kr/view/AKR20270102013251071",
+  "section": "people",
+  "people": [
+   "트럼프"
+  ],
+  "flash": false,
+  "official": false,
+  "also": []
+ },
+ {
+  "id": "cbb52f6282",
+  "time": "2027-01-01T23:28:31+00:00",
+  "title": "[속보]트럼프 \"현대전에서 보기 드문 규모로 이란 공격\"",
+  "ko": "[속보]트럼프 \"현대전에서 보기 드문 규모로 이란 공격\"",
+  "lang": "ko",
+  "outlet": "머니투데이",
+  "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9mX2VURlAxNzhISEdyb3paWXRZQ3FwVndYWlFWUHIxakRsNTRxSzNQSWw2Z2F6RTBjM1htZ3NEU3QwYU5jNzFfTmNObVhRcXA0aGkyOXZteklqTGlDWDFSSHNRQ0t6aXF2LXc00gFwQVVfeXFMUGhaSXd4N2V0eHpBVHRXZFZCYWhCQjk0VHM3bUg2MkltVVFjczRRMk9hV084MTI0ZW1xMjZ4Y1JBcklGV3BxdkxCTHVRREppcGRVVW9ELTVkTi14cU4xaVJmcVpkOWFQbkdEenpFUTZWNQ?oc=5",
+  "section": "people",
+  "people": [
+   "트럼프"
+  ],
+  "flash": true,
+  "official": false,
+  "also": []
+ },
+ {
+  "id": "19a57fc346",
+  "time": "2027-01-01T23:28:00+00:00",
+  "title": "[속보]트럼프 지시로 미군과 이스라엘, 이란 내 대규모 공습 개시",
+  "ko": "[속보]트럼프 지시로 미군과 이스라엘, 이란 내 대규모 공습 개시",
+  "lang": "ko",
+  "outlet": "동아일보",
+  "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFA0TjUxREp3SzdqYUpiRWZsdlVkZDhoZjFFcFhPM1ZOV292dnRBTWxOVTUyUTZLLXlVQVNueHllSVBFYXZMY1FyRnFNamNsVUN5dWprbE96MDgxT2VVNHlXeXdsMzBoUFNySlJoUDdHclVzSFnSAWZBVV95cUxQUjZiQjdZSWN6YmQ1WG1NM3ppeVFRMG1nNzV5MkVuVE92UW9zeWZMZkpxaTJmMmJ5eXRBWnZDZ0NTQXlpeHFLYy1ybzZGMFdxbnFPWUVhcFhIcElvWWU2a1JWTXRpQ3c?oc=5",
+  "section": "people",
+  "people": [
+   "트럼프"
+  ],
+  "flash": true,
+  "official": false,
+  "also": []
+ },
+ {
+  "id": "b85ced6609",
+  "time": "2027-01-01T23:27:53+00:00",
+  "title": "Trump says the U.S. has launched airstrikes against Iran",
+  "ko": "Trump says the U.S. has launched airstrikes against Iran",
+  "lang": "en",
+  "outlet": "CNBC",
+  "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFA2VEVTN3gzQ0hYYS0zWVE2YzdKd3BhUVdDTVVSMnhKNy16Rkp2VUhlb25LTmFpMktIZVVaT1dSRWozclV5ZjRWemdyVk5HalBUSUFFU01xbnplVVdkRmpXUHJocmFQaW5fY1hodnRWTHp6TVR0ZEZXNmpRMmLSAYIBQVVfeXFMTXlDMV8ybGYwVjFNSjJ3UzlzYzFhd0l5bzhqSHo5cWNlZjg5SDhkU3FQaGV4VWhMelZabnpscjNhd2Z1a1lIWmVjeC00dXNWcUpKemZ0TVJTNlgya3pUenNDemg0WjFQSnI2VS0wM3FoSXlUajFHMF9kUk5zWUlGVmFqZw?oc=5",
+  "section": "people",
+  "people": [
+   "트럼프"
+  ],
+  "flash": false,
+  "official": false,
+  "also": [
+   "The Guardian"
+  ]
+ },
+ {
+  "id": "0331a3d498",
+  "time": "2027-01-01T23:27:36+00:00",
+  "title": "[속보] 트럼프 \"이란, 역내 에너지시설 공격시 이란 기반시설 및 경제 완전히 파괴\"",
+  "ko": "[속보] 트럼프 \"이란, 역내 에너지시설 공격시 이란 기반시설 및 경제 완전히 파괴\"",
+  "lang": "ko",
+  "outlet": "뉴스1",
+  "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5pVkM5ZzV4aHZtdFFSTXNkTnZUN2NYbDRocFJ6MEJkQkhuMW9ZUVQtcFZJUFpqek5ITGcwQldSZHB3cWU4RnNuYVpJQUw2RndtZ0ZNSFFYNEo?oc=5",
+  "section": "people",
+  "people": [
+   "트럼프"
+  ],
+  "flash": true,
+  "official": false,
+  "also": [
+   "MBC",
+   "연합뉴스",
+   "한국경제"
+  ]
+ },
+ {
+  "id": "6fff43fd30",
+  "time": "2027-01-01T23:25:57+00:00",
+  "title": "[속보] 트럼프 \"이란, 역내 에너지시설 공격시 이란 기반시설 초토화\"",
+  "ko": "[속보] 트럼프 \"이란, 역내 에너지시설 공격시 이란 기반시설 초토화\"",
+  "lang": "ko",
+  "outlet": "한국경제",
+  "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5RQXU2X3otaldSQmxQeS1lSTl3S0NjOU1SUzlnWGVGTTdCcHhKUE02NjZoNW1DRlB1MWVvQkdOcGRrRDFMblVMUkdGTXA3SVVuZVNTUWlDTFZKUQ?oc=5",
+  "section": "people",
+  "people": [
+   "트럼프"
+  ],
+  "flash": true,
+  "official": false,
+  "also": [
+   "MBC",
+   "뉴스1",
+   "연합뉴스"
+  ]
+ },
+ {
+  "id": "9597ee3518",
+  "time": "2027-01-01T23:23:43+00:00",
+  "title": "트럼프 \"이란, 역내 에너지시설 공격시 이란 기반시설 초토화\"",
+  "ko": "트럼프 \"이란, 역내 에너지시설 공격시 이란 기반시설 초토화\"",
+  "lang": "ko",
+  "outlet": "MBC",
+  "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9BZFZIUmFmd3BfSVBscEFsU2RCbnNFd1llQzJLRHB3MGp0a2pxS2Fua2R4RVo0WUVJUDJCakk2Y1I4N3duaWtMYjYyaDZtSHFOMURNS0JId1FpTE02VHhhOU1ocVdyUVZSRnF3ZVIzd2dnTDlyaGfSAXZBVV95cUxPYlUtT0ZlSTQyQWRLMmF0ZXFVcHlUeFF0OVZCUkpQWnFXWlFJMUgwSzIzSlg2SmpzMXNiVW9abUtvWnlfZE9iMFE0MWVJZ1Fxa01yVFZRUmJ0Q1RDZWdTbzUybmdRTDJaUU1qVjVndUZHOUpiRzNn?oc=5",
+  "section": "people",
+  "people": [
+   "트럼프"
+  ],
+  "flash": false,
+  "official": false,
+  "also": [
+   "뉴스1",
+   "연합뉴스",
+   "한국경제"
+  ]
+ },
+ {
+  "id": "a4d98fee18",
+  "time": "2027-01-01T23:23:43+00:00",
+  "title": "[속보] 트럼프 \"현대 군사전 전례 찾기 힘든 규모로 이란 공격\"",
+  "ko": "[속보] 트럼프 \"현대 군사전 전례 찾기 힘든 규모로 이란 공격\"",
+  "lang": "ko",
+  "outlet": "뉴스1",
+  "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1MYTAxZkpnVlhsdVQwMGNxZ25ST056WVJ3cFFFYy1kNlZKY0FFRlVjejNDdGhEMGZ6S3ZueER1U0pvcjloTDdjY2YyTmJYck1vRFFZYl8wSC0?oc=5",
+  "section": "people",
+  "people": [
+   "트럼프"
+  ],
+  "flash": true,
+  "official": false,
+  "also": [
+   "매일경제",
+   "연합뉴스",
+   "중앙일보"
+  ]
+ },
+ {
+  "id": "d8582752c8",
+  "time": "2027-01-01T23:23:41+00:00",
+  "title": "[속보] 트럼프, \"이스라엘과 함께 이란 공격했다\"",
+  "ko": "[속보] 트럼프, \"이스라엘과 함께 이란 공격했다\"",
+  "lang": "ko",
+  "outlet": "뉴시스",
+  "url": "https://www.newsis.com/view/NISX20270102_0003932511",
+  "section": "people",
+  "people": [
+   "트럼프"
+  ],
+  "flash": true,
+  "official": false,
+  "also": []
+ },
+ {
+  "id": "eca79cc508",
+  "time": "2027-01-01T23:22:40+00:00",
+  "title": "[속보] 트럼프 \"이란, 역내 에너지시설 공격시 이란 기반시설 초토화\"",
+  "ko": "[속보] 트럼프 \"이란, 역내 에너지시설 공격시 이란 기반시설 초토화\"",
+  "lang": "ko",
+  "outlet": "연합뉴스",
+  "url": "https://www.yna.co.kr/view/AKR20270102017100071",
+  "section": "people",
+  "people": [
+   "트럼프"
+  ],
+  "flash": true,
+  "official": false,
+  "also": [
+   "MBC",
+   "뉴스1",
+   "한국경제"
+  ]
+ },
+ {
+  "id": "2832c627f9",
+  "time": "2027-01-01T23:22:01+00:00",
+  "title": "[속보] 트럼프 “현대전 유례 찾기 힘든 규모로 이란 타격”",
+  "ko": "[속보] 트럼프 “현대전 유례 찾기 힘든 규모로 이란 타격”",
+  "lang": "ko",
+  "outlet": "중앙일보",
+  "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1ZN2VEblpTdFdiYkxicm93UzZwX19GOWx5ck9mMjRtbVY1SmpWcTduU0RFYUtSbV9yREhqRzMxU1lTTWV4WVktMDFFaGI4V3JyZmVlZVFB?oc=5",
+  "section": "people",
+  "people": [
+   "트럼프"
+  ],
+  "flash": true,
+  "official": false,
+  "also": [
+   "뉴스1",
+   "매일경제",
+   "연합뉴스"
+  ]
+ },
+ {
+  "id": "203e0a08b8",
+  "time": "2027-01-01T23:19:58+00:00",
+  "title": "[속보] 트럼프 \"현대전 유례 찾기 힘든 규모로 이란 타격\"",
+  "ko": "[속보] 트럼프 \"현대전 유례 찾기 힘든 규모로 이란 타격\"",
+  "lang": "ko",
+  "outlet": "연합뉴스",
+  "url": "https://www.yna.co.kr/view/AKR20270102016700071",
+  "section": "people",
+  "people": [
+   "트럼프"
+  ],
+  "flash": true,
+  "official": false,
+  "also": [
+   "뉴스1",
+   "매일경제",
+   "중앙일보"
+  ]
+ },
+ {
+  "id": "9fc4948fc4",
+  "time": "2027-01-01T23:18:00+00:00",
+  "title": "[속보] 트럼프 \"미국, 이란에 미사일·공중·드론 공격 감행\"",
+  "ko": "[속보] 트럼프 \"미국, 이란에 미사일·공중·드론 공격 감행\"",
+  "lang": "ko",
+  "outlet": "뉴스핌",
+  "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBFM0JtYktfRm9LcXZqVmtTR2x2Smw0NUJhaGN2QV8tOWgzelpfaWhQMEwyamt4YWVFdHdKQUdzcUloZ2FwaFZOQjR2cmNJYUNIUHA5MnFtbXozM3dt?oc=5",
+  "section": "people",
+  "people": [
+   "트럼프"
+  ],
+  "flash": true,
+  "official": false,
+  "also": []
+ },
+ {
+  "id": "10a462ac94",
+  "time": "2027-01-01T23:05:40+00:00",
+  "title": "'AI 해킹' 전방위 확산... 美 5개주 '사이버 비상사태' 선포",
+  "ko": "'AI 해킹' 전방위 확산... 美 5개주 '사이버 비상사태' 선포",
+  "lang": "ko",
+  "outlet": "파이낸셜뉴스",
+  "url": "https://www.fnnews.com/news/202701020746182739",
+  "section": "ai",
+  "people": [],
+  "flash": false,
+  "official": false,
+  "also": []
+ },
+ {
+  "id": "b73effc199",
+  "time": "2027-01-01T23:00:00+00:00",
+  "title": "\"그 정도 예측은 나도 하겠다\"…코스피 '고무줄 전망'에 개미들 '냉담'[붉은양랠리 올까②]",
+  "ko": "\"그 정도 예측은 나도 하겠다\"…코스피 '고무줄 전망'에 개미들 '냉담'[붉은양랠리 올까②]",
+  "lang": "ko",
+  "outlet": "뉴시스",
+  "url": "https://www.newsis.com/view/NISX20261231_0003931675",
+  "section": "kr",
+  "people": [],
+  "flash": false,
+  "official": false,
+  "also": []
+ },
+ {
+  "id": "1f6b6ca1b3",
+  "time": "2027-01-01T22:58:00+00:00",
+  "title": "US and Israel launch airstrikes against Iran as Trump issues new threat",
+  "ko": "US and Israel launch airstrikes against Iran as Trump issues new threat",
+  "lang": "en",
+  "outlet": "The Guardian",
+  "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9wQzBtV2NOd1B0Y3EyR05rYVRXaUZnaUo0SktKd1RTY2haNHJVT2hXS1JmbmI4QWFxTnFFc1V0X0JmR2pod19OQVZhTGwyVjJreEFwT1ZlWXo3Z3htZDZNTVNTQ2NrbktVWWFsTjhSTzNmMFJCNnc?oc=5",
+  "section": "people",
+  "people": [
+   "트럼프"
+  ],
+  "flash": false,
+  "official": false,
+  "also": [
+   "CNBC"
+  ]
+ },
+ {
   "id": "a3f8de5858",
   "time": "2027-01-01T22:52:24+00:00",
   "title": "[속보] \"트럼프, 이란 공습 재개 어제 저녁 결정\" [악시오스]",
@@ -30,6 +755,26 @@
   "flash": false,
   "official": false,
   "also": []
+ },
+ {
+  "id": "e5407118d2",
+  "time": "2027-01-01T22:49:48+00:00",
+  "title": "[속보] 미군, 트럼프 지시에 이란 공습 개시 〈미 뉴욕포스트〉",
+  "ko": "[속보] 미군, 트럼프 지시에 이란 공습 개시 〈미 뉴욕포스트〉",
+  "lang": "ko",
+  "outlet": "SBS",
+  "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBEd3FLVWRwQnAySGRaclhkWlZZeFN0TFZ2cFBKYnVNTFNIR1BBSFJFV1F6TzlZYVMySmUyVy0xOHMyaTVPak04S0dsVWd3VnZTdUZteHA1MkdVVEwxVHJwaDVEV2pYQXFGcUE?oc=5",
+  "section": "people",
+  "people": [
+   "트럼프"
+  ],
+  "flash": true,
+  "official": false,
+  "also": [
+   "연합뉴스",
+   "이투데이",
+   "파이낸셜뉴스"
+  ]
  },
  {
   "id": "a1a77f35f7",
@@ -80,6 +825,7 @@
   "flash": true,
   "official": false,
   "also": [
+   "SBS",
    "연합뉴스",
    "이투데이",
    "조선일보"
@@ -100,6 +846,7 @@
   "flash": true,
   "official": false,
   "also": [
+   "SBS",
    "연합뉴스",
    "조선일보",
    "파이낸셜뉴스"
@@ -120,10 +867,27 @@
   "flash": true,
   "official": false,
   "also": [
+   "SBS",
    "이투데이",
    "조선일보",
    "파이낸셜뉴스"
   ]
+ },
+ {
+  "id": "32c2c3e52d",
+  "time": "2027-01-01T22:45:59+00:00",
+  "title": "[속보] 미·이스라엘, 이란 공격 재개…“트럼프, 어제 저녁 결정”",
+  "ko": "[속보] 미·이스라엘, 이란 공격 재개…“트럼프, 어제 저녁 결정”",
+  "lang": "ko",
+  "outlet": "서울신문",
+  "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE95T2VySmhVRjhtbWRXWUluZWNJLXpXcXVWX3B4SFBkaXBtNDB1WF9ROTdhRGdzMkw4QkFtN3FoUktIZURiYnRPbGFjeVAtR1dab1dNMUdraGg0em5SS0pqREI4MlRQT19melNWU055ZVNRejJRcW80?oc=5",
+  "section": "people",
+  "people": [
+   "트럼프"
+  ],
+  "flash": true,
+  "official": false,
+  "also": []
  },
  {
   "id": "fd8c1d5ed9",
@@ -156,6 +920,20 @@
   "also": []
  },
  {
+  "id": "e76adc85f9",
+  "time": "2027-01-01T22:29:04+00:00",
+  "title": "주식 말고 어디에 투자할까…큰손들은 美 국채·금 찍었다[2027 주식투자 가이드]",
+  "ko": "주식 말고 어디에 투자할까…큰손들은 美 국채·금 찍었다[2027 주식투자 가이드]",
+  "lang": "ko",
+  "outlet": "한국경제",
+  "url": "https://www.hankyung.com/article/202612286822i",
+  "section": "money",
+  "people": [],
+  "flash": false,
+  "official": false,
+  "also": []
+ },
+ {
   "id": "a88c389adc",
   "time": "2027-01-01T22:21:00+00:00",
   "title": "Trump Meets National-Security Team on Iran as Potential Strikes Loom",
@@ -181,6 +959,22 @@
   "url": "https://www.yna.co.kr/view/AKR20270102009700071",
   "section": "ai",
   "people": [],
+  "flash": false,
+  "official": false,
+  "also": []
+ },
+ {
+  "id": "9977d6cd92",
+  "time": "2027-01-01T22:16:00+00:00",
+  "title": "Trump Says Nothing Imminent on Iran Amid Worries of New Strikes",
+  "ko": "Trump Says Nothing Imminent on Iran Amid Worries of New Strikes",
+  "lang": "en",
+  "outlet": "Bloomberg",
+  "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOSnZGa29RQ3VlT2llQ2RrWUZ4Nk5jbW1Fcnhzckt2cUdERDl3cndQMk9JOUJmQ280TmV5UHlBWGxkdlYwN3d0dkNsd3dveUJuTldkWDNWdjZKZkk0SWxNRHYwTDRaZmxrYXdPcWU5b09DbVM3M1FnUVFaMmFGd2JTS2p0cEhKQ0ctU2Jva0puV2ZPRERWUENkTk8xLXlEWUs1a24tY1hsSFFycHlhcGdORV9QRVFldw?oc=5",
+  "section": "people",
+  "people": [
+   "트럼프"
+  ],
   "flash": false,
   "official": false,
   "also": []
@@ -5489,711 +6283,6 @@
   "people": [
    "트럼프"
   ],
-  "flash": false,
-  "official": false,
-  "also": []
- },
- {
-  "id": "364ee2b8c0",
-  "time": "2026-12-31T06:11:33+00:00",
-  "title": "韓, AI에 지갑 열었다…올해 앱 결제액 1조원 '세계 3위'",
-  "ko": "韓, AI에 지갑 열었다…올해 앱 결제액 1조원 '세계 3위'",
-  "lang": "ko",
-  "outlet": "파이낸셜뉴스",
-  "url": "https://www.fnnews.com/news/202612311033250507",
-  "section": "ai",
-  "people": [],
-  "flash": false,
-  "official": false,
-  "also": []
- },
- {
-  "id": "fd6badb6a1",
-  "time": "2026-12-31T06:10:46+00:00",
-  "title": "Trump imposes 15% tariff on refined copper imports from January 1",
-  "ko": "Trump imposes 15% tariff on refined copper imports from January 1",
-  "lang": "en",
-  "outlet": "Reuters",
-  "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPS0wzbFFhYTlBOFFPcDlDb1FlWVZuYXR4WDBmQnFINEJzOVNreFJUODl5dGNDWng3S0lYUEt3cHBqc2h5MXZuZ3N5MTNNc1V6V1hFdGd4eURBRFB3RzBZaHdUdkprbTRWY0lSUnVMeGRnekhieDljNGZibVA3Z1NHeTRzQWdkb1ZsblRnX1NvOGxHS2g5aVRfc3hSaWUwTGhlX29NYUtiVzJiVGdhRVJpQjNpck1QSzFmNVE?oc=5",
-  "section": "money",
-  "people": [
-   "트럼프"
-  ],
-  "flash": false,
-  "official": false,
-  "also": []
- },
- {
-  "id": "f525e30010",
-  "time": "2026-12-31T06:10:42+00:00",
-  "title": "\"네팔 실종 한국인 9명 중 2명 시신 확인\"..외교부, 유가족에 알려",
-  "ko": "\"네팔 실종 한국인 9명 중 2명 시신 확인\"..외교부, 유가족에 알려",
-  "lang": "ko",
-  "outlet": "파이낸셜뉴스",
-  "url": "https://www.fnnews.com/news/202612311459136829",
-  "section": "money",
-  "people": [],
-  "flash": false,
-  "official": false,
-  "also": []
- },
- {
-  "id": "fad5e4808a",
-  "time": "2026-12-31T06:10:37+00:00",
-  "title": "세헤 추가 금리 인상 등 긴축 기조 돌입한다.... 12월 FOMC, '빅스텝' 불씨도 살아남았다",
-  "ko": "세헤 추가 금리 인상 등 긴축 기조 돌입한다.... 12월 FOMC, '빅스텝' 불씨도 살아남았다",
-  "lang": "ko",
-  "outlet": "파이낸셜뉴스",
-  "url": "https://www.fnnews.com/news/202612311500362080",
-  "section": "money",
-  "people": [],
-  "flash": false,
-  "official": false,
-  "also": []
- },
- {
-  "id": "3985351947",
-  "time": "2026-12-31T06:10:35+00:00",
-  "title": "예탁원, 내년 1월 상장사 66곳 의무보유 해제…2억7692만주",
-  "ko": "예탁원, 내년 1월 상장사 66곳 의무보유 해제…2억7692만주",
-  "lang": "ko",
-  "outlet": "파이낸셜뉴스",
-  "url": "https://www.fnnews.com/news/202612311506575162",
-  "section": "kr",
-  "people": [],
-  "flash": false,
-  "official": false,
-  "also": []
- },
- {
-  "id": "3f70bc3411",
-  "time": "2026-12-31T06:10:06+00:00",
-  "title": "환율에 갇힌 美 증시 수익률…타임폴리오, 종목 교체로 '돌파'",
-  "ko": "환율에 갇힌 美 증시 수익률…타임폴리오, 종목 교체로 '돌파'",
-  "lang": "ko",
-  "outlet": "파이낸셜뉴스",
-  "url": "https://www.fnnews.com/news/202612311505335799",
-  "section": "money",
-  "people": [],
-  "flash": false,
-  "official": false,
-  "also": []
- },
- {
-  "id": "0bd46168a0",
-  "time": "2026-12-31T06:09:45+00:00",
-  "title": "빗썸, 내년 1월 6일 테더마켓 개설…비트코인 등 10종 거래 지원",
-  "ko": "빗썸, 내년 1월 6일 테더마켓 개설…비트코인 등 10종 거래 지원",
-  "lang": "ko",
-  "outlet": "파이낸셜뉴스",
-  "url": "https://www.fnnews.com/news/202612311456458924",
-  "section": "crypto",
-  "people": [],
-  "flash": false,
-  "official": false,
-  "also": []
- },
- {
-  "id": "15780a7ffa",
-  "time": "2026-12-31T06:08:17+00:00",
-  "title": "수업서 배운 무역 지식으로 현장의 빈틈 찾았다… 숭실대생들, 관세청 논문 공모전 우수상",
-  "ko": "수업서 배운 무역 지식으로 현장의 빈틈 찾았다… 숭실대생들, 관세청 논문 공모전 우수상",
-  "lang": "ko",
-  "outlet": "파이낸셜뉴스",
-  "url": "https://www.fnnews.com/news/202612311507228236",
-  "section": "money",
-  "people": [],
-  "flash": false,
-  "official": false,
-  "also": []
- },
- {
-  "id": "19f65ede70",
-  "time": "2026-12-31T06:06:35+00:00",
-  "title": "Oil rises on fears of fresh Iran attack",
-  "ko": "Oil rises on fears of fresh Iran attack",
-  "lang": "en",
-  "outlet": "Financial Times",
-  "url": "https://www.ft.com/content/8926a9f4-670c-436a-afd2-c8eab8d94893",
-  "section": "money",
-  "people": [],
-  "flash": false,
-  "official": false,
-  "also": []
- },
- {
-  "id": "25aa94e6d3",
-  "time": "2026-12-31T06:05:14+00:00",
-  "title": "시원마케팅, ‘5대 AI 시스템’ 2027년 로드맵 공개… 구글 AI 울트라·클로드 지원",
-  "ko": "시원마케팅, ‘5대 AI 시스템’ 2027년 로드맵 공개… 구글 AI 울트라·클로드 지원",
-  "lang": "ko",
-  "outlet": "파이낸셜뉴스",
-  "url": "https://www.fnnews.com/news/202612311439431507",
-  "section": "ai",
-  "people": [],
-  "flash": false,
-  "official": false,
-  "also": []
- },
- {
-  "id": "d3e7114cf4",
-  "time": "2026-12-31T06:03:09+00:00",
-  "title": "'삼전닉스 가즈아' 외치더니…코스피, 사상 최초 거래대금 '1경' 돌파",
-  "ko": "'삼전닉스 가즈아' 외치더니…코스피, 사상 최초 거래대금 '1경' 돌파",
-  "lang": "ko",
-  "outlet": "한국경제",
-  "url": "https://www.hankyung.com/article/202612313684i",
-  "section": "kr",
-  "people": [],
-  "flash": false,
-  "official": false,
-  "also": []
- },
- {
-  "id": "6ecdbf6726",
-  "time": "2026-12-31T05:55:11+00:00",
-  "title": "'모두의 AI' 3종 모두 KTX 예매 지원…KT 이음큐브도 합류",
-  "ko": "'모두의 AI' 3종 모두 KTX 예매 지원…KT 이음큐브도 합류",
-  "lang": "ko",
-  "outlet": "파이낸셜뉴스",
-  "url": "https://www.fnnews.com/news/202612311452208871",
-  "section": "ai",
-  "people": [],
-  "flash": false,
-  "official": false,
-  "also": []
- },
- {
-  "id": "007d6fb958",
-  "time": "2026-12-31T05:49:35+00:00",
-  "title": "양주시, 드론·AI 산업 발전 상생 협약",
-  "ko": "양주시, 드론·AI 산업 발전 상생 협약",
-  "lang": "ko",
-  "outlet": "연합뉴스",
-  "url": "https://www.yna.co.kr/view/AKR20261231105600060",
-  "section": "ai",
-  "people": [],
-  "flash": false,
-  "official": false,
-  "also": []
- },
- {
-  "id": "e24ae7576d",
-  "time": "2026-12-31T05:47:21+00:00",
-  "title": "U.S. Airlines Ask Trump Not to Impose Tariffs on Brazilian Jets",
-  "ko": "U.S. Airlines Ask Trump Not to Impose Tariffs on Brazilian Jets",
-  "lang": "en",
-  "outlet": "New York Times",
-  "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE4tVWJpVzh4cHh1SkRoa2NIa1RVTUROWGVQcHlXUWVwM2FLMjhxTWpZWTR4ZUpsRWcxMjBzeEFzTEdVUWpNQ3ZYcENjNnpFRkJESFVqa3ZTY3NoN1hKM2F2akVjT3d0aHFBbGJ6OUVNdUtrbGNkNmlRV1hLNXAxUQ?oc=5",
-  "section": "people",
-  "people": [
-   "트럼프"
-  ],
-  "flash": false,
-  "official": false,
-  "also": []
- },
- {
-  "id": "a8684c74d2",
-  "time": "2026-12-31T05:42:44+00:00",
-  "title": "Trump's Taiwan comments become backdrop to annual speech by China's Xi",
-  "ko": "Trump's Taiwan comments become backdrop to annual speech by China's Xi",
-  "lang": "en",
-  "outlet": "Reuters",
-  "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPZjdKdVY4eDhpTDBDam9FQ3ljWXF1SWEySS0yVGxLZ2JLVmsyWElCLV9IQ3dGZTJORWhUc0FjQ25xSHE2bGUtcHZSTm9iVVNiTEhFSlRxaUR2NVU4bXY1QmgybTl0d2lkajBRdW9MbmNZZXpsZnhQdkstQnVjYWtKMXFibDNtUGpPV2dnOEdvclpfOGkwcndENjNkQmtEU1hfZGVyeUFGU2hPLUV3amtsOHBkdw?oc=5",
-  "section": "people",
-  "people": [
-   "트럼프"
-  ],
-  "flash": false,
-  "official": false,
-  "also": []
- },
- {
-  "id": "49b412c09c",
-  "time": "2026-12-31T05:41:30+00:00",
-  "title": "\"국민 위해 일하면서 국민 목소리 듣지 못했다\" 고개 숙인 한은 노조",
-  "ko": "\"국민 위해 일하면서 국민 목소리 듣지 못했다\" 고개 숙인 한은 노조",
-  "lang": "ko",
-  "outlet": "파이낸셜뉴스",
-  "url": "https://www.fnnews.com/news/202612311426147477",
-  "section": "money",
-  "people": [],
-  "flash": false,
-  "official": false,
-  "also": []
- },
- {
-  "id": "c5db33bab0",
-  "time": "2026-12-31T05:40:24+00:00",
-  "title": "코인 시총 상위 10종 1조1000억달러 증발…감소분 87%가 4분기 [크립토브리핑]",
-  "ko": "코인 시총 상위 10종 1조1000억달러 증발…감소분 87%가 4분기 [크립토브리핑]",
-  "lang": "ko",
-  "outlet": "파이낸셜뉴스",
-  "url": "https://www.fnnews.com/news/202612311427135374",
-  "section": "money",
-  "people": [],
-  "flash": false,
-  "official": false,
-  "also": []
- },
- {
-  "id": "41da4bfb7f",
-  "time": "2026-12-31T05:33:50+00:00",
-  "title": "투자자 레이 달리오... 스스로 생각하는 AI로 인류 위협",
-  "ko": "투자자 레이 달리오... 스스로 생각하는 AI로 인류 위협",
-  "lang": "ko",
-  "outlet": "파이낸셜뉴스",
-  "url": "https://www.fnnews.com/news/202612311331012806",
-  "section": "ai",
-  "people": [],
-  "flash": false,
-  "official": false,
-  "also": []
- },
- {
-  "id": "0a7f2f0a26",
-  "time": "2026-12-31T05:31:25+00:00",
-  "title": "카카오, AI 에이전트에 안전장치…윤리 기준 마련",
-  "ko": "카카오, AI 에이전트에 안전장치…윤리 기준 마련",
-  "lang": "ko",
-  "outlet": "파이낸셜뉴스",
-  "url": "https://www.fnnews.com/news/202612311428572164",
-  "section": "ai",
-  "people": [],
-  "flash": false,
-  "official": false,
-  "also": []
- },
- {
-  "id": "8b965fe40a",
-  "time": "2026-12-31T05:30:04+00:00",
-  "title": "\"내 반대로 하면 꿀 빤다\"…비트코인 3배 벌고도 쪽박 찬 서동주의 '눈물'",
-  "ko": "\"내 반대로 하면 꿀 빤다\"…비트코인 3배 벌고도 쪽박 찬 서동주의 '눈물'",
-  "lang": "ko",
-  "outlet": "파이낸셜뉴스",
-  "url": "https://www.fnnews.com/news/202612311333181349",
-  "section": "crypto",
-  "people": [],
-  "flash": false,
-  "official": false,
-  "also": []
- },
- {
-  "id": "3cf4a616fa",
-  "time": "2026-12-31T05:26:09+00:00",
-  "title": "흔들리지 않는 쿠바... 후속대책 없이 선택의 딜레마에 빠진 트럼프",
-  "ko": "흔들리지 않는 쿠바... 후속대책 없이 선택의 딜레마에 빠진 트럼프",
-  "lang": "ko",
-  "outlet": "파이낸셜뉴스",
-  "url": "https://www.fnnews.com/news/202612311400335731",
-  "section": "people",
-  "people": [
-   "트럼프"
-  ],
-  "flash": false,
-  "official": false,
-  "also": []
- },
- {
-  "id": "443b18e795",
-  "time": "2026-12-31T05:22:37+00:00",
-  "title": "광운대, 로봇·피지컬 AI 인재 육성 본격화",
-  "ko": "광운대, 로봇·피지컬 AI 인재 육성 본격화",
-  "lang": "ko",
-  "outlet": "파이낸셜뉴스",
-  "url": "https://www.fnnews.com/news/202612311421377950",
-  "section": "ai",
-  "people": [],
-  "flash": false,
-  "official": false,
-  "also": []
- },
- {
-  "id": "e91aec704f",
-  "time": "2026-12-31T05:20:53+00:00",
-  "title": "김정남 신한은행장 취임 \"신뢰 위에 지속가능한 일류 은행 세울 것\"",
-  "ko": "김정남 신한은행장 취임 \"신뢰 위에 지속가능한 일류 은행 세울 것\"",
-  "lang": "ko",
-  "outlet": "파이낸셜뉴스",
-  "url": "https://www.fnnews.com/news/202612311341505067",
-  "section": "money",
-  "people": [],
-  "flash": false,
-  "official": false,
-  "also": []
- },
- {
-  "id": "5a01f41114",
-  "time": "2026-12-31T05:19:00+00:00",
-  "title": "Trump signs legislation to ban Chinese cars through at least 2042",
-  "ko": "Trump signs legislation to ban Chinese cars through at least 2042",
-  "lang": "en",
-  "outlet": "Reuters",
-  "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOcGhweTVpTDFOaDlWeDkzLUdjODRUWmhEN0I2M2p0Z0NQMTVHa3M3ellEc05fUGtZR25ULTgtR1ZJX2szT2VkU0tNZktpdG5DWnRMOE1JSjlKVGRTOVpOWEtCWHZPSzAzUGlTVTBqbXIwSUFjTmtOQTNSS3lxdHc5TkRpZTU5YlA2Mzk5UHVtTWFGREQzM0FHQUc0Y2haX1N4ZVg5YW4xQQ?oc=5",
-  "section": "people",
-  "people": [
-   "트럼프"
-  ],
-  "flash": false,
-  "official": false,
-  "also": [
-   "BBC",
-   "The Guardian"
-  ]
- },
- {
-  "id": "d57e92d9e4",
-  "time": "2026-12-31T05:15:00+00:00",
-  "title": "Trump signs bill banning Chinese car sales in US until at least 2042",
-  "ko": "Trump signs bill banning Chinese car sales in US until at least 2042",
-  "lang": "en",
-  "outlet": "The Guardian",
-  "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNMjkwX015VV9RMW93aU9RSUZEamFnNnRMdzNJVDQzQ19lWEIwZDFoXzV5SS1RYzVmMTF4UG1RYU1iT1pXQVoyNThnRVBIUk50TUhSRmJ3SXN0N0ZSRkF1VnBaNFBWWllIRUVxTWdYR1lPM1p5SVBKWWZrakRjR1lXcFFKX09GVngtNVZQb2xUV2RIVy1yU0xZUTBOYjVaVFBwUkljVEFEVnR6M1RP?oc=5",
-  "section": "people",
-  "people": [
-   "트럼프"
-  ],
-  "flash": false,
-  "official": false,
-  "also": [
-   "Reuters"
-  ]
- },
- {
-  "id": "b5419b336d",
-  "time": "2026-12-31T05:13:51+00:00",
-  "title": "이상일 용인시장 \"10월 '용인산 HBM' 수출…새해에도 새 역사 만들 것\"",
-  "ko": "이상일 용인시장 \"10월 '용인산 HBM' 수출…새해에도 새 역사 만들 것\"",
-  "lang": "ko",
-  "outlet": "파이낸셜뉴스",
-  "url": "https://www.fnnews.com/news/202612311408458895",
-  "section": "ai",
-  "people": [],
-  "flash": false,
-  "official": false,
-  "also": []
- },
- {
-  "id": "90c7f05d3c",
-  "time": "2026-12-31T05:12:55+00:00",
-  "title": "[속보] 李대통령 \"AI혁명 가속화…기본사회 개념 부합정책 논의할 때\"",
-  "ko": "[속보] 李대통령 \"AI혁명 가속화…기본사회 개념 부합정책 논의할 때\"",
-  "lang": "ko",
-  "outlet": "연합뉴스",
-  "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE50S3c1cE04R01XckRrQU1iZU40dGc0OUtuYUtwekZhdmViS01iWjN2bTZ5di1OUndKb0dfbG1qTlM2cVNvZVpsQU5SaFp6bDJWTm5lNXUteEpjRVhzTWU1N2MwbjZRN2lpS1J6RjFUdzY3Q2M0?oc=5",
-  "section": "ai",
-  "people": [],
-  "flash": true,
-  "official": false,
-  "also": []
- },
- {
-  "id": "08b790d354",
-  "time": "2026-12-31T05:07:02+00:00",
-  "title": "갤럭시코퍼레이션, 2026년 글로벌 피지컬 AI 엔터테크 시장 개척... 자체 IP로 사업 보폭 넓혀",
-  "ko": "갤럭시코퍼레이션, 2026년 글로벌 피지컬 AI 엔터테크 시장 개척... 자체 IP로 사업 보폭 넓혀",
-  "lang": "ko",
-  "outlet": "파이낸셜뉴스",
-  "url": "https://www.fnnews.com/news/202612311124449888",
-  "section": "ai",
-  "people": [],
-  "flash": false,
-  "official": false,
-  "also": []
- },
- {
-  "id": "f1447c12a3",
-  "time": "2026-12-31T05:06:09+00:00",
-  "title": "Trump administration reinstates mining leases near Boundary Waters wilderness",
-  "ko": "Trump administration reinstates mining leases near Boundary Waters wilderness",
-  "lang": "en",
-  "outlet": "Washington Post",
-  "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNREM0V2hfTFFOZE5uWmtodDAtXzVkd3lyREY0QkpJaXh0MGFZR080dlRzWENXZHRONEpWTUJZVjBUbDJ2a0JfaWpmU01YT3NZX2pCQjFzaFhXNjloRFBaSGVmek0wNmJTUWlXZmVIaDFRWUV2U2Q1eVhRZFB1TDFoaVNxLUlrN2RENjFDanhRQ0JBYW44bmxCQ24zS3pDcVh6cmU3M0tLUFNWNmd1cnhnSUQwQUhrSHllcTFtV0p2VXY4eENpUTZYb0NCRFlkZVNLazREbTk1SQ?oc=5",
-  "section": "people",
-  "people": [
-   "트럼프"
-  ],
-  "flash": false,
-  "official": false,
-  "also": []
- },
- {
-  "id": "9f2c568688",
-  "time": "2026-12-31T05:05:39+00:00",
-  "title": "\"벤처도 연기금 돈 받아야\"…김학균 벤처캐피탈협회장, 코스닥 스케일업 펀드 제안 [신년사]",
-  "ko": "\"벤처도 연기금 돈 받아야\"…김학균 벤처캐피탈협회장, 코스닥 스케일업 펀드 제안 [신년사]",
-  "lang": "ko",
-  "outlet": "파이낸셜뉴스",
-  "url": "https://www.fnnews.com/news/202612311340595841",
-  "section": "kr",
-  "people": [],
-  "flash": false,
-  "official": false,
-  "also": []
- },
- {
-  "id": "13bc3793b3",
-  "time": "2026-12-31T05:03:47+00:00",
-  "title": "타임스퀘어에 뜬 'WON ETF'…우리운용, 美 기술주 투자시장 공략",
-  "ko": "타임스퀘어에 뜬 'WON ETF'…우리운용, 美 기술주 투자시장 공략",
-  "lang": "ko",
-  "outlet": "한국경제",
-  "url": "https://www.hankyung.com/article/2026123135256",
-  "section": "money",
-  "people": [],
-  "flash": false,
-  "official": false,
-  "also": []
- },
- {
-  "id": "6b7f290e03",
-  "time": "2026-12-31T05:00:28+00:00",
-  "title": "UK stocks’ biggest winners and losers of 2026",
-  "ko": "UK stocks’ biggest winners and losers of 2026",
-  "lang": "en",
-  "outlet": "Financial Times",
-  "url": "https://www.ft.com/content/cdfd67d5-3ecd-47f8-9827-5bf367d0e473?syn-25a6b1a6=1",
-  "section": "global",
-  "people": [],
-  "flash": false,
-  "official": false,
-  "also": []
- },
- {
-  "id": "97cee3a1e1",
-  "time": "2026-12-31T05:00:28+00:00",
-  "title": "Humans are still needed as AI credit analysis accelerates",
-  "ko": "Humans are still needed as AI credit analysis accelerates",
-  "lang": "en",
-  "outlet": "Financial Times",
-  "url": "https://www.ft.com/content/f82cbd14-56ca-46f8-8f42-024631de187a",
-  "section": "ai",
-  "people": [],
-  "flash": false,
-  "official": false,
-  "also": []
- },
- {
-  "id": "4d28e24258",
-  "time": "2026-12-31T05:00:27+00:00",
-  "title": "‘Beaten and exhausted’: hedge funds suffer in AI rout",
-  "ko": "‘Beaten and exhausted’: hedge funds suffer in AI rout",
-  "lang": "en",
-  "outlet": "Financial Times",
-  "url": "https://www.ft.com/content/90747535-c5b4-4a80-871f-792f4df55066?syn-25a6b1a6=1",
-  "section": "ai",
-  "people": [],
-  "flash": false,
-  "official": false,
-  "also": []
- },
- {
-  "id": "5d1dc3ccd8",
-  "time": "2026-12-31T05:00:09+00:00",
-  "title": "Activist short sellers enjoy revival as AI trade unravels",
-  "ko": "Activist short sellers enjoy revival as AI trade unravels",
-  "lang": "en",
-  "outlet": "Financial Times",
-  "url": "https://www.ft.com/content/54b703a2-39d9-42c5-94cc-7222caf99e3a?syn-25a6b1a6=1",
-  "section": "ai",
-  "people": [],
-  "flash": false,
-  "official": false,
-  "also": []
- },
- {
-  "id": "4c5db099a8",
-  "time": "2026-12-31T05:00:00+00:00",
-  "title": "‘51 years’ of US-Iran tension: why Trump’s timeline has shifted",
-  "ko": "‘51 years’ of US-Iran tension: why Trump’s timeline has shifted",
-  "lang": "en",
-  "outlet": "The Guardian",
-  "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQWUlaa3Fuem9tYmFjVGpPdjdMeHpoSWwxbGV2NVYzOHJvS0FCV0xsdHF1Y0hhRjV6WnhaelZNV05LaWpMcjN4VGJtUE5fTWllV3VROXlXVERZcmpXdTY3TXFzQ1N5cDl3TDNyUEhtZk9pZEpfZEN4bFVzVF9VQktZSVF3c28?oc=5",
-  "section": "people",
-  "people": [
-   "트럼프"
-  ],
-  "flash": false,
-  "official": false,
-  "also": []
- },
- {
-  "id": "8d5b6abd8c",
-  "time": "2026-12-31T04:51:47+00:00",
-  "title": "트럼프, 대이란 공습 재개 논의... 결정은 나지 않아-WSJ",
-  "ko": "트럼프, 대이란 공습 재개 논의... 결정은 나지 않아-WSJ",
-  "lang": "ko",
-  "outlet": "파이낸셜뉴스",
-  "url": "https://www.fnnews.com/news/202612311336529662",
-  "section": "people",
-  "people": [
-   "트럼프"
-  ],
-  "flash": false,
-  "official": false,
-  "also": []
- },
- {
-  "id": "a8f2a036bc",
-  "time": "2026-12-31T04:51:03+00:00",
-  "title": "이동범 지니언스 대표 \"2027년, AI 보안 플랫폼으로 연매출 1000억 시대 도약\"",
-  "ko": "이동범 지니언스 대표 \"2027년, AI 보안 플랫폼으로 연매출 1000억 시대 도약\"",
-  "lang": "ko",
-  "outlet": "파이낸셜뉴스",
-  "url": "https://www.fnnews.com/news/202612311305310571",
-  "section": "ai",
-  "people": [],
-  "flash": false,
-  "official": false,
-  "also": []
- },
- {
-  "id": "4a1e28998d",
-  "time": "2026-12-31T04:47:55+00:00",
-  "title": "Trump ends Rwanda and South Africa's beneficiary trade status from January 1",
-  "ko": "Trump ends Rwanda and South Africa's beneficiary trade status from January 1",
-  "lang": "en",
-  "outlet": "Reuters",
-  "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOVWtEcWx4Q0k5XzJDNWM1UWdoZW9FTHh2VDNBd2hzblVIb2lXRWpzQ0M5X3RNWi1nS2RqRzcwUGRMSExqVU1oYjhKLWhzQjBMemF0Qmd3d1VEajhUckJBTGNyYkZGMVhiZzJlVG1Bbm9JVWRGVHplanFKaG0zUWNseVdCUTM0dEphUHhpaklLRHZWeXlOdFZOWXFmTmM0aS1vZjNrMV9icHZUYVFyMTNjLTZ1bzN5QQ?oc=5",
-  "section": "people",
-  "people": [
-   "트럼프"
-  ],
-  "flash": false,
-  "official": false,
-  "also": []
- },
- {
-  "id": "7023218327",
-  "time": "2026-12-31T04:44:27+00:00",
-  "title": "“내년에도 반도체가 대세”…한양증권 설문 10명 중 6명 ‘증시 주도’ 전망",
-  "ko": "“내년에도 반도체가 대세”…한양증권 설문 10명 중 6명 ‘증시 주도’ 전망",
-  "lang": "ko",
-  "outlet": "매일경제",
-  "url": "https://www.mk.co.kr/news/stock/12246858",
-  "section": "ai",
-  "people": [],
-  "flash": false,
-  "official": false,
-  "also": []
- },
- {
-  "id": "f9d7c9f4b7",
-  "time": "2026-12-31T04:42:59+00:00",
-  "title": "\"비트코인 1.6조 거래\" 北 25세 男, 캄보디아서 온라인 사기범으로 구속",
-  "ko": "\"비트코인 1.6조 거래\" 北 25세 男, 캄보디아서 온라인 사기범으로 구속",
-  "lang": "ko",
-  "outlet": "파이낸셜뉴스",
-  "url": "https://www.fnnews.com/news/202612311335028374",
-  "section": "crypto",
-  "people": [],
-  "flash": false,
-  "official": false,
-  "also": []
- },
- {
-  "id": "b026af0cf9",
-  "time": "2026-12-31T04:40:55+00:00",
-  "title": "Trump signs order to end money transfers to Somalia from US",
-  "ko": "Trump signs order to end money transfers to Somalia from US",
-  "lang": "en",
-  "outlet": "Reuters",
-  "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOMjRoWGhuX1JyZ3ZpLTBPY2ttZGFMTUIwRmxCTko2OGYtMXU3cjc3MDVRUS12dlI3czNCWmsxRHZ3T2k2WERKZU1qYmRVZmFIQ0RZdE1iRGdVVlNBUzNiU2tzcHNEVjdHdTUwN0FDbFpnSEJWeVoyX2lKSVVxVGJGbjBzM2Q0bWlyM2JKM3BnTTZsUXRQbTEyb2VuNjUtOEZ6WjlveTIwU3FEMEJOS1dZ?oc=5",
-  "section": "people",
-  "people": [
-   "트럼프"
-  ],
-  "flash": false,
-  "official": false,
-  "also": [
-   "Al Jazeera"
-  ]
- },
- {
-  "id": "7ff6d327c2",
-  "time": "2026-12-31T04:33:28+00:00",
-  "title": "美민주 상원의원 18명, 트럼프에 쿠바 공습 근거 요구 [美, 쿠바 공습]",
-  "ko": "美민주 상원의원 18명, 트럼프에 쿠바 공습 근거 요구 [美, 쿠바 공습]",
-  "lang": "ko",
-  "outlet": "파이낸셜뉴스",
-  "url": "https://www.fnnews.com/news/202612310911023789",
-  "section": "people",
-  "people": [
-   "트럼프"
-  ],
-  "flash": false,
-  "official": false,
-  "also": []
- },
- {
-  "id": "91252550ca",
-  "time": "2026-12-31T00:40:45+00:00",
-  "title": "국악 음원·드론 촬영 관광지 영상…AI 학습데이터 19종 개방",
-  "ko": "국악 음원·드론 촬영 관광지 영상…AI 학습데이터 19종 개방",
-  "lang": "ko",
-  "outlet": "뉴시스",
-  "url": "https://www.newsis.com/view/NISX20261231_0003930598",
-  "section": "ai",
-  "people": [],
-  "flash": false,
-  "official": false,
-  "also": []
- },
- {
-  "id": "62fbcafbae",
-  "time": "2026-12-31T00:36:11+00:00",
-  "title": "AI로 쓴 원고, 출판 계약 위반일까…저작권 상담사례집 발간",
-  "ko": "AI로 쓴 원고, 출판 계약 위반일까…저작권 상담사례집 발간",
-  "lang": "ko",
-  "outlet": "뉴시스",
-  "url": "https://www.newsis.com/view/NISX20261231_0003930704",
-  "section": "ai",
-  "people": [],
-  "flash": false,
-  "official": false,
-  "also": []
- },
- {
-  "id": "90de56e2d3",
-  "time": "2026-12-31T00:35:07+00:00",
-  "title": "정부, 2차 이전 공공기관 140개 고시…한은은 법 개정 후",
-  "ko": "정부, 2차 이전 공공기관 140개 고시…한은은 법 개정 후",
-  "lang": "ko",
-  "outlet": "연합뉴스",
-  "url": "https://www.yna.co.kr/view/AKR20261231041900003",
-  "section": "money",
-  "people": [],
-  "flash": false,
-  "official": false,
-  "also": [
-   "뉴시스"
-  ]
- },
- {
-  "id": "d0008e0f48",
-  "time": "2026-12-31T00:34:24+00:00",
-  "title": "한은 \"내년 1월 소비자물가 3% 안팎 오름세 지속\"",
-  "ko": "한은 \"내년 1월 소비자물가 3% 안팎 오름세 지속\"",
-  "lang": "ko",
-  "outlet": "파이낸셜뉴스",
-  "url": "https://www.fnnews.com/news/202612310930426596",
-  "section": "money",
-  "people": [],
-  "flash": false,
-  "official": false,
-  "also": []
- },
- {
-  "id": "e6a80662bb",
-  "time": "2026-12-31T00:33:40+00:00",
-  "title": "국힘 이성권, '공공분야 채용시험 AI 커닝 방지' 법안 발의",
-  "ko": "국힘 이성권, '공공분야 채용시험 AI 커닝 방지' 법안 발의",
-  "lang": "ko",
-  "outlet": "연합뉴스",
-  "url": "https://www.yna.co.kr/view/AKR20261231042700051",
-  "section": "ai",
-  "people": [],
   "flash": false,
   "official": false,
   "also": []
